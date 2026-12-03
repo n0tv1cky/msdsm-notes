@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Weekly batch: transcribe new Term 2 recordings and write their notes.
 
-Reads the recording sync's session list; never runs the sync, commits, pushes
-or publishes anything. Per lecture: check the recording's length -> transcribe
+Reads the recording sync's session list; never runs the sync. Notes that pass
+publish.py's checks are committed and pushed; the rest are moved to
+~/.msdsm-notes/held for a person to read (edit there, then --accept). Per lecture: check the recording's length -> transcribe
 (Whisper, local) -> check the transcript and that its topic fits the course ->
 generate_notes.py, which runs the maths checks. Each lecture is independent:
 one failing does not stop the rest, and it is retried on a later run (at most
@@ -30,6 +31,8 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 import generate_notes as gen
+import publish as pub
+from nav_links import update_lectures_dir
 from sessions import load as load_sessions, lookup, name_of, term_of
 
 REPO = Path(__file__).resolve().parent.parent
@@ -207,6 +210,12 @@ def process(code, entry, tr, rec, spend):
     """One lecture, start to finish. Returns a line for the summary."""
     tdir = SUBJECTS / FOLDERS[code] / "transcripts"
     stem = name_of(entry)
+    note = REPO / "term2" / FOLDERS[code] / "lectures" / f"{stem}.md"
+    if rec.get("accepted") and (HELD / note.name).exists():
+        shutil.move(HELD / note.name, note)  # read and accepted by a person
+        update_lectures_dir(note.parent)
+        rec["checked"] = rec["publish"] = True
+        return stem + " (accepted)"
     if tr is None:
         held = HELD / f"{stem}.txt"
         if rec.get("accepted") and held.exists():
@@ -229,9 +238,21 @@ def process(code, entry, tr, rec, spend):
     for i, o in re.findall(r"usage: input=(\d+) output=(\d+)", r.stdout):
         spend[0] += int(i)
         spend[1] += int(o)
-    if not (REPO / "term2" / FOLDERS[code] / "lectures" / f"{stem}.md").exists():
+    if not note.exists():
         raise RuntimeError("note was not written (see log)")
-    return stem + ("  ** maths check failed, fix before publishing" if r.returncode else "")
+    try:
+        issues = ["maths check failed"] if r.returncode else pub.check(note, spend)
+    except Exception as e:
+        issues = [f"publication check did not run ({type(e).__name__})"]
+    rec["checked"] = True
+    if issues:
+        # Out of the repo, so nothing published links to it.
+        HELD.mkdir(exist_ok=True)
+        shutil.move(note, HELD / note.name)
+        update_lectures_dir(note.parent)
+        raise Flag("note written but held: " + "; ".join(issues)[:300])
+    rec["publish"] = True
+    return stem
 
 
 def run(args, state):
@@ -243,8 +264,8 @@ def run(args, state):
         if args.only and stem != args.only:
             continue
         rec = state["lectures"].setdefault(key, {})
-        if note:
-            continue
+        if note and (rec.get("checked") or not rec.get("attempts")):
+            continue  # done (a note left unchecked by a crash is checked below)
         if code not in FOLDERS:
             flagged.append(f"{stem}: unknown course, add it to FOLDERS")
             continue
@@ -282,6 +303,19 @@ def run(args, state):
             rec["error"] = f"{type(e).__name__}: {e}"[:200]
             failed.append(f"{stem}: {rec['error']}")
         save_state(state)
+    published = ""
+    if not args.dry_run and not args.only:
+        ready = {key: note for code, e, _, note in work_list(sessions)
+                 if note and state["lectures"].get((key := e["key"]), {}).get("publish")}
+        if ready:
+            try:
+                commit = pub.publish(list(ready.values()))
+                published = f"Pushed to GitHub: {commit}" if commit else ""
+                for key in ready:
+                    state["lectures"][key].pop("publish")
+            except Exception as e:
+                published = f"NOT PUSHED, kept locally, will retry: {e}"
+            save_state(state)
     cost = spend[0] / 1e6 * PRICE_IN + spend[1] / 1e6 * PRICE_OUT
     lines = [f"Weekly notes {datetime.now():%Y-%m-%d %H:%M}" + (" (dry run)" if args.dry_run else "")]
     for title, items in (("Made", made), ("Flagged, not written", flagged), ("Failed, will retry", failed),
@@ -291,6 +325,8 @@ def run(args, state):
             lines += [f"{title} ({len(items)}):"] + ["  " + i for i in items]
     if len(lines) == 1:
         lines.append("Nothing new.")
+    if published:
+        lines.append(published)
     lines.append(f"API cost: about ${cost:.2f} ({spend[0]} in, {spend[1]} out tokens)")
     summary = "\n".join(lines)
     log("SUMMARY\n" + summary)
@@ -299,11 +335,31 @@ def run(args, state):
         if not interrupted and not args.only:
             state["last_complete"] = datetime.now().isoformat()
             save_state(state)
-        if args.scheduled and (made or flagged or failed):
-            text = f"{len(made)} made, {len(flagged)} flagged, {len(failed)} failed"
+        if args.scheduled and (made or flagged or failed or published):
+            text = f"{len(made)} made, {len(flagged)} flagged, {len(failed)} failed" + (", NOT PUSHED" if published.startswith("NOT") else "")
             subprocess.run(["osascript", "-e", f'display notification "{text}" with title "MSDSM weekly notes"'],
                            capture_output=True)
     return 1 if failed else 0
+
+
+def selftest():
+    """Check what a scheduled run needs, without spending or publishing."""
+    def writable(d):
+        with tempfile.NamedTemporaryFile(dir=d):
+            pass
+    entry = next(e for c, e, _, _ in work_list(load_sessions()) if e.get("driveFileId"))
+    for name, fn in (("write to repo", lambda: writable(REPO / "term2")),
+                     ("write to subjects", lambda: writable(SUBJECTS)),
+                     ("read a transcript", lambda: next(SUBJECTS.glob("dsm20*/transcripts/*.txt")).read_text()),
+                     ("API key present", gen.load_api_key),
+                     ("Drive", lambda: check_recording(entry)),
+                     ("push access", lambda: pub.git("push", "--dry-run", "-q", "origin", "HEAD:refs/heads/main")),
+                     ("tools", lambda: [shutil.which(t) or 1 / 0 for t in ("node", "ffmpeg", "whisper-cli")])):
+        try:
+            fn()
+            log(f"SELFTEST ok: {name}")
+        except Exception as e:
+            log(f"SELFTEST FAIL: {name}: {type(e).__name__}: {e}"[:250])
 
 
 def main():
@@ -333,6 +389,11 @@ def main():
         log(f"accepted {args.accept}; the next run will use it")
         return 0
     if args.scheduled:
+        flag = STATE_DIR / "selftest"  # touch this, then launchctl kickstart
+        if flag.exists():
+            flag.unlink()
+            selftest()
+            return 0
         if not is_due(state, datetime.now()):
             return 0
         if quiet_now():
