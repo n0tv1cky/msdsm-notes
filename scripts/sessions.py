@@ -42,6 +42,11 @@ def load():
     return by_course
 
 
+def term_of(code):
+    """Course code -> notes folder: "101" -> "term1", "201" -> "term2"."""
+    return f"term{str(code)[0]}"
+
+
 def name_of(entry):
     return entry["fileName"].rsplit(".", 1)[0]
 

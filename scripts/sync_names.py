@@ -19,7 +19,6 @@ from nav_links import update_all as update_nav
 from sessions import load, lookup, name_of, with_front_matter
 
 REPO = Path(__file__).resolve().parent.parent
-TERM = "term1"
 SUBJECTS = Path("/Users/n0tv1cky/Documents/Personal/masters/subjects")
 
 
@@ -37,7 +36,7 @@ def move(src, dst):
 
 def plan(sessions):
     moves, fronts, problems = [], [], []
-    for course_dir in sorted((REPO / TERM).glob("dsm*")):
+    for course_dir in sorted(REPO.glob("term*/dsm*")):
         code = course_dir.name[3:6]
         notes = list((course_dir / "lectures").glob("*.md"))
         tdir = SUBJECTS / course_dir.name / "transcripts"

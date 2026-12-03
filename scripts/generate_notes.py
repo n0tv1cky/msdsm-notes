@@ -11,9 +11,8 @@ subjects/. Raw transcripts stay private under subjects/<course>/transcripts/
 (gitignored, not redistributable); only the derived notes this script
 produces are published in this repo.
 
-TERM is a single hardcoded constant below (all courses in COURSE_GUIDANCE
-today are Batch 6 Term 1) -- bump it by hand when a new term's courses
-start, there's no way to infer it from the transcripts path.
+<TERM> comes from the course code: DSM 1xx -> term1, DSM 2xx -> term2 (see
+sessions.term_of).
 
 Usage: python3 scripts/generate_notes.py <transcripts_dir> [file1.txt file2.txt ...]
   <transcripts_dir> is still subjects/<dsm-code>-<short-title>/transcripts
@@ -34,11 +33,10 @@ from pathlib import Path
 from nav_links import update_lectures_dir
 from github_math import github_issues, to_github
 from notion_body import check as check_math
-from sessions import load as load_sessions, lookup, name_of, with_front_matter
+from sessions import load as load_sessions, lookup, name_of, term_of, with_front_matter
 
 ENV_PATH = Path("/Users/n0tv1cky/Documents/Personal/masters/.env")
 NOTES_REPO_DIR = Path(__file__).resolve().parent.parent
-TERM = "term1"
 MODEL = "claude-opus-5-5"
 MAX_TOKENS = 32000
 
@@ -134,7 +132,81 @@ COURSE_GUIDANCE = {
         "company case), capture the business problem, data and how it was "
         "turned into a model, flagging any numbers you had to infer.",
     ),
+    "201": (
+        "DSM-201 (Marketing Management)",
+        "Capture named marketing frameworks precisely (e.g. STP, 4Ps, value "
+        "proposition, customer lifetime value) with each component defined. "
+        "For case discussions, record the company, the decision, the data "
+        "and numbers used, the options debated and the conclusion. Write out "
+        "any metric or formula with its worked numbers. Note examples of "
+        "brands and the lesson drawn from each.",
+    ),
+    "202": (
+        "DSM-202 (Organisational Behaviour)",
+        "Capture named theories and models (author, components, what they "
+        "predict) and keep the distinctions between similar constructs "
+        "exact. Summarise cases, experiments, surveys and in-class exercises "
+        "with the finding or lesson of each. Summarise personal anecdotes "
+        "only for the lesson; do not name students or repeat anything "
+        "personal they share.",
+    ),
+    "203": (
+        "DSM-203 (Operations Management)",
+        "Capture process and capacity concepts (e.g. bottleneck, throughput, "
+        "cycle time, Little's law, inventory, queues, quality) with formulas "
+        "and units written out exactly. Reproduce worked numericals step by "
+        "step with the actual numbers, and describe process-flow diagrams "
+        "and charts in words. For cases, record the data and the decision.",
+    ),
+    "204": (
+        "DSM-204 (Understanding Financial Statements and Functions of Finance)",
+        "Reproduce every accounting entry, statement extract and ratio as a "
+        "table with the actual figures; show how each transaction affects "
+        "assets, liabilities and equity. Write ratio and valuation formulas "
+        "exactly (e.g. NPV, WACC) with worked numbers, units and currency. "
+        "Define each term and any accounting standard named. Flag any "
+        "figure you had to infer from unclear speech.",
+    ),
+    "205": (
+        "DSM-205 (Mathematical and Statistical Methods for Data Science - 1)",
+        "Write every definition, theorem and proof step precisely in LaTeX, "
+        "with the assumptions stated. Reproduce worked examples in full, "
+        "including matrices and vectors, step by step. Correct ASR errors on "
+        "mathematical terms from context, and flag any symbol, dimension or "
+        "number you had to infer.",
+    ),
+    "206": (
+        "DSM-206 (Database Management System)",
+        "Reconstruct schemas, SQL and relational algebra exactly: SQL in "
+        "fenced code blocks, relational algebra in LaTeX. Describe ER "
+        "diagrams in words (entities, attributes, keys, relationships, "
+        "cardinalities). Show normalisation steps with functional "
+        "dependencies, and transaction schedules as tables. Correct ASR "
+        "errors on DBMS terms and flag any inferred table, column or value.",
+    ),
+    "207": (
+        "DSM-207 (Algorithms)",
+        "For each algorithm give the problem statement, the idea, numbered "
+        "steps or pseudocode in a fenced block, the correctness argument and "
+        "time/space complexity with its derivation. Write recurrences and "
+        "asymptotic bounds exactly in LaTeX. Trace worked examples with the "
+        "actual input values, and describe diagrams (graphs, trees, tables) "
+        "in words. Correct ASR errors on CS terms and flag inferred values.",
+    ),
 }
+
+
+# Not applied to term 1, whose notes are already published as they are.
+PRIVACY = (
+    "These notes are published publicly. Never name a student or class "
+    "representative, even in a table: write 'a student'. Leave out roll "
+    "numbers, phone numbers, email addresses, meeting links, passcodes and "
+    "anything personal a student shares. Naming the instructor is fine.\n\n"
+)
+
+
+def infer_code(course_name):
+    return re.search(r"\d+", course_name).group(0)
 
 
 def infer_course_code(transcripts_dir: Path) -> str:
@@ -180,6 +252,7 @@ def build_prompt(course_name, guidance, name, transcript):
         "maths. (Your $...$ output is converted afterwards to GitHub's "
         "```math / $`...`$ syntax, so write ordinary LaTeX delimiters.)\n\n"
         f"{guidance}\n\n"
+        f"{PRIVACY if term_of(infer_code(course_name)) != 'term1' else ''}"
         f"Transcript:\n{transcript}"
     )
 
@@ -211,7 +284,7 @@ def main():
     course_dir_name = transcripts_dir.parent.name  # e.g. "dsm107-managerial-economics"
 
     api_key = load_api_key()
-    notes_dir = NOTES_REPO_DIR / TERM / course_dir_name / "lectures"
+    notes_dir = NOTES_REPO_DIR / term_of(course_code) / course_dir_name / "lectures"
     notes_dir.mkdir(parents=True, exist_ok=True)
 
     txt_files = sorted(transcripts_dir.glob("*.txt"))
@@ -246,6 +319,8 @@ def main():
             continue
         stop_reason = data.get("stop_reason")
         text = "".join(block.get("text", "") for block in data.get("content", []))
+        usage = data.get("usage", {})
+        print(f"  usage: input={usage.get('input_tokens', 0)} output={usage.get('output_tokens', 0)}")
         if stop_reason != "end_turn":
             print(f"  TRUNCATED (stop_reason={stop_reason}) -- NOT saving. "
                   f"Got {len(text.split())} words; raise MAX_TOKENS or split the transcript.")
