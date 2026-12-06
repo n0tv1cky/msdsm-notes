@@ -7,7 +7,7 @@ faculty: Purvendu sharma
 ---
 
 <!-- nav -->
-← (first lecture) · [All lectures](./) · (latest lecture) →
+← (first lecture) · [All lectures](./) · [Session 2 (2026-12-03)](DSM-201-2_2026-12-03_Purvendu-Sharma.md) →
 <!-- /nav -->
 
 # DSM-201 Marketing Management: Session 1 Study Notes
@@ -328,5 +328,5 @@ This was not confirmed in class.
 - 📌 Upcoming case mentioned: **Zepto** (quick commerce and the value of time).
 
 <!-- nav -->
-← (first lecture) · [All lectures](./) · (latest lecture) →
+← (first lecture) · [All lectures](./) · [Session 2 (2026-12-03)](DSM-201-2_2026-12-03_Purvendu-Sharma.md) →
 <!-- /nav -->

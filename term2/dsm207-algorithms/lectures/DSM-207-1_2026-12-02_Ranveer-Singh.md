@@ -7,7 +7,7 @@ faculty: Ranveer Singh
 ---
 
 <!-- nav -->
-← (first lecture) · [All lectures](./) · (latest lecture) →
+← (first lecture) · [All lectures](./) · [Session 2 (2026-12-05)](DSM-207-2_2026-12-05_Bodhisatwa-Mazumdar.md) →
 <!-- /nav -->
 
 # DSM-207 Algorithms, Lecture 1 (2026-12-02, Ranveer Singh): Course Introduction and Binary Search
@@ -263,5 +263,5 @@ P(n) = \log_2 n + 1
 | "indoor" | Indore |
 
 <!-- nav -->
-← (first lecture) · [All lectures](./) · (latest lecture) →
+← (first lecture) · [All lectures](./) · [Session 2 (2026-12-05)](DSM-207-2_2026-12-05_Bodhisatwa-Mazumdar.md) →
 <!-- /nav -->
