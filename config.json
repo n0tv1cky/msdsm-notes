@@ -1,0 +1,10 @@
+{
+  "weeklyNotes": {
+    "maxLectures": 15,
+    "maxAttempts": 3,
+    "minSeconds": 600,
+    "minBytes": 5000000,
+    "minWordsPerMin": 25,
+    "quietHours": [["08:50", "09:20"], ["10:30", "13:20"], ["14:30", "17:20"], ["18:45", "21:30"]]
+  }
+}

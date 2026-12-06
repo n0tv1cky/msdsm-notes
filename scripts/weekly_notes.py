@@ -15,7 +15,7 @@ session renumbering never causes a lecture to be paid for twice.
 
 Usage: weekly_notes.py [--dry-run] [--max N] [--only DSM-207-1_2026-12-02_...]
        weekly_notes.py --accept "<session key>"   # use a held lecture next run
-       weekly_notes.py --scheduled                # launchd: only when due
+       weekly_notes.py --scheduled                # the hub: skips class/sync hours
 """
 import argparse
 import fcntl
@@ -27,7 +27,7 @@ import subprocess
 import sys
 import tempfile
 from collections import Counter
-from datetime import datetime, timedelta
+from datetime import datetime
 from pathlib import Path
 
 import generate_notes as gen
@@ -52,16 +52,17 @@ FOLDERS = {
     "206": "dsm206-database-management-system",
     "207": "dsm207-algorithms",
 }
-MAX_LECTURES = 15      # lectures started per run
-MAX_ATTEMPTS = 3       # per lecture, across runs
-MIN_SECONDS = 600      # shorter recordings are stray clips
-MIN_BYTES = 5_000_000
-MIN_WORDS_PER_MIN = 25
+# Settings: config.json at the repo root (edited from the automation hub).
+_CONF = json.loads((REPO / "config.json").read_text())["weeklyNotes"]
+MAX_LECTURES = _CONF["maxLectures"]        # lectures started per run
+MAX_ATTEMPTS = _CONF["maxAttempts"]        # per lecture, across runs
+MIN_SECONDS = _CONF["minSeconds"]          # shorter recordings are stray clips
+MIN_BYTES = _CONF["minBytes"]
+MIN_WORDS_PER_MIN = _CONF["minWordsPerMin"]
 PRICE_IN, PRICE_OUT = 4.0, 20.0  # USD per million tokens, claude-opus-5-5
 
-RUN_DAY, RUN_HOUR = 6, 7  # Sunday 07:00; due until a run completes
-# Class and sync hours, every day (Dec 2026 has weekday daytime classes too).
-QUIET = [("08:50", "09:20"), ("10:30", "13:20"), ("14:30", "17:20"), ("18:45", "21:30")]
+# Class and sync hours, every day: no new lecture is started inside them.
+QUIET = [tuple(r) for r in _CONF["quietHours"]]
 
 
 class Flag(Exception):
@@ -90,15 +91,11 @@ def quiet_now(now=None):
                           capture_output=True).returncode == 0
 
 
-def last_due(now):
-    due = (now - timedelta(days=(now.weekday() - RUN_DAY) % 7)).replace(
-        hour=RUN_HOUR, minute=0, second=0, microsecond=0)
-    return due if due <= now else due - timedelta(days=7)
-
-
-def is_due(state, now):
-    done = state.get("last_complete")
-    return not done or datetime.fromisoformat(done) < last_due(now)
+def hub_result(result, summary):
+    """The automation hub's standard result (see its docs/automation-standard.md)."""
+    path = os.environ.get("HUB_RESULT_FILE")
+    if path:
+        Path(path).write_text(json.dumps({"result": result, "summary": summary}))
 
 
 def find(directory, pattern, code, entry, sessions):
@@ -339,6 +336,11 @@ def run(args, state):
             text = f"{len(made)} made, {len(flagged)} flagged, {len(failed)} failed" + (", NOT PUSHED" if published.startswith("NOT") else "")
             subprocess.run(["osascript", "-e", f'display notification "{text}" with title "MSDSM weekly notes"'],
                            capture_output=True)
+    did = made or flagged or failed or published
+    hub_result("failed" if failed else "ok" if did else "nothing",
+               f"{len(made)} made, {len(flagged)} flagged, {len(failed)} failed"
+               + (", NOT PUSHED" if published.startswith("NOT") else "") if did
+               else ("stopped for quiet hours" if interrupted else "nothing new"))
     return 1 if failed else 0
 
 
@@ -394,10 +396,9 @@ def main():
             flag.unlink()
             selftest()
             return 0
-        if not is_due(state, datetime.now()):
-            return 0
         if quiet_now():
-            log("due, but in class/sync hours -- will try at the next slot")
+            log("in class/sync hours -- will try at the next slot")
+            hub_result("nothing", "class/sync hours, will try next slot")
             return 0
     return run(args, state)
 

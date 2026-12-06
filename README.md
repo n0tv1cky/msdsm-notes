@@ -37,7 +37,7 @@ python3 scripts/generate_notes.py /path/to/subjects/<dsm-code>-<short-title>/tra
 
 It skips any `.txt` whose `<term>/<course-dir>/lectures/<name>.md` already exists here, so re-running the whole pipeline is always safe.
 
-**Weekly batch (Term 2):** `scripts/weekly_notes.py` finds new recordings, transcribes them locally, checks length and topic, and runs `generate_notes.py`. Notes that pass `scripts/publish.py` (maths, links, contact details, private names) are committed and pushed; others are held in `~/.msdsm-notes/held` until `--accept "<key>"`. `install-launchd.sh` schedules it (`--uninstall` removes it); `--dry-run` shows what it would do.
+**Weekly batch (Term 2):** `scripts/weekly_notes.py` finds new recordings, transcribes them locally, checks length and topic, and runs `generate_notes.py`. Notes that pass `scripts/publish.py` (maths, links, contact details, private names) are committed and pushed; others are held in `~/.msdsm-notes/held` until `--accept "<key>"`. The automation hub schedules it (Sun and Mon, outside class hours); its limits and quiet hours are in `config.json` and editable from the hub. `--dry-run` shows what it would do.
 
 **Note on filenames:** notes are named after the recording, e.g. `DSM-103-4_2026-08-29_Somnath-Dey.md`, and each starts with a front-matter block (course, date, start time, session, faculty). A lecture is identified by course + date + start time; its session N is a derived label: the Nth class of the course actually held, in date/time order, taken from the canonical session list the recording sync writes outside this repo. `generate_notes.py` refuses to write a note under a stale number, and `python3 scripts/sync_names.py --fix` renames notes and transcripts together whenever the list changes.
 
