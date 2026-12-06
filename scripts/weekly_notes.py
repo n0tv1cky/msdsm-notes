@@ -379,6 +379,7 @@ def main():
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
     except BlockingIOError:
         log("another run is in progress -- exiting")
+        hub_result("nothing", "another run is in progress")
         return 0
     state = load_state()
     if args.accept:
