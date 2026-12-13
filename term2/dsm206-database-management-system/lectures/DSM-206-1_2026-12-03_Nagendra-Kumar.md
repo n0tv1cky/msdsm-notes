@@ -7,7 +7,7 @@ faculty: Nagendra Kumar
 ---
 
 <!-- nav -->
-← (first lecture) · [All lectures](./) · (latest lecture) →
+← (first lecture) · [All lectures](./) · [Session 2 (2026-12-05)](DSM-206-2_2026-12-05_Ayan-Mondal-Nagendra-Kumar.md) →
 <!-- /nav -->
 
 # DSM-206 Database Management Systems, Lecture 1: Introduction to Databases
@@ -268,5 +268,5 @@ Class answers (both accepted):
   - two-tier vs. three-tier advantages and disadvantages.
 
 <!-- nav -->
-← (first lecture) · [All lectures](./) · (latest lecture) →
+← (first lecture) · [All lectures](./) · [Session 2 (2026-12-05)](DSM-206-2_2026-12-05_Ayan-Mondal-Nagendra-Kumar.md) →
 <!-- /nav -->

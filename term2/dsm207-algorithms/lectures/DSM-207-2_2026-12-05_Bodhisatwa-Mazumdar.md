@@ -7,7 +7,7 @@ faculty: Bodhisatwa Mazumdar
 ---
 
 <!-- nav -->
-← [Session 1 (2026-12-02)](DSM-207-1_2026-12-02_Ranveer-Singh.md) · [All lectures](./) · (latest lecture) →
+← [Session 1 (2026-12-02)](DSM-207-1_2026-12-02_Ranveer-Singh.md) · [All lectures](./) · [Session 3 (2026-12-09)](DSM-207-3_2026-12-09_Ranveer-Singh.md) →
 <!-- /nav -->
 
 # DSM-207 (Algorithms): Divide and Conquer, Peak Finding and Merge Sort
@@ -319,5 +319,5 @@ No exam date or assignment was explicitly announced. The instructor stressed the
 *ASR corrections applied: "band research" → binary search; "happy"/"peek" → peak; "mudsword"/"merge short" → merge sort; "log-in"/"log in" → $`\log n`$; "chatgivity" → ChatGPT; "made" → mid.*
 
 <!-- nav -->
-← [Session 1 (2026-12-02)](DSM-207-1_2026-12-02_Ranveer-Singh.md) · [All lectures](./) · (latest lecture) →
+← [Session 1 (2026-12-02)](DSM-207-1_2026-12-02_Ranveer-Singh.md) · [All lectures](./) · [Session 3 (2026-12-09)](DSM-207-3_2026-12-09_Ranveer-Singh.md) →
 <!-- /nav -->

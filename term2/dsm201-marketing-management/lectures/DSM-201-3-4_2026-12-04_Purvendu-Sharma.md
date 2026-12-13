@@ -7,7 +7,7 @@ faculty: Purvendu sharma
 ---
 
 <!-- nav -->
-← [Session 2 (2026-12-03)](DSM-201-2_2026-12-03_Purvendu-Sharma.md) · [All lectures](./) · (latest lecture) →
+← [Session 2 (2026-12-03)](DSM-201-2_2026-12-03_Purvendu-Sharma.md) · [All lectures](./) · [Session 5 (2026-12-07)](DSM-201-5_2026-12-07_Purvendu-Sharma.md) →
 <!-- /nav -->
 
 # DSM-201 Marketing Management: Session 3-4 Study Notes
@@ -247,5 +247,5 @@ The instructor noted that PEST and the other frameworks will be reused for upcom
   - The **American Well** case (online healthcare and teleconsultation) begins. **Read the case beforehand.**
 
 <!-- nav -->
-← [Session 2 (2026-12-03)](DSM-201-2_2026-12-03_Purvendu-Sharma.md) · [All lectures](./) · (latest lecture) →
+← [Session 2 (2026-12-03)](DSM-201-2_2026-12-03_Purvendu-Sharma.md) · [All lectures](./) · [Session 5 (2026-12-07)](DSM-201-5_2026-12-07_Purvendu-Sharma.md) →
 <!-- /nav -->
