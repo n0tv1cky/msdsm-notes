@@ -7,7 +7,7 @@ faculty: Pradip Banerjee
 ---
 
 <!-- nav -->
-← (first lecture) · [All lectures](./) · (latest lecture) →
+← (first lecture) · [All lectures](./) · [Session 4-5 (2026-12-17)](DSM-204-4-5_2026-12-17_Pradip-Banerjee.md) →
 <!-- /nav -->
 
 # DSM-204 — Session 1–2: The Accounting Equation, Financial Statements and Basic Accounting Concepts
@@ -624,5 +624,5 @@ This question was raised before lunch and answered at the end of the second sess
 - When expenses such as tax become liabilities.
 
 <!-- nav -->
-← (first lecture) · [All lectures](./) · (latest lecture) →
+← (first lecture) · [All lectures](./) · [Session 4-5 (2026-12-17)](DSM-204-4-5_2026-12-17_Pradip-Banerjee.md) →
 <!-- /nav -->
