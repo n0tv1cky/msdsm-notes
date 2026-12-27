@@ -7,7 +7,7 @@ faculty: Pradip Banerjee
 ---
 
 <!-- nav -->
-← [Session 4-5 (2026-12-17)](DSM-204-4-5_2026-12-17_Pradip-Banerjee.md) · [All lectures](./) · (latest lecture) →
+← [Session 4-5 (2026-12-17)](DSM-204-4-5_2026-12-17_Pradip-Banerjee.md) · [All lectures](./) · [Session 12-13 (2026-12-22)](DSM-204-12-13_2026-12-22_Pradip-Banerjee.md) →
 <!-- /nav -->
 
 # DSM-204 — Session 8–9: Opening Balance Sheet and the Cash Account (Frank Knight Franchise Case)
@@ -319,5 +319,5 @@ Many individual figures were garbled. The lecturer's **stated totals** are the r
 No specific exam or assignment instructions were audible in this recording.
 
 <!-- nav -->
-← [Session 4-5 (2026-12-17)](DSM-204-4-5_2026-12-17_Pradip-Banerjee.md) · [All lectures](./) · (latest lecture) →
+← [Session 4-5 (2026-12-17)](DSM-204-4-5_2026-12-17_Pradip-Banerjee.md) · [All lectures](./) · [Session 12-13 (2026-12-22)](DSM-204-12-13_2026-12-22_Pradip-Banerjee.md) →
 <!-- /nav -->
