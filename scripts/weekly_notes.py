@@ -14,7 +14,7 @@ Lectures are matched to existing files by course and date, not by name, so a
 session renumbering never causes a lecture to be paid for twice.
 
 Usage: weekly_notes.py [--dry-run] [--max N] [--only DSM-207-1_2026-12-02_...]
-       weekly_notes.py --accept "<session key>"   # use a held lecture next run
+       weekly_notes.py --accept "<note stem>"     # use a held lecture next run
        weekly_notes.py --scheduled                # the hub: skips class/sync hours
 """
 import argparse
@@ -74,7 +74,31 @@ def log(msg):
 
 
 def load_state():
-    return json.loads(STATE.read_text()) if STATE.exists() else {"lectures": {}}
+    state = json.loads(STATE.read_text()) if STATE.exists() else {"lectures": {}}
+    if any("|" in k for k in state["lectures"]):
+        migrate_state(state)
+    return state
+
+
+def migrate_state(state):
+    """Records were keyed by session key, which two halves of one recorded class share
+    (DSM-201-8 and -9 both had 'DSM 201|2026-12-21|2:45pm'), so one note of each pair
+    was never published. Key by note stem instead; a shared record is copied to each
+    stem. Records whose key no longer matches any session are dropped."""
+    stems = {}
+    for entries in load_sessions().values():
+        for e in entries:
+            stems.setdefault(e["key"], []).append(name_of(e))
+    new = {}
+    for k, rec in state["lectures"].items():
+        if "|" not in k:
+            new[k] = rec
+            continue
+        for stem in stems.get(k, []):
+            new.setdefault(stem, json.loads(json.dumps(rec)))
+    state["lectures"] = new
+    save_state(state)
+    log(f"state: keyed by note stem ({len(new)} records)")
 
 
 def save_state(state):
@@ -257,20 +281,20 @@ def run(args, state):
     made, flagged, failed, waiting, held, left = [], [], [], [], [], []
     spend, started, interrupted = [0, 0], 0, False
     for code, entry, tr, note in work_list(sessions):
-        stem, key = name_of(entry), entry["key"]
+        stem = name_of(entry)
         if args.only and stem != args.only:
             continue
-        rec = state["lectures"].setdefault(key, {})
+        rec = state["lectures"].setdefault(stem, {})
         if note and (rec.get("checked") or not rec.get("attempts")):
             continue  # done (a note left unchecked by a crash is checked below)
         if code not in FOLDERS:
             flagged.append(f"{stem}: unknown course, add it to FOLDERS")
             continue
         if rec.get("flag") and not rec.get("accepted"):
-            held.append(f"{stem}: {rec['flag']}  [key: {key}]")
+            held.append(f"{stem}: {rec['flag']}")
             continue
         if rec.get("attempts", 0) >= MAX_ATTEMPTS:
-            held.append(f"{stem}: gave up after {MAX_ATTEMPTS} tries: {rec.get('error')}  [key: {key}]")
+            held.append(f"{stem}: gave up after {MAX_ATTEMPTS} tries: {rec.get('error')}")
             continue
         if tr is None and not entry.get("driveFileId"):
             waiting.append(f"{stem}: recording not on Drive yet")
@@ -295,21 +319,21 @@ def run(args, state):
             rec.pop("error", None)
         except Flag as e:
             rec["flag"] = str(e)
-            flagged.append(f"{stem}: {e}  [key: {key}]")
+            flagged.append(f"{stem}: {e}")
         except Exception as e:  # one lecture must not stop the rest
             rec["error"] = f"{type(e).__name__}: {e}"[:200]
             failed.append(f"{stem}: {rec['error']}")
         save_state(state)
     published = ""
     if not args.dry_run and not args.only:
-        ready = {key: note for code, e, _, note in work_list(sessions)
-                 if note and state["lectures"].get((key := e["key"]), {}).get("publish")}
+        ready = {stem: note for code, e, _, note in work_list(sessions)
+                 if note and state["lectures"].get((stem := name_of(e)), {}).get("publish")}
         if ready:
             try:
                 commit = pub.publish(list(ready.values()))
                 published = f"Pushed to GitHub: {commit}" if commit else ""
-                for key in ready:
-                    state["lectures"][key].pop("publish")
+                for stem in ready:
+                    state["lectures"][stem].pop("publish")
             except Exception as e:
                 published = f"NOT PUSHED, kept locally, will retry: {e}"
             save_state(state)
@@ -370,7 +394,7 @@ def main():
     ap.add_argument("--scheduled", action="store_true")
     ap.add_argument("--max", type=int, default=MAX_LECTURES)
     ap.add_argument("--only")
-    ap.add_argument("--accept", metavar="KEY")
+    ap.add_argument("--accept", metavar="STEM")
     args = ap.parse_args()
     os.umask(0o077)
     STATE_DIR.mkdir(exist_ok=True)
@@ -385,7 +409,7 @@ def main():
     if args.accept:
         rec = state["lectures"].get(args.accept)
         if rec is None:
-            sys.exit("no such session key")
+            sys.exit("no such lecture (give the note stem, e.g. DSM-201-8_2026-12-21_Purvendu-Sharma)")
         rec.update(accepted=True, attempts=0)
         rec.pop("flag", None)
         save_state(state)
