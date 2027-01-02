@@ -359,7 +359,9 @@ class Course:
         todo = self.pending()
         first = self.state["plan"] is None
         if self.state.get("unpublished") and not args.dry_run and not args.no_publish:
-            self.publish("Recap: publish the version held back earlier")
+            held = self.publish(f"DSM-{self.code}: recap held back earlier")
+            if not todo:
+                return held
         if not todo:
             return None
         if first and len(self.notes) < CONF["minNotes"]:
