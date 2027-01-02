@@ -5,7 +5,8 @@ check(path) lists reasons a note must not go public unread: maths problems,
 links, emails, phone numbers, ID-like codes, or (asked of the model) the name
 of a student or anyone else who is not the instructor or a public figure.
 publish(paths) commits exactly those notes plus link-only edits to their
-neighbours, and pushes only if nothing else would go out with them.
+neighbours, and the home page's generated course list (home_page.py) when a
+course is new. It pushes only if nothing else would go out with them.
 
 Usage: python3 scripts/publish.py --check note.md ...   (costs about 2 cents each)
 """
@@ -16,6 +17,7 @@ import sys
 from pathlib import Path
 
 import generate_notes as gen
+import home_page
 from github_math import github_issues
 from nav_links import NAV_RE
 from notion_body import check as check_math
@@ -90,8 +92,38 @@ def nav_only_changes():
     return out
 
 
-def publish(paths):
-    """Commit and push the given notes. Returns the commit id, or None."""
+def update_home_page(new, warnings):
+    """Rebuild the page's course list to include the new notes. Returns [page] if it
+    changed. A problem here is a warning: it must not stop the notes going out."""
+    page = REPO / home_page.PAGE
+    try:
+        text = page.read_text(encoding="utf-8")
+        if home_page.outside(text) != home_page.outside(git("show", f"HEAD:{home_page.PAGE}").stdout):
+            raise ValueError("index.html has uncommitted edits")
+        want = home_page.render(text, git("ls-files").stdout.splitlines() + new)
+        if want != text:
+            page.write_text(want, encoding="utf-8")
+        return [home_page.PAGE] if git("diff", "HEAD", "--name-only", "--", home_page.PAGE).stdout.strip() else []
+    except Exception as e:
+        warnings.append(f"home page not updated: {e}")
+        return []
+
+
+def page_is_generated():
+    """True if the unpushed index.html differs from GitHub's only by its generated list."""
+    try:
+        ours = git("show", f"HEAD:{home_page.PAGE}").stdout
+        theirs = git("show", f"origin/main:{home_page.PAGE}").stdout
+        files = git("ls-tree", "-r", "--name-only", "HEAD").stdout.splitlines()
+        return home_page.outside(ours) == home_page.outside(theirs) and home_page.render(ours, files) == ours
+    except (ValueError, KeyError, AttributeError):
+        return False
+
+
+def publish(paths, warnings=None):
+    """Commit and push the given notes. Returns the commit id, or None.
+    Problems that did not stop the push are added to `warnings`."""
+    warnings = [] if warnings is None else warnings
     if git("branch", "--show-current").stdout.strip() != "main":
         raise Hold("the repo is not on main")
     if not REMOTE_RE.search(git("remote", "get-url", "--push", "origin").stdout.strip()):
@@ -101,19 +133,21 @@ def publish(paths):
         raise Hold("GitHub has commits this copy does not; pull first")
     new = [str(p.relative_to(REPO)) for p in paths]
     new = [r for r in new if git("status", "--porcelain", "--", r).stdout.strip()]
-    files = sorted(set(new + (nav_only_changes() if new else [])))
+    files = sorted(set(new + (nav_only_changes() + update_home_page(new, warnings) if new else [])))
     if files:
         git("add", "--", *files)
         names = "\n".join("- " + Path(r).stem for r in new)
         git("commit", "-q", "-m", f"Add {len(new)} lecture note(s) from the weekly run",
             "-m", "Written by weekly_notes.py; passed the maths, privacy and name checks.\n" + names,
             "-m", "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>", "--only", "--", *files)
-    # Whatever is unpushed must be approved notes and nothing else.
+    # Whatever is unpushed must be approved notes (and the generated list), nothing else.
     touched = set()
     for c in git("rev-list", "origin/main..HEAD").stdout.split():
         touched |= set(git("show", "--format=", "--name-only", c).stdout.split("\n")) - {""}
     if not touched:
         return None
+    if home_page.PAGE in touched and page_is_generated():
+        touched.remove(home_page.PAGE)  # only our own list changed
     other = sorted(r for r in touched if not NOTE_RE.fullmatch(r))
     if other:
         raise Hold(f"unpushed commits include other files ({', '.join(other[:3])}); push by hand")

@@ -330,8 +330,9 @@ def run(args, state):
                  if note and state["lectures"].get((stem := name_of(e)), {}).get("publish")}
         if ready:
             try:
-                commit = pub.publish(list(ready.values()))
-                published = f"Pushed to GitHub: {commit}" if commit else ""
+                warnings = []
+                commit = pub.publish(list(ready.values()), warnings)
+                published = "; ".join([f"Pushed to GitHub: {commit}"] * bool(commit) + warnings)
                 for stem in ready:
                     state["lectures"][stem].pop("publish")
             except Exception as e:
