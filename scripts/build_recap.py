@@ -251,8 +251,9 @@ def draft(plan, only):
     print(f"Total logged spend for this course: ${sum(x['cost_usd'] for x in log):.2f}")
 
 
-def assemble(plan):
-    out = build_dir(plan)
+def page_html(plan, out, after_section=None):
+    """The whole page from the module drafts in `out`. after_section(module) may return
+    HTML to place at the end of that module's section."""
     css = (KIT / "style.css").read_text()
     katex = ""
     if plan.get("katex"):
@@ -266,7 +267,11 @@ def assemble(plan):
                        for c, t in plan.get("legend", []))
     sections, scripts = [], []
     for m in plan["modules"]:
-        sections.append(f"<!-- ============ {m['id']}: {m['nav']} ============ -->\n" + (out / f"{m['id']}.html").read_text())
+        html = (out / f"{m['id']}.html").read_text()
+        if after_section:
+            cut = html.rindex("</section>")
+            html = html[:cut] + after_section(m) + html[cut:]
+        sections.append(f"<!-- ============ {m['id']}: {m['nav']} ============ -->\n" + html)
         js = (out / f"{m['id']}.js").read_text() if (out / f"{m['id']}.js").exists() else ""
         if js.strip():
             scripts.append(f"  // ================= {m['id']}: {m['nav']} =================\n" + js)
@@ -313,6 +318,11 @@ def assemble(plan):
 </body>
 </html>
 """
+    return page
+
+
+def assemble(plan):
+    page = page_html(plan, build_dir(plan))
     dest = REPO / plan["course_dir"] / "recap" / "course-recap.html"
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(page)

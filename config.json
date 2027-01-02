@@ -23,5 +23,16 @@
         "21:30"
       ]
     ]
+  },
+  "weeklyRecaps": {
+    "pilots": [
+      "201"
+    ],
+    "minNotes": 4,
+    "maxAttempts": 3,
+    "skipNotes": {
+      "DSM-204-3-4_2026-12-17_Pradip-Banerjee": "some figures were worked out backwards",
+      "DSM-204-5-6_2026-12-18_Pradip-Banerjee": "the cash figures do not add up"
+    }
   }
 }

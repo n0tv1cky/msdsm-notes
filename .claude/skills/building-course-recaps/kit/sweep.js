@@ -13,7 +13,7 @@
   for (const p of document.querySelectorAll('.panel')) {
     report.panels++;
     const id = p.id || (p.closest('section') || {}).id;
-    for (const b of p.querySelectorAll('[data-p]')) { b.click(); report.presets++; await tick();
+    for (const b of [null, ...p.querySelectorAll('[data-p]')]) { if (b) { b.click(); report.presets++; } await tick();
       for (const s of p.querySelectorAll('input[type=range]')) {
         const lo = +s.min, hi = +s.max, st = +(s.step) || (hi - lo) / 50, n = Math.min(60, Math.round((hi - lo) / st));
         for (let i = 0; i <= n; i++) { s.value = lo + (hi - lo) * i / n; fire(s, 'input'); fire(s, 'change'); }

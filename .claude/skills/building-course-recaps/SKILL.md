@@ -16,6 +16,8 @@ depends on the content, so every build starts by analysing the course.
 
 Reference implementation: `term1/dsm107-managerial-economics/recap/course-recap.html`.
 
+**Term 2 courses are built and updated by `scripts/weekly_recaps.py`, unattended. Use the workflow below for Term 1 pages or a one-off.**
+
 ## Workflow (every step is required)
 
 1. **Profile.** Run `python3 .claude/skills/building-course-recaps/profile_course.py <term>/<course-dir>/lectures`

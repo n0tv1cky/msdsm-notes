@@ -10,6 +10,8 @@ course is new. It pushes only if nothing else would go out with them.
 
 Usage: python3 scripts/publish.py --check note.md ...   (costs about 2 cents each)
 """
+import hashlib
+import json
 import os
 import re
 import subprocess
@@ -32,11 +34,20 @@ PATTERNS = {
     "phone number": re.compile(r"(?<!\d)(?:\+91[ -]?)?[6-9]\d{4}[ -]?\d{5}(?!\d)"),
     "passcode": re.compile(r"pass ?code|meeting id", re.I),
 }
+RECAP_RE = re.compile(r"term\d/[a-z0-9-]+/recap/course-recap\.html")
+# Checksums of recap pages weekly_recaps.py built and checked: {page: [sha256, ...]}.
+GENERATED = Path.home() / ".msdsm-notes" / "recaps" / "generated.json"
 ID_RE = re.compile(r"(?=[\w-]*\d)(?=[\w-]*[a-z])(?=[\w-]*[A-Z])[\w-]{25,}")
 
 
 class Hold(Exception):
     """Publishing stopped; everything stays local."""
+
+
+def note_hash(text):
+    """Identity of a note's content: front matter and nav links don't count, because
+    they change when a neighbouring lecture is added."""
+    return hashlib.sha256(NAV_RE.sub("", FRONT_RE.sub("", text, count=1)).strip().encode()).hexdigest()
 
 
 def pattern_issues(text):
@@ -120,10 +131,14 @@ def page_is_generated():
         return False
 
 
-def publish(paths, warnings=None):
-    """Commit and push the given notes. Returns the commit id, or None.
-    Problems that did not stop the push are added to `warnings`."""
-    warnings = [] if warnings is None else warnings
+def recap_is_generated(rel):
+    """True if the recap page at HEAD is one weekly_recaps.py built and checked (or is gone)."""
+    r = git("show", f"HEAD:{rel}", ok=False)
+    known = json.loads(GENERATED.read_text()) if GENERATED.exists() else {}
+    return bool(r.returncode) or hashlib.sha256(r.stdout.encode()).hexdigest() in known.get(rel, [])
+
+
+def preflight():
     if git("branch", "--show-current").stdout.strip() != "main":
         raise Hold("the repo is not on main")
     if not REMOTE_RE.search(git("remote", "get-url", "--push", "origin").stdout.strip()):
@@ -131,6 +146,13 @@ def publish(paths, warnings=None):
     git("fetch", "-q", "origin", "main")
     if git("rev-list", "HEAD..origin/main").stdout.strip():
         raise Hold("GitHub has commits this copy does not; pull first")
+
+
+def publish(paths, warnings=None):
+    """Commit and push the given notes. Returns the commit id, or None.
+    Problems that did not stop the push are added to `warnings`."""
+    warnings = [] if warnings is None else warnings
+    preflight()
     new = [str(p.relative_to(REPO)) for p in paths]
     new = [r for r in new if git("status", "--porcelain", "--", r).stdout.strip()]
     files = sorted(set(new + (nav_only_changes() + update_home_page(new, warnings) if new else [])))
@@ -140,7 +162,25 @@ def publish(paths, warnings=None):
         git("commit", "-q", "-m", f"Add {len(new)} lecture note(s) from the weekly run",
             "-m", "Written by weekly_notes.py; passed the maths, privacy and name checks.\n" + names,
             "-m", "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>", "--only", "--", *files)
-    # Whatever is unpushed must be approved notes (and the generated list), nothing else.
+    return push_approved()
+
+
+def publish_recap(rel, message, warnings):
+    """Commit one generated recap page (and its home-page link), then push."""
+    preflight()
+    if not RECAP_RE.fullmatch(rel):
+        raise Hold(f"{rel} is not a recap page")
+    if git("status", "--porcelain", "--", rel).stdout.strip():
+        files = [rel] + update_home_page([rel], warnings)
+        git("add", "--", *files)
+        git("commit", "-q", "-m", message, "-m", "Written and checked by weekly_recaps.py.",
+            "-m", "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>", "--only", "--", *files)
+    return push_approved()
+
+
+def push_approved():
+    """Push if every unpushed commit holds only what the jobs may publish."""
+    # Whatever is unpushed must be approved notes and generated pages, nothing else.
     touched = set()
     for c in git("rev-list", "origin/main..HEAD").stdout.split():
         touched |= set(git("show", "--format=", "--name-only", c).stdout.split("\n")) - {""}
@@ -148,6 +188,7 @@ def publish(paths, warnings=None):
         return None
     if home_page.PAGE in touched and page_is_generated():
         touched.remove(home_page.PAGE)  # only our own list changed
+    touched = {r for r in touched if not (RECAP_RE.fullmatch(r) and recap_is_generated(r))}
     other = sorted(r for r in touched if not NOTE_RE.fullmatch(r))
     if other:
         raise Hold(f"unpushed commits include other files ({', '.join(other[:3])}); push by hand")
