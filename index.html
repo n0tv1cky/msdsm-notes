@@ -24,10 +24,16 @@
   h1{font-size:clamp(1.9rem,4.5vw,2.6rem); line-height:1.15; margin:0 0 14px;}
   .dek{color:var(--ink-dim); max-width:60ch; margin:0;}
 
-  .term{padding:44px 0 8px;}
-  .term-head{border-bottom:1px solid var(--line); padding-bottom:14px; margin-bottom:22px;}
+  .term{padding:36px 0 0;}
+  .term-head{display:block; position:relative; cursor:pointer; list-style:none; border-bottom:1px solid var(--line); padding:0 44px 14px 0;}
+  .term-head::-webkit-details-marker{display:none;}
+  .term-head::after{content:""; position:absolute; right:18px; top:50%; width:9px; height:9px; margin-top:-12px; border:solid var(--ink-dim); border-width:0 2px 2px 0; transform:rotate(45deg); transition:transform .15s;}
+  .term[open] > .term-head{margin-bottom:22px;}
+  .term[open] > .term-head::after{transform:translateY(5px) rotate(225deg);}
+  .term-head:hover::after{border-color:var(--amber);}
+  .term-head:focus-visible{outline:2px solid var(--amber); outline-offset:6px; border-radius:4px;}
   .term-head h2{font-size:1.35rem; margin:0 0 4px;}
-  .term-head p{color:var(--ink-faint); font-size:0.9rem; margin:0; font-family:'IBM Plex Mono',monospace;}
+  .term-head span{color:var(--ink-faint); font-size:0.9rem; margin:0; font-family:'IBM Plex Mono',monospace;}
 
   .course-list{display:flex; flex-direction:column; gap:1px; background:var(--line); border:1px solid var(--line); border-radius:8px; overflow:hidden;}
   .course-row{background:var(--panel); padding:18px 22px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px;}
@@ -52,7 +58,7 @@
   footer a{color:var(--ink-dim);}
 
   @media (max-width:560px){
-    header{padding:44px 0 28px;} .term{padding:32px 0 4px;}
+    header{padding:44px 0 28px;} .term{padding:28px 0 0;}
     .course-row{padding:16px;}
   }
 </style>
@@ -66,11 +72,85 @@
     <p class="dek">Lecture-wise AI-generated notes and interactive revision pages for IIM Indore / IIT Indore's MSDSM program (Batch 6). One folder per course, organized by term.</p>
   </header>
 
-  <section class="term">
-    <div class="term-head">
-      <h2>Term 1</h2>
-      <p>term1/ — eight courses</p>
+  <!-- Latest term first; only the first one is open. -->
+  <details class="term" open>
+    <!-- courses:term2 -->
+    <summary class="term-head">
+      <h2>Term 2</h2>
+      <span>term2/ — six courses so far</span>
+    </summary>
+    <div class="course-list">
+
+      <div class="course-row">
+        <div class="course-info">
+          <span class="course-code">DSM-201</span>
+          <span class="course-title">Marketing Management</span>
+        </div>
+        <div class="course-links">
+          <a class="pill lectures" href="https://github.com/n0tv1cky/msdsm-notes/tree/main/term2/dsm201-marketing-management/lectures">Lecture notes</a>
+        </div>
+      </div>
+
+      <div class="course-row">
+        <div class="course-info">
+          <span class="course-code">DSM-202</span>
+          <span class="course-title">Organisational Behaviour</span>
+        </div>
+        <div class="course-links">
+          <a class="pill lectures" href="https://github.com/n0tv1cky/msdsm-notes/tree/main/term2/dsm202-organisational-behaviour/lectures">Lecture notes</a>
+        </div>
+      </div>
+
+      <div class="course-row">
+        <div class="course-info">
+          <span class="course-code">DSM-204</span>
+          <span class="course-title">Understanding Financial Statements and Functions of Finance</span>
+        </div>
+        <div class="course-links">
+          <a class="pill lectures" href="https://github.com/n0tv1cky/msdsm-notes/tree/main/term2/dsm204-financial-statements-and-functions-of-finance/lectures">Lecture notes</a>
+        </div>
+      </div>
+
+      <div class="course-row">
+        <div class="course-info">
+          <span class="course-code">DSM-205</span>
+          <span class="course-title">Mathematical and Statistical Methods for Data Science - 1</span>
+        </div>
+        <div class="course-links">
+          <a class="pill lectures" href="https://github.com/n0tv1cky/msdsm-notes/tree/main/term2/dsm205-mathematical-and-statistical-methods-1/lectures">Lecture notes</a>
+        </div>
+      </div>
+
+      <div class="course-row">
+        <div class="course-info">
+          <span class="course-code">DSM-206</span>
+          <span class="course-title">Database Management System</span>
+        </div>
+        <div class="course-links">
+          <a class="pill lectures" href="https://github.com/n0tv1cky/msdsm-notes/tree/main/term2/dsm206-database-management-system/lectures">Lecture notes</a>
+        </div>
+      </div>
+
+      <div class="course-row">
+        <div class="course-info">
+          <span class="course-code">DSM-207</span>
+          <span class="course-title">Algorithms</span>
+        </div>
+        <div class="course-links">
+          <a class="pill lectures" href="https://github.com/n0tv1cky/msdsm-notes/tree/main/term2/dsm207-algorithms/lectures">Lecture notes</a>
+        </div>
+      </div>
+
     </div>
+    <!-- /courses:term2 -->
+    <p class="term-note">In progress: new lecture notes are added weekly. Recap pages come later.</p>
+  </details>
+
+  <details class="term">
+    <summary class="term-head">
+      <h2>Term 1</h2>
+      <span>term1/ — eight courses</span>
+    </summary>
     <div class="course-list">
 
       <div class="course-row">
@@ -162,80 +242,7 @@
       </div>
 
     </div>
-  </section>
-
-  <section class="term">
-    <!-- courses:term2 -->
-    <div class="term-head">
-      <h2>Term 2</h2>
-      <p>term2/ — six courses so far</p>
-    </div>
-    <div class="course-list">
-
-      <div class="course-row">
-        <div class="course-info">
-          <span class="course-code">DSM-201</span>
-          <span class="course-title">Marketing Management</span>
-        </div>
-        <div class="course-links">
-          <a class="pill lectures" href="https://github.com/n0tv1cky/msdsm-notes/tree/main/term2/dsm201-marketing-management/lectures">Lecture notes</a>
-        </div>
-      </div>
-
-      <div class="course-row">
-        <div class="course-info">
-          <span class="course-code">DSM-202</span>
-          <span class="course-title">Organisational Behaviour</span>
-        </div>
-        <div class="course-links">
-          <a class="pill lectures" href="https://github.com/n0tv1cky/msdsm-notes/tree/main/term2/dsm202-organisational-behaviour/lectures">Lecture notes</a>
-        </div>
-      </div>
-
-      <div class="course-row">
-        <div class="course-info">
-          <span class="course-code">DSM-204</span>
-          <span class="course-title">Understanding Financial Statements and Functions of Finance</span>
-        </div>
-        <div class="course-links">
-          <a class="pill lectures" href="https://github.com/n0tv1cky/msdsm-notes/tree/main/term2/dsm204-financial-statements-and-functions-of-finance/lectures">Lecture notes</a>
-        </div>
-      </div>
-
-      <div class="course-row">
-        <div class="course-info">
-          <span class="course-code">DSM-205</span>
-          <span class="course-title">Mathematical and Statistical Methods for Data Science - 1</span>
-        </div>
-        <div class="course-links">
-          <a class="pill lectures" href="https://github.com/n0tv1cky/msdsm-notes/tree/main/term2/dsm205-mathematical-and-statistical-methods-1/lectures">Lecture notes</a>
-        </div>
-      </div>
-
-      <div class="course-row">
-        <div class="course-info">
-          <span class="course-code">DSM-206</span>
-          <span class="course-title">Database Management System</span>
-        </div>
-        <div class="course-links">
-          <a class="pill lectures" href="https://github.com/n0tv1cky/msdsm-notes/tree/main/term2/dsm206-database-management-system/lectures">Lecture notes</a>
-        </div>
-      </div>
-
-      <div class="course-row">
-        <div class="course-info">
-          <span class="course-code">DSM-207</span>
-          <span class="course-title">Algorithms</span>
-        </div>
-        <div class="course-links">
-          <a class="pill lectures" href="https://github.com/n0tv1cky/msdsm-notes/tree/main/term2/dsm207-algorithms/lectures">Lecture notes</a>
-        </div>
-      </div>
-
-    </div>
-    <!-- /courses:term2 -->
-    <p class="term-note">In progress: new lecture notes are added weekly. Recap pages come later.</p>
-  </section>
+  </details>
 
   <footer>
     Generated from lecture transcripts via <code>scripts/generate_notes.py</code> in this repo. Recap pages are self-contained HTML, no build step.

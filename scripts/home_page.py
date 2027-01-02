@@ -53,10 +53,10 @@ def render(html, files):
     files = set(files)
     courses = sorted({(m[2], m[1]) for m in map(COURSE_RE.fullmatch, files) if m})
     n = len(courses)
-    block = (f'''    <div class="term-head">
+    block = (f'''    <summary class="term-head">
       <h2>Term 2</h2>
-      <p>term2/ — {WORDS[n] if n < len(WORDS) else n} course{"" if n == 1 else "s"} so far</p>
-    </div>
+      <span>term2/ — {WORDS[n] if n < len(WORDS) else n} course{"" if n == 1 else "s"} so far</span>
+    </summary>
     <div class="course-list">
 
 ''' + "\n".join(row(c, f, f"{f}/recap/course-recap.html" in files) for c, f in courses)
