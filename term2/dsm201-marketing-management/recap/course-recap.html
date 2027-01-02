@@ -1,0 +1,1882 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DSM-201 Full Course Recap</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Source+Sans+3:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#14171C; --panel:#1B1F26; --ink:#EDEAE2; --ink-dim:#9BA3AF; --ink-faint:#5B6270;
+    --line:#2A2F38; --amber:#E8A33D; --amber-dim:#7A5B2C; --teal:#4FA8A0; --teal-dim:#2F5C57;
+    --rust:#C1594A; --maxw:680px; --wide:960px;
+    --ease:cubic-bezier(.45,0,.2,1); --dur:.55s;
+  }
+  *{box-sizing:border-box;}
+  [hidden]{display:none !important;}
+  html{background:var(--bg);}
+  body{margin:0; background:var(--bg); color:var(--ink); font-family:'Source Sans 3',sans-serif; font-size:17px; line-height:1.65; -webkit-font-smoothing:antialiased;}
+  ::selection{background:var(--amber-dim); color:var(--ink);}
+  h1,h2,h3{font-family:'Fraunces',serif; font-weight:500; letter-spacing:-0.01em; color:var(--ink);}
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 24px;}
+  .wrap-wide{max-width:var(--wide); margin:0 auto; padding:0 24px;}
+  code{font-family:'IBM Plex Mono',monospace; color:var(--amber); font-size:0.92em; overflow-wrap:anywhere;}
+  code.t{color:var(--teal);}
+  .katex{position:relative;}
+  .katex .katex-mathml{width:1px; height:1px; overflow:hidden; left:0; top:0;}
+
+  /* ---------- page chrome ---------- */
+  .progress{position:fixed; top:0; left:0; height:3px; width:0%; background:linear-gradient(90deg,var(--teal),var(--amber)); z-index:50; transition:width .1s linear;}
+  section{scroll-margin-top:54px;}
+  nav.jumpnav{position:sticky; top:3px; z-index:40; background:rgba(20,23,28,.92); backdrop-filter:blur(6px); border-bottom:1px solid var(--line); padding:10px 24px; display:flex; gap:6px; overflow-x:auto; scrollbar-width:none;}
+  nav.jumpnav::-webkit-scrollbar{display:none;}
+  nav.jumpnav a{font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--ink-dim); text-decoration:none; white-space:nowrap; padding:6px 11px; border-radius:20px; border:1px solid var(--line); flex:none; transition:color .15s,border-color .15s;}
+  nav.jumpnav a:hover, nav.jumpnav a:focus-visible{color:var(--ink); border-color:var(--amber);}
+  header.hero{padding:40px 0 28px; border-bottom:1px solid var(--line);}
+  .kicker{font-family:'IBM Plex Mono',monospace; font-size:13px; color:var(--ink-faint); margin:0;}
+  .legend{display:flex; flex-wrap:wrap; gap:8px 20px; margin:14px 0 0; font-size:14px; color:var(--ink-dim);}
+  .legend span{display:inline-flex; align-items:center; gap:8px;}
+  .swatch{width:12px; height:12px; border-radius:3px; flex:none;}
+
+  .module{padding:52px 0 8px;}
+  .module-head{border-bottom:1px solid var(--line); padding-bottom:20px; margin-bottom:28px;}
+  .module-tag{font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--ink-faint); margin:0 0 8px;}
+  .module h2{font-size:1.55rem; margin:0 0 10px;}
+  .module .lede{color:var(--ink-dim); max-width:64ch; margin:0;}
+  h3.sub{font-family:'IBM Plex Mono',monospace; font-size:12px; font-weight:500; color:var(--ink-faint); letter-spacing:.06em; margin:36px 0 14px;}
+
+  /* ---------- cheat cards ---------- */
+  .cheat-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:8px; overflow:hidden; margin-bottom:32px;}
+  .cheat-grid.two{grid-template-columns:repeat(2,1fr);}
+  .cheat-card{background:var(--panel); padding:18px 20px; min-width:0;}
+  .cheat-card h3{font-family:'IBM Plex Mono',monospace; font-size:12px; font-weight:500; color:var(--ink-faint); margin:0 0 12px;}
+  .cheat-card dl{margin:0;}
+  .cheat-card dt{font-family:'IBM Plex Mono',monospace; font-size:13px; color:var(--amber); margin:0 0 2px; overflow-wrap:anywhere;}
+  .cheat-card dt.t{color:var(--teal);}
+  .cheat-card dd{margin:0 0 12px; font-size:14px; color:var(--ink-dim); line-height:1.5;}
+  .cheat-card dd:last-child{margin-bottom:0;}
+  .cheat-card ul, .note ul{margin:0; padding:0; list-style:none;}
+  .cheat-card li{font-size:14px; color:var(--ink-dim); margin:0 0 9px; padding-left:14px; position:relative; line-height:1.5;}
+  .cheat-card li:last-child, .note li:last-child{margin-bottom:0;}
+  .cheat-card li::before, .note li::before{content:'—'; position:absolute; left:0; color:var(--ink-faint);}
+  .cheat-card strong{color:var(--ink); font-weight:600;}
+  .cheat-card .katex-display{margin:6px 0; overflow-x:auto; overflow-y:hidden;}
+  @media (max-width:760px){.cheat-grid,.cheat-grid.two{grid-template-columns:1fr;}}
+
+  /* ---------- tables ---------- */
+  .table-wrap{overflow-x:auto; border:1px solid var(--line); border-radius:8px; margin:0 0 24px;}
+  table.dt{border-collapse:collapse; width:100%; font-size:13.5px; min-width:600px;}
+  table.dt th, table.dt td{padding:9px 12px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; color:var(--ink-dim);}
+  table.dt th{font-family:'IBM Plex Mono',monospace; font-size:11.5px; font-weight:500; color:var(--ink-faint); background:var(--panel);}
+  table.dt td:first-child{color:var(--ink); font-weight:600;}
+  table.dt tr:last-child td{border-bottom:none;}
+  table.dt td.o1{color:var(--teal); font-family:'IBM Plex Mono',monospace;}
+  table.dt td.on{color:var(--amber); font-family:'IBM Plex Mono',monospace;}
+  table.dt td.mono{font-family:'IBM Plex Mono',monospace; font-size:12.5px;}
+  .table-key{font-size:0.86rem; color:var(--ink-faint); max-width:78ch; margin:-12px 0 24px;}
+  .xtag{display:inline-block; font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:500; color:var(--ink-faint); border:1px solid var(--line); border-radius:10px; padding:0 7px; margin-left:4px; vertical-align:1px;}
+
+  /* ---------- intuition callout ---------- */
+  .note{font-size:0.9rem; color:var(--ink-faint); max-width:64ch; border-left:2px solid var(--line); padding-left:14px; margin:0 0 28px;}
+  .note p{margin:0 0 8px;} .note p:last-child{margin-bottom:0;}
+  .note li{margin:0 0 7px; padding-left:14px; position:relative;}
+  .note strong{color:var(--ink-dim);}
+
+  /* ---------- panels ---------- */
+  .panel{background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:22px 22px 18px; margin:0 0 40px;}
+  .panel-head{display:flex; justify-content:space-between; align-items:baseline; gap:8px 16px; margin-bottom:4px; flex-wrap:wrap;}
+  .panel-title{font-family:'Fraunces',serif; font-size:1.05rem; color:var(--ink);}
+  .panel-sub{font-size:14px; color:var(--ink-faint); margin:0 0 12px; max-width:70ch;}
+  .readout{font-family:'IBM Plex Mono',monospace; font-size:13px; color:var(--amber); text-align:right;}
+  svg.chart{width:100%; height:auto; display:block; margin:14px 0 8px; overflow:visible;}
+  .tick{font-family:'IBM Plex Mono',monospace; font-size:11px; fill:var(--ink-faint);}
+  .axislabel{font-family:'IBM Plex Mono',monospace; font-size:12px; fill:var(--ink-faint);}
+  svg.chart.narrow .tick{font-size:15px;} svg.chart.narrow .axislabel{font-size:15px;}
+  .gridline{stroke:var(--line); stroke-width:1;}
+  .axis{stroke:var(--ink-faint); stroke-width:1;}
+  .controls{display:flex; flex-wrap:wrap; gap:14px 20px; align-items:center; margin-top:10px;}
+  .controls[hidden]{display:none;}
+  .slider-group{display:flex; flex-direction:column; gap:6px; flex:1; min-width:180px;}
+  .slider-label{font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--ink-dim); display:flex; justify-content:space-between;}
+  input[type=range]{-webkit-appearance:none; appearance:none; width:100%; height:4px; border-radius:2px; background:var(--line); outline:none; cursor:pointer;}
+  input[type=range]::-webkit-slider-thumb{-webkit-appearance:none; appearance:none; width:18px; height:18px; border-radius:50%; background:var(--ink); border:2px solid var(--bg); box-shadow:0 0 0 2px var(--amber); cursor:pointer;}
+  input[type=range]::-moz-range-thumb{width:18px; height:18px; border-radius:50%; background:var(--ink); border:2px solid var(--bg); box-shadow:0 0 0 2px var(--amber); cursor:pointer;}
+  .verdict{font-family:'IBM Plex Mono',monospace; font-size:13px; padding:9px 12px; border-radius:5px; margin-top:12px; display:inline-block;}
+  .verdict.good{background:rgba(79,168,160,.14); color:var(--teal);}
+  .verdict.warn{background:rgba(232,163,61,.14); color:var(--amber);}
+  .verdict.eq{background:rgba(237,234,226,.08); color:var(--ink);}
+  .verdict.bad{background:rgba(193,89,74,.16); color:var(--rust);}
+  .btn{font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--ink-dim); background:var(--bg); border:1px solid var(--line); border-radius:16px; padding:6px 12px; cursor:pointer; line-height:1.3;}
+  .btn:hover:not(:disabled){border-color:var(--amber); color:var(--ink);}
+  .btn:disabled{opacity:.35; cursor:default;}
+  .btn.on{border-color:var(--amber); color:var(--amber);}
+  .presets{display:flex; flex-wrap:wrap; gap:6px; margin:4px 0 12px;}
+  .field{font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--ink-dim); display:inline-flex; align-items:center; gap:6px;}
+  .field input[type=text], .field input[type=number], .field select{font-family:'IBM Plex Mono',monospace; font-size:13px; color:var(--ink); background:var(--bg); border:1px solid var(--line); border-radius:5px; padding:5px 8px;}
+  .field input[type=number]{width:62px;}
+  .field input[type=text]{width:190px;}
+  .field input:focus, .field select:focus{outline:none; border-color:var(--amber);}
+
+  /* ---------- animated visualizers ---------- */
+  .viz-body{display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:16px; align-items:start;}
+  .viz-body > *{min-width:0;}
+  .viz-body.wide-side{grid-template-columns:minmax(0,1fr) 340px;}
+  @media (max-width:820px){.viz-body,.viz-body.wide-side{grid-template-columns:1fr;}}
+  .viz-body.stacked{grid-template-columns:1fr;}
+  .viz-body.stacked .side{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,280px); gap:10px; align-items:start;}
+  @media (max-width:700px){.viz-body.stacked .side{grid-template-columns:1fr;}}
+  .stage-scroll{scrollbar-color:#3A414D transparent; scrollbar-width:thin; overflow-x:auto; overflow-y:hidden; border-radius:6px; background:var(--bg); border:1px solid var(--line);}
+  .stage{position:relative; margin:0 auto;}
+  .side{display:flex; flex-direction:column; gap:10px; min-width:0;}
+  pre.pcode{scrollbar-color:#3A414D transparent; scrollbar-width:thin; margin:0; background:var(--bg); border:1px solid var(--line); border-radius:6px; padding:10px 0; font-family:'IBM Plex Mono',monospace; font-size:11.5px; line-height:1.6; color:var(--ink-faint); overflow-x:auto;}
+  pre.pcode .ln{display:block; padding:0 12px 0 10px; border-left:3px solid transparent; white-space:pre; transition:background .25s,color .25s,border-color .25s;}
+  pre.pcode .ln.on{background:rgba(232,163,61,.13); border-left-color:var(--amber); color:var(--ink);}
+  pre.pcode .ln.bad{background:rgba(193,89,74,.16); border-left-color:var(--rust); color:var(--ink);}
+  .vars{display:flex; flex-wrap:wrap; gap:6px;}
+  .vars span{font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--ink-dim); background:var(--bg); border:1px solid var(--line); border-radius:4px; padding:3px 8px;}
+  .vars span b{color:var(--ink); font-weight:500;}
+  .vars span.chg{animation:varflash 1s var(--ease);}
+  @keyframes varflash{0%{border-color:var(--amber); background:rgba(232,163,61,.25);} 100%{border-color:var(--line); background:var(--bg);}}
+  .caption{font-size:15px; color:var(--ink-dim); min-height:3.2em; margin:12px 0 4px; line-height:1.5;}
+  .caption b{color:var(--ink); font-weight:600;}
+  .caption .a{color:var(--amber);} .caption .t{color:var(--teal);} .caption .r{color:var(--rust);}
+  .caption code{font-size:.88em;}
+  .transport{display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin-top:8px;}
+  .transport .btn{min-width:44px; padding:7px 12px;}
+  .transport .btn.play{min-width:84px; color:var(--ink); border-color:var(--amber-dim);}
+  .transport .ctr{font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--ink-faint); margin-left:6px;}
+  .transport .bar{flex:1; min-width:80px; height:3px; background:var(--line); border-radius:2px; overflow:hidden; margin-left:6px;}
+  .transport .bar i{display:block; height:100%; width:0; background:var(--amber); transition:width .3s var(--ease);}
+  .hint{font-size:12px; color:var(--ink-faint); font-family:'IBM Plex Mono',monospace; margin:6px 0 0;}
+
+  /* moving pieces: everything that moves uses left/top/opacity transitions,
+     so the resting DOM is always the correct frame (print, thumbnails, hidden panes) */
+  .mv{position:absolute; transition:left var(--dur) var(--ease), top var(--dur) var(--ease), opacity .4s var(--ease), transform var(--dur) var(--ease), background-color .3s, border-color .3s, color .3s;}
+  .cell{display:flex; align-items:center; justify-content:center; font-family:'IBM Plex Mono',monospace; font-size:16px; color:var(--ink); background:#20252E; border:1.5px solid #3A414D; border-radius:6px;}
+  .cell.cmp{border-color:var(--amber); color:var(--amber); background:rgba(232,163,61,.12);}
+  .cell.swap{border-color:var(--amber); color:var(--bg); background:var(--amber);}
+  .cell.done{border-color:var(--teal-dim); color:var(--teal); background:rgba(79,168,160,.10);}
+  .cell.hit{border-color:var(--teal); color:var(--bg); background:var(--teal);}
+  .cell.ghost{opacity:0;}
+  .cell.bad{border-color:var(--rust); color:var(--rust); background:rgba(193,89,74,.14);}
+  .slotlbl{position:absolute; font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--ink-faint); text-align:center;}
+  .ptr{position:absolute; font-family:'IBM Plex Mono',monospace; font-size:12px; font-weight:500; white-space:nowrap; text-align:center; transition:left var(--dur) var(--ease), top var(--dur) var(--ease), opacity .3s;}
+  .ptr.a{color:var(--amber);} .ptr.t{color:var(--teal);} .ptr.i{color:var(--ink);} .ptr.r{color:var(--rust);}
+  .ptr .arw{display:block; font-size:13px; line-height:1;}
+  .band{position:absolute; border-radius:8px; transition:left var(--dur) var(--ease), width var(--dur) var(--ease), opacity .3s;}
+  .band.sorted{background:rgba(79,168,160,.08); border:1px dashed var(--teal-dim);}
+  .band.win{border:2px solid var(--amber); background:transparent;}
+  .flash-bad{animation:shake .45s;}
+  @keyframes shake{0%,100%{transform:translateX(0);}20%{transform:translateX(-6px);}40%{transform:translateX(6px);}60%{transform:translateX(-4px);}80%{transform:translateX(4px);}}
+  @keyframes drawin{from{stroke-dashoffset:var(--len);} to{stroke-dashoffset:0;}}
+  @media (prefers-reduced-motion:reduce){
+    .mv,.ptr,.band,pre.pcode .ln,.transport .bar i{transition:none !important;}
+    .vars span.chg,.flash-bad,path.new{animation:none !important;}
+  }
+
+  /* linked-list nodes */
+  .node{display:flex; height:40px; font-family:'IBM Plex Mono',monospace; font-size:15px; color:var(--ink); border:1.5px solid #3A414D; border-radius:6px; background:#20252E; overflow:hidden;}
+  .node > span{display:flex; align-items:center; justify-content:center;}
+  .node .d{flex:1; min-width:0;}
+  .node .l{width:18px; background:rgba(255,255,255,.04); border-left:1px solid #3A414D;}
+  .node .l.left{border-left:none; border-right:1px solid #3A414D;}
+  .node .l::after{content:''; width:5px; height:5px; border-radius:50%; background:var(--ink-faint);}
+  .node.header{border-style:dashed; color:var(--ink-faint);}
+  .node.header .d{font-size:12px;}
+  .node.new{border-color:var(--teal); color:var(--teal);}
+  .node.hl{border-color:var(--amber); color:var(--amber);}
+  .node.lost{opacity:.3; border-style:dashed;}
+  .node.gone{opacity:0;}
+  .node.bad{border-color:var(--rust); color:var(--rust);}
+  .addr{position:absolute; font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--ink-faint); text-align:center;}
+  .tagnote{position:absolute; font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--rust); white-space:nowrap;}
+  svg.links{position:absolute; left:0; top:0; overflow:visible; pointer-events:none;}
+  svg.links > path{fill:none; stroke-width:1.8;}
+  svg.links > path.new{stroke-dasharray:var(--len); animation:drawin .6s var(--ease);}
+  svg.links text{font-family:'IBM Plex Mono',monospace; font-size:11px;}
+
+  /* index calculator */
+  .ixgrid{display:grid; gap:2px; margin:0 auto; width:max-content;}
+  .ixgrid div{display:flex; align-items:center; justify-content:center; font-family:'IBM Plex Mono',monospace; border-radius:3px; cursor:pointer; position:relative; transition:background-color .2s, color .2s, box-shadow .2s;}
+  .ixgrid div.st{background:#232833; color:var(--ink-faint);}
+  .ixgrid div.z{background:transparent; color:#343a45; border:1px dashed #262b33;}
+  .ixgrid div.cnt{background:rgba(232,163,61,.22); color:var(--ink);}
+  .ixgrid div.tgt{box-shadow:inset 0 0 0 2px var(--amber);}
+  .ixgrid div.tgt.cnt{background:var(--amber); color:var(--bg); font-weight:500;}
+  .ixgrid div.z.tgt{box-shadow:inset 0 0 0 2px var(--rust);}
+  .ixgrid div:hover{box-shadow:inset 0 0 0 1px var(--ink-dim);}
+  .ixstrip{display:flex; flex-wrap:wrap; gap:2px; margin:14px 0 4px;}
+  .ixstrip span{min-width:30px; height:26px; padding:0 3px; display:flex; align-items:center; justify-content:center; font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:#3b414c; border:1px solid #2a2f38; border-radius:3px; transition:background-color .2s,color .2s;}
+  .ixstrip span.cnt{background:rgba(232,163,61,.22); color:var(--ink);}
+  .ixstrip span.tgt{background:var(--amber); color:var(--bg);}
+  .ixmath{font-family:'IBM Plex Mono',monospace; font-size:13px; color:var(--ink-dim); line-height:1.8; margin-top:10px;}
+  .ixmath b{color:var(--amber); font-weight:500;} .ixmath i{color:var(--teal); font-style:normal;}
+  .axlbl{font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--ink-faint); text-align:center; margin:0 0 6px;}
+
+  /* queue ring */
+  .ring{position:absolute; border-radius:50%; border:1px dashed #2f3540;}
+  .ringcell{position:absolute; width:40px; height:40px; margin:-20px 0 0 -20px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-family:'IBM Plex Mono',monospace; font-size:14px; color:var(--ink); background:#20252E; border:1.5px solid #3A414D; transition:background-color .3s,border-color .3s,color .3s;}
+  .ringcell.emp{color:transparent;}
+  .ringcell.waste{border-style:dashed; border-color:var(--rust);}
+  .ringcell .ix{position:absolute; font-size:10px; color:var(--ink-faint); top:-15px;}
+  .ringptr{position:absolute; left:0; top:0; width:0; height:0; transition:transform var(--dur) var(--ease), opacity .3s;}
+  .ringptr span{position:absolute; transform:translate(-50%,-50%); font-family:'IBM Plex Mono',monospace; font-size:12px; font-weight:500; white-space:nowrap;}
+  .lanehead{position:absolute; font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--ink-dim);}
+  .lanehead b{font-weight:500;}
+  .badge{position:absolute; font-family:'IBM Plex Mono',monospace; font-size:12px; padding:3px 8px; border-radius:4px; white-space:nowrap; transition:opacity .3s;}
+  .badge.bad{background:rgba(193,89,74,.18); color:var(--rust);}
+  .badge.good{background:rgba(79,168,160,.16); color:var(--teal);}
+  .badge.eq{background:rgba(237,234,226,.08); color:var(--ink-dim);}
+
+  /* worked examples */
+  details.worked{background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:16px 20px; margin:0 0 16px;}
+  details.worked summary{cursor:pointer; font-size:15px; color:var(--ink); list-style:none;}
+  details.worked summary::-webkit-details-marker{display:none;}
+  details.worked summary::before{content:'▸ '; color:var(--amber); font-family:'IBM Plex Mono',monospace;}
+  details.worked[open] summary::before{content:'▾ ';}
+  details.worked .tag{font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--ink-faint); margin-left:8px;}
+  details.worked ol{margin:12px 0 0; padding-left:22px; color:var(--ink-dim); font-size:15px;}
+  details.worked ol li{margin:0 0 6px;}
+  details.worked .answer{margin-top:10px; font-family:'IBM Plex Mono',monospace; font-size:13px; color:var(--teal);}
+  details.worked pre.code{margin:10px 0 0;}
+  pre.code{background:var(--bg); border:1px solid var(--line); border-radius:6px; padding:12px 14px; overflow-x:auto; font-family:'IBM Plex Mono',monospace; font-size:12.5px; line-height:1.55; color:var(--ink); margin:10px 0;}
+  pre.code .c{color:var(--ink-faint);} pre.code .k{color:var(--teal);} pre.code .s{color:var(--amber);} pre.code .x{color:var(--rust);}
+
+  footer{border-top:1px solid var(--line); padding:44px 0 80px; color:var(--ink-faint); font-size:0.86rem;}
+  @media (max-width:600px){ .module{padding:40px 0 4px;} .panel{padding:16px 14px 14px;} .wrap,.wrap-wide{padding:0 16px;} nav.jumpnav{padding:10px 16px;} table.dt{font-size:12.5px;} .field input[type=text]{width:150px;} }
+
+  @media print{
+    @page{ margin:1.3cm; }
+    :root{
+      --bg:#ffffff; --panel:#f7f6f2; --ink:#161616; --ink-dim:#3d3d3d; --ink-faint:#6b6b6b;
+      --line:#cfcbc0; --amber:#a85e0d; --amber-dim:#d9c3a3; --teal:#136b62; --teal-dim:#a9cfc9; --rust:#9a3a2a;
+    }
+    *{ -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    body{ font-size:11pt; }
+    nav.jumpnav, .progress, .btn, .transport, .presets, .hint, .controls{ display:none !important; }
+    section{ scroll-margin-top:0; }
+    header.hero{ padding:0 0 16px; }
+    .module{ padding:28px 0 4px; }
+    .cheat-card, .panel, .note, details.worked, pre.code, .table-wrap{ break-inside:avoid; page-break-inside:avoid; }
+    h2, .panel-head{ break-after:avoid; page-break-after:avoid; }
+    .cell,.node,.ringcell{ background:#fff !important; border-color:#999 !important; color:#161616 !important; }
+    .cell.done{ background:#e8f2f0 !important; } .cell.cmp,.cell.swap{ background:#f6ead9 !important; }
+    .ixgrid div.st{ background:#eee; color:#555; } .ixgrid div.cnt{ background:#f6ead9; color:#161616; }
+    .ixstrip span{ color:#999; } .ixstrip span.cnt{ background:#f6ead9; color:#161616; }
+    .stage-scroll{ overflow:hidden; }
+    a[href]:after{ content:""; }
+    .verdict{ border:1px solid var(--line); }
+  }
+
+</style>
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+
+<nav class="jumpnav">
+  <a href="#m1">1 · Value & centricity</a>
+  <a href="#m2">2 · Frameworks & Netflix</a>
+  <a href="#m3">3 · American Well</a>
+  <a href="#m4">4 · Aqualisa Quartz</a>
+  <a href="#m5">5 · STP & HubSpot CLV</a>
+  <a href="#m6">6 · Market research</a>
+</nav>
+
+<header class="hero">
+  <div class="wrap-wide">
+    <p class="kicker">DSM-201 Marketing Management I · full course recap · S1–S10 (Purvendu Sharma)</p>
+    <div class="legend">
+      <span><i class="swatch" style="background:var(--amber)"></i>the offering as the firm sees it: the product, its specs and features, the price tag, the channel, the framework output, the raw metric</span>
+      <span><i class="swatch" style="background:var(--teal)"></i>value as the customer or stakeholder perceives it: needs, pain points, the segment, trust and adoption, the lifetime value the relationship actually yields</span>
+    </div>
+  </div>
+</header>
+
+<!-- ============ m1: 1 · Value & centricity ============ -->
+<section class="module" id="m1">
+  <div class="wrap-wide">
+    <div class="module-head">
+      <p class="module-tag">S1 (2 Dec) · S2 (3 Dec) — Purvendu Sharma</p>
+      <h2>What marketing is: value, customer centricity and the product life cycle</h2>
+      <p class="lede">Marketing "stems from value": close the gap between the <code>offering as the firm defines it</code> and <code class="t">what the customer actually values</code>.</p>
+    </div>
+
+    <div class="cheat-grid">
+      <div class="cheat-card">
+        <h3>WHAT MARKETING IS</h3>
+        <dl>
+          <dt>AMA definition (S2 slide)</dt><dd>The activity, set of institutions and processes for <strong>creating, communicating, delivering and exchanging</strong> offerings that have <strong>value</strong> for customers, clients, partners and society at large.</dd>
+          <dt class="t">the emphasis: value</dt><dd>A campaign works when it communicates the <strong>right</strong> value (functional, economic, emotional) and "strikes the right chord".</dd>
+          <dt>sales ≠ marketing</dt><dd>Sales is number-oriented. Marketing is research-oriented (consumer behaviour). They are "part and parcel" of each other, and marketers also have targets (S2).</dd>
+          <dt>how it evolved (S1)</dt><dd>About 20–25 years ago people waited for TV ads that were shown to everyone. Today <strong>consumers hold the power</strong>: they skip YouTube ads and pay for ad-free premium (JioHotstar, Netflix, Prime). Channels are now digital, social and AI-based.</dd>
+          <dt class="t">primary motive (S1)</dt><dd>Close the gap between the offering and what the customer wants.</dd>
+        </dl>
+      </div>
+      <div class="cheat-card">
+        <h3>VALUE (S1–S2)</h3>
+        <dl>
+          <dt class="t">not purely quantifiable</dt><dd>"The definition of marketing stems from value" (S1).</dd>
+          <dt style="color:var(--rust)">common mistake</dt><dd>Judging value only as money paid vs money returned. Satisfaction, emotional and perceived value don't fit that sum.</dd>
+          <dt class="t">heuristics</dt><dd>Each person uses their own heuristics to weigh what they invested against what they got.</dd>
+          <dt>perceived value <span class="xtag">standard</span></dt><dd><code>perceived value = total perceived benefits − total perceived costs</code>. This formalises the student cost–benefit answers; it was not written on the board.</dd>
+          <dt>cost per use <span class="xtag">standard</span></dt><dd><code>cost per use = price ÷ number of uses over the product's life</code>. A more durable product has a lower cost per use, so it delivers higher value. Built from student answers in S1.</dd>
+        </dl>
+      </div>
+      <div class="cheat-card">
+        <h3>CUSTOMER CENTRICITY (S1)</h3>
+        <dl>
+          <dt class="t">process</dt><dd>Identify <strong>pain points</strong> → map <strong>needs, wants and demands</strong> → deliver. The gap opens when the firm doesn't know what the customer wants.</dd>
+          <dt class="t">business benefits</dt><dd>The firm produces only what customers want, so <strong>inventory falls</strong> and customisation covers mismatches. The aim is the right product, to the right customer, in the right way, which <strong>lowers marketing cost</strong>.</dd>
+          <dt>evolution of philosophy</dt><dd><code>product / production concept</code> → make what the customer wants → <code class="t">co-creation &amp; co-branding</code>.</dd>
+          <dt class="t">hard to do</dt><dd>Many firms try, few succeed. Those that do, such as Zepto and Zomato, perform excellently.</dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="cheat-grid two">
+      <div class="cheat-card">
+        <h3>WHAT MAKES A GOOD CAMPAIGN (S2 BRAINSTORM)</h3>
+        <ul>
+          <li><strong>Recall, recognition, retention</strong>: linked to the brand equity model.</li>
+          <li><strong>Nostalgia, relatability</strong>: Amul.</li>
+          <li><strong>Social / topical message</strong>: Amul cartoons. One good aspect, not a requirement.</li>
+          <li><strong>Celebrity, aspiration</strong>: the Santoor "mom".</li>
+          <li><strong>Emotional hook + functional promise</strong>: Maggi 2-minute noodles.</li>
+          <li><strong>Psychographics</strong>: interests and past experience build retention.</li>
+          <li><strong>Targeting</strong>: however good the campaign, it fails without targeting.</li>
+          <li><strong>USP</strong>, reframed as <strong>PoD</strong> (Points of Differentiation) + <strong>PoP</strong> (Points of Parity). Highlight both.</li>
+          <li><strong>Lower relative cost</strong>: Jio's very low data prices.</li>
+          <li>The instructor's cycle: <code>Marketing → Creativity → Social Change → Marketing</code>, e.g. the Save Water campaign.</li>
+        </ul>
+      </div>
+      <div class="cheat-card">
+        <h3>WHEN IS MARKETING NEEDED? PRODUCT LIFE CYCLE (S2)</h3>
+        <dl>
+          <dt>main role</dt><dd><strong>Familiarisation</strong>: introduce the product to people who don't know it yet.</dd>
+          <dt>introduction</dt><dd><strong>Invest more in advertising</strong>: unaware people cannot convert. Examples: EVs; printers, whose buyers don't know the specs.</dd>
+          <dt class="t">growth</dt><dd>Word of mouth takes over, and customers become the "advertisement vehicle". Example: EVs 7–10 years ago vs today.</dd>
+          <dt>maturity</dt><dd>Well known, repeat buying slows → <strong>product extensions</strong>.</dd>
+          <dt>decline</dt><dd>Not elaborated in class.</dd>
+          <dt class="t">innovation extends the cycle</dt><dd>Phones (customers keep upgrading); ChatGPT and rival AI apps adding features daily. The more you innovate, the longer the cycle.</dd>
+        </dl>
+      </div>
+    </div>
+
+    <h3 class="sub">FIVE TYPES OF CUSTOMER VALUE (S2)</h3>
+    <div class="table-wrap">
+      <table class="dt">
+        <thead><tr><th>Type</th><th>What it is</th><th>Lecture example</th></tr></thead>
+        <tbody>
+          <tr><td>Functional</td><td>Practical usefulness: quality, performance, features, reliability</td><td>Printer, laptop: show how it will be useful</td></tr>
+          <tr><td>Emotional</td><td>Feelings, happiness, nostalgia; your first purchase is value "no money can buy"</td><td>Vintage products and vintage museums</td></tr>
+          <tr><td>Social</td><td>Social perception and impact of the purchase; buyers feel they contribute</td><td>Green and sustainable products, sustainable fashion</td></tr>
+          <tr><td>Economic</td><td>Cost–benefit: how much I pay vs how much I get</td><td>Perceived benefits − perceived costs <span class="xtag">standard</span></td></tr>
+          <tr><td>Perceived / innovative</td><td>Overall judgement, including how innovative the offering is</td><td>Apple ecosystem across iPhone generations "17, 18, 19, 20"</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-key">The ideal campaign embeds all five, which is "easier said than done". The list is "not exhaustive".</p>
+
+    <h3 class="sub">MARKETING MYOPIA: PRODUCT DEFINITION vs MARKET DEFINITION (S2)</h3>
+    <div class="table-wrap">
+      <table class="dt">
+        <thead><tr><th>Company</th><th>Product definition (myopic)</th><th>Market definition (customer-centric)</th></tr></thead>
+        <tbody>
+          <tr><td>Union Pacific Railroad</td><td class="on">We run a railroad</td><td class="o1">We are a people-and-goods mover</td></tr>
+          <tr><td>Xerox</td><td class="on">We make copying equipment</td><td class="o1">We help improve office productivity</td></tr>
+          <tr><td>Paramount Pictures</td><td class="on">We make movies</td><td class="o1">We market entertainment</td></tr>
+          <tr><td>Encyclopaedia Britannica</td><td class="on">We sell encyclopedias</td><td class="o1">We distribute information</td></tr>
+          <tr><td>Carrier <span class="xtag">textbook</span></td><td class="on">We make air conditioners and furnaces</td><td class="o1">We provide climate control in the home</td></tr>
+          <tr><td>Netflix (class link)</td><td class="on">We promote our series and episodes</td><td class="o1">We are selling entertainment, not movies</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-key">Carrier's market definition is the standard textbook (Kotler) version; the class did not reach it. Why the market definition wins: it says what the product is <em>used for</em> and which customer is targeted (a student, S2).</p>
+
+    <div class="note">
+      <p>Brands, campaigns and the algorithm (S1):</p>
+      <ul>
+        <li><strong>Brands carry stories</strong>: Amul's legacy, Louis Vuitton.</li>
+        <li><strong>Fevicol's rural carpenter</strong>: not "scientifically" literal, but it makes the brand and tagline stick.</li>
+        <li><strong>Mahindra Scorpio launch</strong>: creativity in the automobile category.</li>
+        <li><strong>Red Bull</strong> sells through extreme sports (skydiving, skiing), not the drink.</li>
+        <li><strong>Instagram / OTT algorithm</strong>: linger on content and you get more of it. "Old model: same ads for everyone; new model: precisely what you look for."</li>
+        <li><strong>Targeting</strong>: don't show luxury ads to someone uninterested in luxury; show Tata Tea to a tea lover.</li>
+      </ul>
+    </div>
+
+    <div class="note">
+      <p>Value is in the eye of the buyer (S1):</p>
+      <ul>
+        <li><strong>PVR ticket ₹400–500</strong>: the value is the memories and emotional attachment, if the movie is good.</li>
+        <li><strong>New Year travel</strong>: the occasion changes the value of the same trip, so people pay far more.</li>
+        <li><strong>Phones</strong>: a regular or Xiaomi buyer values function (calls, apps). An iPhone buyer adds camera quality and the Apple ecosystem.</li>
+        <li><strong>Quick commerce</strong> (Zepto, Blinkit, Zomato, Swiggy): customers pay <strong>₹10–20 extra</strong> because their time matters more than the surcharge.</li>
+      </ul>
+    </div>
+
+    <div class="note">
+      <p>Customer-centricity stories (S1):</p>
+      <ul>
+        <li><strong>Ritz-Carlton and Marriott</strong>: <strong>anticipated services</strong>, add-ons before you ask, based on knowing your behaviour.</li>
+        <li><strong>The instructor's leather outlet</strong>: the shop didn't stock the bag in his photo, so it offered customisation to match it. That changed his perception of the store.</li>
+        <li><strong>Lenskart</strong>: AI try-on and customised specs.</li>
+      </ul>
+    </div>
+
+    <div class="note">
+      <p>Repeated points from S2:</p>
+      <ul>
+        <li><strong>"The easier it looks, the more complicated and complex the phenomenon of marketing is."</strong></li>
+        <li><strong>Domino's Friday-evening emails</strong> (loyalty points, offers): marketing as familiarisation.</li>
+        <li><strong>"Unless we understand who we are, we can't market well."</strong> Netflix: "we are selling entertainment, not movies."</li>
+        <li><strong>Q&amp;A</strong>: product-first marketers <em>can</em> succeed, but the market-driven approach is recommended as more relevant, more appealing and better for positioning.</li>
+      </ul>
+    </div>
+
+    <h3 class="sub">WORKED EXAMPLES</h3>
+    <details class="worked">
+      <summary>Write a market definition for Netflix and for one other brand from the myopia table.<span class="tag">S2 3 Dec</span></summary>
+      <ol>
+        <li>Start from the <code>product definition</code>: Netflix "promotes our series and episodes". That is not wrong, but it is myopic.</li>
+        <li>Ask what the customer <em>uses</em> it for and who is targeted (a student's test, S2). People want entertainment, not a catalogue.</li>
+        <li>Netflix: <code class="t">we are selling entertainment, not movies</code>. This gives a larger emotional and functional hook.</li>
+        <li>Paramount follows the same move: <code>we make movies</code> → <code class="t">we market entertainment</code>. Britannica: <code>we sell encyclopedias</code> → <code class="t">we distribute information</code>.</li>
+        <li>The Q&amp;A point: positioning Netflix around entertainment beats positioning it narrowly, e.g. as a sports-content provider.</li>
+      </ol>
+      <p class="answer">Netflix: entertainment, not movies · Paramount: entertainment · Britannica: distributing information</p>
+    </details>
+    <details class="worked">
+      <summary>Classify the PVR ticket, the iPhone and sustainable fashion by value type.<span class="tag">S1 2 Dec · S2 3 Dec</span></summary>
+      <ol>
+        <li><strong>PVR ticket (₹400–500)</strong>: you pay for the memories and emotional attachment → <strong>emotional</strong> value (S1).</li>
+        <li><strong>iPhone</strong>: users stay in the ecosystem across generations "17, 18, 19, 20" because of innovation → <strong>perceived / innovative</strong> value (S2). It also carries functional value (camera, picture quality), which is what lifts it above a purely functional phone (S1).</li>
+        <li><strong>Sustainable fashion</strong>: buyers feel they contribute to society → <strong>social</strong> value (S2).</li>
+        <li>One product can carry several types at once. The list is not exhaustive.</li>
+      </ol>
+      <p class="answer">PVR → emotional · iPhone → perceived/innovative (+ functional) · sustainable fashion → social</p>
+    </details>
+    <details class="worked">
+      <summary>A product is in the introduction stage (EVs, a printer). What should marketing spend on, and why?<span class="tag">S2 3 Dec</span></summary>
+      <ol>
+        <li>In the introduction stage customers don't know the product's nuances. Printer buyers don't know the technical specifications.</li>
+        <li>Marketing's main role here is <strong>familiarisation</strong>.</li>
+        <li>So <strong>invest more in advertising</strong>: unaware people cannot convert.</li>
+        <li>Later, in growth, word of mouth takes over and customers become the "advertisement vehicle" (EVs 7–10 years ago vs today).</li>
+        <li>The class applied the same logic to Netflix, which was in the introduction stage in India and had to give the audience what it wanted.</li>
+      </ol>
+      <p class="answer">Advertising / awareness: unaware people cannot convert</p>
+    </details>
+  </div>
+  <div class="wrap-wide"><p class="module-tag" style="margin-top:18px">Auto-checked against the lecture notes: <a href="https://github.com/n0tv1cky/msdsm-notes/blob/main/term2/dsm201-marketing-management/lectures/DSM-201-1_2026-12-02_Purvendu-Sharma.md" style="color:inherit">S1</a> · <a href="https://github.com/n0tv1cky/msdsm-notes/blob/main/term2/dsm201-marketing-management/lectures/DSM-201-2_2026-12-03_Purvendu-Sharma.md" style="color:inherit">S2</a></p></div>
+</section>
+
+<!-- ============ m2: 2 · Frameworks & Netflix ============ -->
+<section class="module" id="m2">
+  <div class="wrap-wide">
+    <div class="module-head">
+      <p class="module-tag">S1 (2 Dec) · S2 (3 Dec) · S3–4 (4 Dec) · S5 (7 Dec) · S8 (21 Dec) — Purvendu Sharma</p>
+      <h2>Strategic frameworks through the Netflix India case</h2>
+      <p class="lede">SWOT, CAGE, PEST, VRIO, Five Forces, 5C and Ansoff, all run on one question: can a global premium brand convince a price-sensitive Indian customer that its <code class="t">value</code> beats its <code>price</code>?</p>
+    </div>
+
+    <div class="cheat-grid">
+      <div class="cheat-card">
+        <h3>POSITION LENSES</h3>
+        <dl>
+          <dt>SWOT (S1 preview, S2)</dt><dd><strong>S, W = internal</strong>; <strong>O, T = external</strong>. Threats are where competitor benchmarking comes in. Shows where the firm stands relative to competitors. There is no single "correct" conclusion.</dd>
+          <dt>VRIO (S3–4)</dt><dd>Valuable · Rare · Inimitable · Organised. Asks whether a resource gives a <strong>sustained</strong> competitive advantage.</dd>
+          <dt>Porter's Five Forces</dt><dd>Threat of new entrants · supplier power · buyer power (its strength depends on the market) · substitutes · rivalry (S5 recap). Used briefly: FanCode, a new entrant, streams live F1 (S3–4).</dd>
+          <dt>Ansoff matrix (S2)</dt><dd>Market penetration · product development · market development · diversification. Entering a new market means <strong>adapting the portfolio to local sentiment</strong>. The instructor does not see this diluting a global premium image.</dd>
+        </dl>
+      </div>
+      <div class="cheat-card">
+        <h3>ENVIRONMENT LENSES</h3>
+        <dl>
+          <dt>macro vs micro (S3–4)</dt><dd><strong>Macro</strong>: outside the firm's control → <code>PEST</code>. <strong>Micro</strong>: closer to the firm, somewhat more control → <code>5C</code>. Use both for a complete analysis.</dd>
+          <dt>PEST</dt><dd>Political/legal · Economic · Social · Technological. A scan of the macro-environment.</dd>
+          <dt>5C (S3–4, S8)</dt><dd>Company · customers · competitors · collaborators · context. Context is usually read with PEST/PESTEL. S2 listed only the first four. Presentation rule: <strong>"one or two strong points per C"</strong> (S8).</dd>
+          <dt>CAGE (S2 preview, S3–4)</dt><dd>Cultural · Administrative · Geographic · Economic <strong>distance</strong> between the home market and the target market. Used for international entry and works for any industry (the instructor's example: automobiles).</dd>
+        </dl>
+      </div>
+      <div class="cheat-card">
+        <h3>VALUE BEATS PRICE (S3–4)</h3>
+        <dl>
+          <dt class="t">economic distance</dt><dd><code class="t">perceived value (economic + emotional + psychological + …)</code> ≥ <code>price paid</code>. The customer's heuristic: "I pay about ₹200 a month. Is it worth it?" They judge by how much they watch and what they get back.</dd>
+          <dt>POPs vs PODs</dt><dd>Points of parity are <strong>necessary</strong>. Points of differentiation <strong>matter more</strong>, e.g. "content available <em>only</em> on Netflix". Communicate them clearly, convincingly and persuasively.</dd>
+          <dt>rare ≠ inimitable</dt><dd>Rare = scarce now. Inimitable = others cannot copy it. Rarity "precedes" inimitability. Rarity is <strong>customer-defined</strong>, by segment and context. It is not permanent: first-mover advantage erodes, so firms must keep innovating (S5).</dd>
+          <dt>choosing a framework</dt><dd>"There is <strong>no standard formula</strong>." Most frameworks fit most cases (SWOT or 5C on JioHotstar or American Well). Choose by what you want to examine. Frameworks help you understand and assess; they do not always give a solution.</dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="cheat-grid two">
+      <div class="cheat-card">
+        <h3>NETFLIX SWOT · INTERNAL (S2)</h3>
+        <dl>
+          <dt>strengths (groups)</dt><dd>Global premium brand · originals · ad-free on all listed India plans · recommendation engine (the instructor noted that competitors have one too) · seamless UI and high video quality · downloads on mobile plans</dd>
+          <dt>weaknesses: the instructor's "bigger picture"</dt>
+          <dd><ul>
+            <li><strong>1</strong> No live sports or cricket in a cricket-dominant country.</li>
+            <li><strong>2</strong> Limited regional content vs JioHotstar, ZEE5 and Prime, which compete even at lower prices.</li>
+            <li><strong>3</strong> Price points above competitors.</li>
+            <li><strong>4</strong> Data and bandwidth: users cannot spend <strong>1–2 GB per hour</strong>; competitors offer data-saver packs.</li>
+            <li><strong>5</strong> Card payments when Indians preferred UPI (since added).</li>
+            <li><strong>6</strong> Not a first mover. Introduction-stage logic: give the audience local content, sports, UPI and low-data viewing.</li>
+          </ul></dd>
+          <dt>weaknesses (students)</dt><dd>Content overlap (the same series on YouTube and Netflix) → cannibalisation · choice overload: users spend time searching instead of watching (true of all OTTs)</dd>
+        </dl>
+      </div>
+      <div class="cheat-card">
+        <h3>NETFLIX SWOT · EXTERNAL (S2)</h3>
+        <dl>
+          <dt>opportunities</dt><dd>Sports and cricket content (raised by the class; the instructor: this weakness "is also a key opportunity") · regional and local-language content · turning strengths into a stronger Indian brand</dd>
+          <dt>threats</dt><dd>JioHotstar, ZEE5, Prime and their lower prices · <strong>proxy competitors</strong> Spotify and Apple Music, which compete for entertainment time and spend</dd>
+          <dt class="t">student counterpoints</dt><dd><strong>Data:</strong> a separate <strong>480p</strong> plan for data-conscious users, with no compromise on content. <strong>Sports:</strong> Netflix tried WWE live streams, but wrestling viewership in India declined. The instructor added that football and other popular sports are still not clearly on Netflix.</dd>
+          <dt>case exhibit</dt><dd>A one-month free plan, then tiers of 1, 2 or 4 screens. Students read these as limiters on mass reach. India has ~1 billion mobile subscribers (case figure).</dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="cheat-grid two">
+      <div class="cheat-card">
+        <h3>HOW NETFLIX CREATES VALUE (S3–4)</h3>
+        <ul>
+          <li><strong>Search and watch history</strong> → genre preference (horror, adventure). <strong>Regional patterns</strong> → individual taste.</li>
+          <li><strong>Trailer + "add to watchlist"</strong>, then a release-day notification ("out on 6 December").</li>
+          <li><strong>Collaborative filtering</strong>: "people who watched X also watched Y and Z".</li>
+          <li><strong>Genre tags</strong> (thriller, action, suspense) make discovery easier. Home-page rows such as "because you liked this…" say <code class="t">you are valuable to us</code>.</li>
+          <li><strong>Topic modelling and sentiment analysis</strong> on data from thousands of customers. Promotions then carry that sentiment so they strike a chord. Flagged as especially relevant for this cohort.</li>
+          <li>Seen as untapped: edutainment for under-15s, content for older viewers, a prime-time 6:00–9:30 pm family slot.</li>
+        </ul>
+      </div>
+      <div class="cheat-card">
+        <h3>RECOMMENDATIONS FOR INDIA (S3–4)</h3>
+        <dl>
+          <dt>students</dt><dd><ul>
+            <li>Premium early-access or pay-per-view rental of strong films.</li>
+            <li>Telecom bundling: Jio bundles JioHotstar and Airtel bundles Prime, but <strong>no operator bundles Netflix</strong>.</li>
+            <li>Live shows, as in the SonyLIV model (<em>Indian Idol</em>, dance shows).</li>
+            <li>Double down on stand-up comedy · live F1 (now on FanCode).</li>
+            <li>Reels and YouTube Shorts · mood-based sorting ("rainy day, calming movies") · Instagram discovery links into the app, as Myntra does.</li>
+          </ul></dd>
+          <dt>instructor</dt><dd><ul>
+            <li>Games, simulations and event collaborations to build <strong>salience</strong>.</li>
+            <li>A yearly plan · AI/VR-based recommendations · café and restaurant live events · event-based promotions.</li>
+          </ul></dd>
+        </dl>
+      </div>
+    </div>
+
+    <h3 class="sub">CAGE × NETFLIX IN INDIA (S3–4, S5 RECAP)</h3>
+    <div class="table-wrap">
+      <table class="dt">
+        <thead><tr><th>Distance</th><th>What it measures</th><th>Netflix in India</th><th>Gap to close</th></tr></thead>
+        <tbody>
+          <tr><td>C · Cultural</td><td>Language, values, tastes, diversity</td><td>Multilingual India; the early catalogue was mostly English. No daily soaps, though some big Indian hits.</td><td>More multilingual, multi-genre content</td></tr>
+          <tr><td>A · Administrative</td><td>Regulation, policy, law</td><td>Content selection must follow censorship rules to avoid <strong>litigation and penalties</strong></td><td>Study how competitors comply with the same rules</td></tr>
+          <tr><td>G · Geographic</td><td>Reach, infrastructure, urban vs rural</td><td>Urban-dominant; weak in rural areas and tier-3/4 cities. Rural internet penetration is rising.</td><td>Is rural an unaddressed gap, and the next PLC step?</td></tr>
+          <tr><td>E · Economic</td><td>Income, price sensitivity, purchasing power</td><td>Indian consumers are more price-sensitive than US consumers</td><td>Justify the price by communicating value</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="sub">PEST × NETFLIX IN INDIA (S3–4)</h3>
+    <div class="table-wrap">
+      <table class="dt">
+        <thead><tr><th>Factor</th><th>Points for Netflix</th><th>So what</th></tr></thead>
+        <tbody>
+          <tr><td>P · Political / legal</td><td>Content interpretation, censorship, market access, production rules, <strong>licensing policies</strong>, locking or blocking of certain content</td><td>Hits the whole OTT industry; a global brand going local faces different rules</td></tr>
+          <tr><td>E · Economic</td><td>Price is critical; Indian prices are compared with US prices. <strong>Offer-driven switching</strong>: if JioHotstar, Disney, ZEE5 or SonyLIV offer similar content cheaper, viewers switch.</td><td>Prices must be competitive</td></tr>
+          <tr><td>S · Social</td><td>Most shows are in English, a barrier for much of the population. Localised and regional content was historically limited and is growing gradually.</td><td>Align with Indian preferences and diversity</td></tr>
+          <tr><td>T · Technological</td><td><strong>Mobile-first</strong>; few people hold international cards. Mobile subscriptions and UPI are the easiest payment routes.</td><td>Ties back to Economic</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="sub">VRIO × NETFLIX (S3–4)</h3>
+    <div class="table-wrap">
+      <table class="dt">
+        <thead><tr><th>Test</th><th>Question</th><th>Netflix application</th></tr></thead>
+        <tbody>
+          <tr><td>V · Valuable</td><td>Does it create value for the customer?</td><td>Exclusive content not offered by other OTTs; personalised recommendations (case Exhibit 1)</td></tr>
+          <tr><td>R · Rare</td><td>Is it scarce or unique? Rarity builds recognition.</td><td>Aim: when people think of certain content, they think "Netflix" only</td></tr>
+          <tr><td>I · Inimitable</td><td>Is it hard for competitors to copy?</td><td>Premium, subscription-only revenue model. <span style="color:var(--rust)">Sports tie-ups are imitable → no differentiation.</span></td></tr>
+          <tr><td>O · Organised</td><td>Is the firm set up to exploit it?</td><td>Open question: can Netflix handle low data consumption and selective content locking?</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="sub">DECISION TABLE: YEARLY VS MONTHLY SUBSCRIPTION (S3–4)</h3>
+    <div class="table-wrap">
+      <table class="dt">
+        <thead><tr><th>Position</th><th>Argument</th></tr></thead>
+        <tbody>
+          <tr><td>Against yearly</td><td>Netflix's appeal is flexibility: users quit in any month, e.g. during exams, and there is <strong>no pause</strong>. Locking people in removes that.</td></tr>
+          <tr><td>For yearly</td><td>Accounts are shared by a family or household, so someone is always watching.</td></tr>
+          <tr><td>Concern</td><td>A larger upfront payment deters a <strong>price-sensitive</strong> market.</td></tr>
+          <tr><td style="color:var(--teal)">Instructor's resolution</td><td>Offer <strong>both</strong> and let customers choose. Reward yearly commitment with extra benefits or discounts, because keeping customers longer is valuable.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="sub">5C BRAND PRESENTATIONS: ONE LESSON EACH (S8)</h3>
+    <div class="table-wrap">
+      <table class="dt">
+        <thead><tr><th>Group · brand</th><th>Sharpest C</th><th>Lesson</th></tr></thead>
+        <tbody>
+          <tr><td>Group 1 · Nike</td><td>Company / collaborators</td><td>Owns <strong>zero factories</strong>: R&amp;D, design and brand. Makes only soles in-house; contract manufacturers do the rest.</td></tr>
+          <tr><td>Group 2 · Zomato</td><td>Collaborators</td><td><span style="color:var(--rust)">Dependence on delivery partners is a weakness</span>: a late delivery hurts the experience even when the restaurant is not at fault.</td></tr>
+          <tr><td>Group 3 · Royal Enfield</td><td>Customers</td><td>Sells "an emotion and a lifestyle", not transport: identity, pride, the riders' family.</td></tr>
+          <tr><td>Group 4 · boAt</td><td>Customers / competitors</td><td>Found the <strong>gap in the middle</strong> between JBL/Apple and cheap local earphones: ₹800–2,500. First mover in 2016; now crowded (Noise, Boult, Fire-Boltt, Mivi).</td></tr>
+          <tr><td>Group 5 · Reliance Jio</td><td>Customers</td><td>Launched 2016. Free data → very low <strong>switching costs</strong>; shifted use from calls to data.</td></tr>
+          <tr><td>Group 6 · Domino's</td><td>Company / context</td><td>"30 minutes or it's free". Indian localisation: FSSAI rules require certain wheat to be sourced locally. Globally, conveyor ovens cook a pizza in about 8 minutes.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-key">The instructor mapped Zomato's context (changing food preferences, smartphones, digital payments, competition, regulation) straight onto PEST. That is the 5C ↔ PEST link. Royal Enfield is his usual STP example.</p>
+
+    <div class="note">
+      <p>The difficult customer (S1, S3–4):</p>
+      <ul>
+        <li>The instructor plays the price-sensitive customer: <strong>"I'm a difficult customer, convince me to subscribe."</strong> About half the class raised hands as Netflix fans (S1). By the end of S3–4 he was <strong>still unconvinced</strong>.</li>
+        <li><strong>The ad paradox</strong>: marketers curate ads, yet consumers pay subscriptions specifically to avoid them (S1).</li>
+        <li><strong>Like-for-like comparison</strong>: a student prefers <code>₹149</code> with no ads over <code>₹79</code> with about 10 ads in a 1.5-hour movie. Another counted 7–8 ads in a 2-hour movie. Once ad-free tiers are compared, competitors look costlier and "Netflix is too expensive" weakens (S1).</li>
+      </ul>
+    </div>
+
+    <div class="note">
+      <p>Comparative, not isolated (S2):</p>
+      <ul>
+        <li><strong>"Learn from competitors; do not copy them."</strong> Netflix is not a first mover, so study what worked for incumbents and fill the gaps. Evaluated in isolation Netflix does well, so the analysis must be comparative.</li>
+        <li><strong>The OTT industry is offer-driven</strong>: if IPL moved to Netflix, people would switch. The instructor stated that only ZEE5 had FIFA World Cup rights, so viewers, himself included, paid more for it.</li>
+        <li><strong>A subscription spike is paid-for acquisition.</strong> Retain those users with continuous content, or churn will be huge.</li>
+        <li><strong>The 480p plan keeps quality premium</strong>, like luxury brands staying distinct from commodities.</li>
+        <li>Position Netflix around <strong>entertainment</strong>, not narrowly as a sports-content provider: "we are selling entertainment, not movies".</li>
+      </ul>
+    </div>
+
+    <div class="note">
+      <p>Fit, parity and exclusivity (S3–4):</p>
+      <ul>
+        <li><strong>Panchayat debate</strong>: it fits Prime Video (e-commerce bundle pull; rural targeting through MX Player and short video). <strong>"Don't disturb the rhythm."</strong> Platform–content–audience fit matters.</li>
+        <li><strong>Telecom price parity</strong>: "three or four" players with near-identical monthly plans. When prices converge, competition moves to bundles and value. OTT prices differ only marginally, so content decides.</li>
+        <li><strong>Exclusivity</strong>: Discovery and National Geographic offer content no one else has; luxury "rare editions" are protected from imitation; vintage and heritage products cannot be replicated.</li>
+        <li><strong>"Not an unfair market"</strong>: if customers want content only Netflix has, preference outweighs price. Create the feeling "by not watching this, you're missing out."</li>
+        <li><strong>OTT loyalty is low</strong>: Apple and Adidas have a "cult" following that no OTT has.</li>
+        <li>Netflix showcasing its engineering is not advertising, but it becomes <strong>e-WOM</strong>, a "proxy for advertising".</li>
+        <li><strong>ChatGPT and Claude</strong>: a macro (technological) shift that reshaped an industry in three years.</li>
+      </ul>
+    </div>
+
+    <h3 class="sub">WORKED EXAMPLES</h3>
+    <details class="worked">
+      <summary>Build the one-slide Netflix SWOT.<span class="tag">S1 assignment · built in S2</span></summary>
+      <ol>
+        <li><strong>Split first:</strong> S and W are internal (what Netflix controls); O and T are external (the market, the competitors).</li>
+        <li><strong>S:</strong> global premium brand, originals, ad-free on all India plans, recommendation engine, seamless UI and video quality, downloads on mobile plans.</li>
+        <li><strong>W:</strong> lead with the instructor's bigger picture: no live sports, thin regional content, price above rivals, 1–2 GB per hour data use, cards over UPI (since fixed), not a first mover. Add the students' points: content overlap and cannibalisation, choice overload.</li>
+        <li><strong>O:</strong> sports and cricket (the biggest weakness doubles as the key opportunity), regional content, turning strengths into a stronger Indian brand.</li>
+        <li><strong>T:</strong> JioHotstar, ZEE5, Prime and their lower prices; proxy competitors Spotify and Apple Music.</li>
+        <li><strong>Close with the purpose:</strong> where Netflix stands relative to competitors. No single "correct" conclusion.</li>
+      </ol>
+      <p class="answer">four comparative quadrants on one slide · internal S/W vs external O/T · weaknesses benchmarked against JioHotstar, ZEE5 and Prime</p>
+    </details>
+    <details class="worked">
+      <summary>VRIO test: is "sign a sports deal" a source of sustained advantage for Netflix?<span class="tag">S2 · S3–4</span></summary>
+      <ol>
+        <li><strong>Valuable?</strong> Yes. India is cricket-dominant, and the industry is offer-driven: if IPL moved to Netflix, people would switch (S2).</li>
+        <li><strong>Rare?</strong> Not for Netflix. JioHotstar already has IPL, India matches and the World Cup, and FanCode streams live F1 (S1, S3–4).</li>
+        <li><strong>Inimitable?</strong> <span style="color:var(--rust)">No.</span> "Competitors tying up with sports content is imitable, so it gives no differentiation" (S3–4). Rights move between platforms, as with the FIFA World Cup on ZEE5, as the instructor stated (S2).</li>
+        <li><strong>Organised?</strong> Moot once the I test fails. The WWE attempt also faded as wrestling viewership declined (S2).</li>
+        <li>An event spike is paid-for acquisition and churns without continuous content. Positioning on entertainment beats positioning as a sports provider (S2).</li>
+      </ol>
+      <p class="answer">No: valuable but neither rare nor inimitable → at best a point of parity, not a POD</p>
+    </details>
+    <details class="worked">
+      <summary>Would <em>Panchayat</em> have done better on Netflix? Argue with CAGE and platform fit.<span class="tag">S3–4</span></summary>
+      <ol>
+        <li><strong>Cultural:</strong> Netflix's catalogue is mostly English and Hindi, with little regional-language content, so a rural-setting show lacks a matching audience there.</li>
+        <li><strong>Geographic:</strong> Netflix is urban-dominant and weak in rural areas and tier-3/4 cities. Prime is already targeting those audiences on purpose (it acquired MX Player and added a short-video format).</li>
+        <li><strong>Economic:</strong> Prime is a bundle of video and e-commerce, so it pulls shoppers into video (it promoted <em>The Family Man</em> inside the shopping app). Netflix has no e-commerce presence.</li>
+        <li><strong>Administrative:</strong> not a differentiator. Censorship and licensing rules hit every OTT (PEST).</li>
+        <li><strong>Fit:</strong> it is a Prime original and would never be licensed to a rival, just as Netflix keeps <em>Sacred Games</em> and <em>Kota Factory</em>. On Prime it helped both viewership and e-commerce reach.</li>
+      </ol>
+      <p class="answer">No: the content–platform–audience mapping is already right on Prime. "Don't disturb the rhythm."</p>
+    </details>
+  </div>
+  <div class="wrap-wide"><p class="module-tag" style="margin-top:18px">Auto-checked against the lecture notes: <a href="https://github.com/n0tv1cky/msdsm-notes/blob/main/term2/dsm201-marketing-management/lectures/DSM-201-1_2026-12-02_Purvendu-Sharma.md" style="color:inherit">S1</a> · <a href="https://github.com/n0tv1cky/msdsm-notes/blob/main/term2/dsm201-marketing-management/lectures/DSM-201-2_2026-12-03_Purvendu-Sharma.md" style="color:inherit">S2</a> · <a href="https://github.com/n0tv1cky/msdsm-notes/blob/main/term2/dsm201-marketing-management/lectures/DSM-201-3-4_2026-12-04_Purvendu-Sharma.md" style="color:inherit">S3-4</a> · <a href="https://github.com/n0tv1cky/msdsm-notes/blob/main/term2/dsm201-marketing-management/lectures/DSM-201-5_2026-12-07_Purvendu-Sharma.md" style="color:inherit">S5</a> · <a href="https://github.com/n0tv1cky/msdsm-notes/blob/main/term2/dsm201-marketing-management/lectures/DSM-201-8_2026-12-21_Purvendu-Sharma.md" style="color:inherit">S8</a></p></div>
+</section>
+
+<!-- ============ m3: 3 · American Well ============ -->
+<section class="module" id="m3">
+  <div class="wrap-wide">
+    <div class="module-head">
+      <p class="module-tag">S5 (7 Dec) · S6 (10 Dec) — Purvendu Sharma</p>
+      <h2>American Well: value for every stakeholder, risk and revenue</h2>
+      <p class="lede">Build up the story from value to patients, doctors and insurers first, then follow the money: the HIC carries the risk and earns the larger share, while AW collects safe recurring revenue.</p>
+    </div>
+
+    <div class="cheat-grid">
+      <div class="cheat-card">
+        <h3>THE 5C MAP (S5) — best-fit framework for this case</h3>
+        <dl>
+          <dt class="t">Customers</dt><dd>patient segments (next card)</dd>
+          <dt>Company</dt><dd>American Well (AW), the online consultation platform</dd>
+          <dt>Collaborators</dt><dd>health insurance companies (HICs)</dd>
+          <dt>Competitors</dt><dd>other providers, <strong>including in-person doctors and clinics</strong></dd>
+          <dt>Context</dt><dd>healthcare norms, technology, local setting (e.g. India)</dd>
+          <dt>PEST link</dt><dd>COVID / Zoom = the <strong>Technological</strong> factor at work. Online consults were rare ~15 years ago.</dd>
+        </dl>
+      </div>
+      <div class="cheat-card">
+        <h3>SEQUENCE + SEGMENTS (S5)</h3>
+        <ul>
+          <li><strong>(1) First principle:</strong> <code class="t">value</code> for each stakeholder → <strong>(2)</strong> 5C → <strong>(3)</strong> PEST lens (macro and micro).</li>
+          <li>"Build up the story" <strong>before</strong> recommending.</li>
+          <li>Segments (they overlap): students · working professionals · regular patients (follow-ups) · elderly · travellers (instructor-added).</li>
+          <li>Ask <strong>"when, in what situations would I use it?"</strong> before "what benefit?"</li>
+          <li>Aim: a desirable <strong>mapping</strong> of value between doctors and patients. The more customer-centric the service, the greater the benefit.</li>
+        </ul>
+      </div>
+      <div class="cheat-card">
+        <h3>BUSINESS MODEL (S6)</h3>
+        <ul>
+          <li>Members pay the insurer. Non-members pay a <strong>co-pay per visit</strong>.</li>
+          <li>The HIC pays the doctors.</li>
+          <li>AW takes <code>upfront + recurring</code> revenue from <strong>both</strong> patient groups.</li>
+          <li>AW <strong>"plays smart"</strong>: low investment, a safe zone.</li>
+          <li><strong>The HIC is the risk bearer.</strong> It takes the losses if there is no break-even, and its image is at stake. It also handles onboarding, issue resolution, over/underuse, pricing and doctor quality.</li>
+          <li>Instructor: so the HIC <em>should</em> expect the larger profit. Counter-view: AW brought the innovation (the class was polled).</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cheat-grid">
+      <div class="cheat-card">
+        <h3>WHY HICs COLLABORATE (S6)</h3>
+        <dl>
+          <dt>backdrop (case, via a student)</dt><dd>around 2008 costs rose and people avoided doctors. <strong>17%</strong> of Americans under 65 were uninsured.</dd>
+          <dt>listed</dt><dd>cost benefit · onboarding the uninsured · revenue · retention and acquisition</dd>
+          <dt class="t">the answer he wanted</dt><dd><strong>public image</strong>: seen as co-creator of a breakthrough innovation</dd>
+          <dt>"idealistic"</dt><dd>the claim that HICs would balance over- and underuse</dd>
+        </dl>
+      </div>
+      <div class="cheat-card">
+        <h3>ADVERTISE? EXPAND? (S6)</h3>
+        <ul>
+          <li><strong>Who advertises:</strong> the HIC is the larger risk bearer, so it leads <strong>D2C/B2C</strong> marketing. HIC = B2C, AW = B2B. Co-brand with a small "powered by AW" / "in partnership with" tag.</li>
+          <li><strong>Retail clinics, kiosks:</strong> acquisition tools, because people get to experience the service.</li>
+          <li><strong>Specialists:</strong> create friction, unclear co-pays and caps.</li>
+          <li><strong>Pharmacies:</strong> why would they join with no co-pay?</li>
+          <li>Verdict: the HIC would not add complexity while it is bearing the risk.</li>
+        </ul>
+      </div>
+      <div class="cheat-card">
+        <h3>DIFFUSION + PERCEPTUAL MAPS (S6)</h3>
+        <ul>
+          <li>Innovators → early adopters (UPI, ChatGPT) → <strong>early majority</strong> (where AW wants to be) → late majority → laggards. The last two need an attitudinal shift.</li>
+          <li>Risk: by partnering, AW <strong>shares its innovation</strong> with the HIC.</li>
+          <li><strong>Perceptual map</strong> = a two-axis chart of your offering vs competitors on attributes customers care about. Positions in class were illustrative, not data:
+            speed vs price (AW faster but pricier → revisit pricing) · technology complexity vs ease of use · immediacy vs reliability.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cheat-grid two">
+      <div class="cheat-card">
+        <h3>OPTIMUM USE (S5) — underuse ← target → overuse</h3>
+        <dl>
+          <dt>overuse</dt><dd>trivial issues · habit · unlimited one-month packages · everyone wants a specialist</dd>
+          <dt class="t">underuse</dt><dd><strong>trust deficit</strong> · attitudinal and behavioural shift · need for touch · poor first experience · low incremental value ("get tests done anyway") · privacy and data leaks · technology barriers · waiting time · medicine access · lack of personalisation</dd>
+          <dt>manager's task</dt><dd>Healthcare has inherent offline limits. Decide <strong>at what stage</strong> online consultation should be used.</dd>
+        </dl>
+      </div>
+      <div class="cheat-card">
+        <h3>INTEGRATED RECOMMENDATION (S6)</h3>
+        <ul>
+          <li>Every group's answer was <strong>defensive</strong>, with variations.</li>
+          <li>Co-brand · <strong>pilot, then wait and watch</strong> · add more insurers, not just one.</li>
+          <li><strong>Phase-wise, not "big bang"</strong>. Postpone international expansion (regulatory and investment hurdles).</li>
+          <li>Don't confuse customers: <strong>crystal-clear pricing</strong>, i.e. "how much to pay and how many times".</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="sub">VALUE FOR PATIENTS (S5)</h3>
+    <div class="table-wrap">
+      <table class="dt">
+        <tr><th>value</th><th>situation / example</th></tr>
+        <tr><td>Busy schedules</td><td>A student with a 30–40 min break books a 15–20 minute call.</td></tr>
+        <tr><td>Travel and time saved</td><td>No queue and no travel cost. (Whether the fee itself is lower was left open.)</td></tr>
+        <tr><td>Specialists anywhere</td><td>Consult US or European experts without travelling.</td></tr>
+        <tr><td>Remote access</td><td>A hospital ~50 km away (Goa).</td></tr>
+        <tr><td>Report follow-ups</td><td>A CBC result needs discussion, not touch.</td></tr>
+        <tr><td>Peace of mind</td><td>Patients panic about symptoms. A quick reassuring call helps, late at night, for the young and for the elderly.</td></tr>
+        <tr><td>Privacy</td><td>Stigmatised conditions.</td></tr>
+        <tr><td>Digital records</td><td>Stored prescriptions and call summaries.</td></tr>
+        <tr><td>No waiting-room exposure</td><td>Stay home while sick.</td></tr>
+        <tr><td>Disability / elderly access</td><td>No hard trips, useful for elderly people living alone.</td></tr>
+        <tr><td>Professionals keep working</td><td>A cold is handled in at most half an hour: no leave taken, and the organisation runs smoothly.</td></tr>
+        <tr><td>Travellers</td><td>Keep the same doctor while away (continuity of care).</td></tr>
+      </table>
+    </div>
+
+    <h3 class="sub">VALUE FOR DOCTORS (S5)</h3>
+    <div class="table-wrap">
+      <table class="dt">
+        <tr><th>value</th><th>situation / example</th></tr>
+        <tr><td>More patients per hour</td><td>No tokens or waiting room. It "connects demand with supply".</td></tr>
+        <tr><td>Extra income</td><td>Lower overheads, and spare time is put to use.</td></tr>
+        <tr><td>Retired doctors</td><td>Keep practising without a clinic, so their experience stays available.</td></tr>
+        <tr><td>Fresh graduates / returners</td><td>Learn by interacting and by watching experienced doctors.</td></tr>
+        <tr><td>Evening hours</td><td>Clinic 9 am–5 pm, online 7–10 pm.</td></tr>
+        <tr><td>Other specialities</td><td>A dermatologist by day explores oncology in the evening (a student's example).</td></tr>
+        <tr><td>Lower infrastructure</td><td>Basic consults need no clinic or equipment.</td></tr>
+        <tr><td>Own schedule</td><td>Log in a few hours a day.</td></tr>
+        <tr><td>Less contagion</td><td>Fewer physical consults.</td></tr>
+        <tr><td>Continuity while away</td><td>Handle patients while on leave or abroad (assumes a prior in-person exam).</td></tr>
+        <tr><td>Low-cost trial of practice</td><td>Test whether consulting suits you before committing for "the next 40 years".</td></tr>
+      </table>
+    </div>
+
+    <h3 class="sub">BCBS HAWAII: WHO EARNS MORE? (S6)</h3>
+    <div class="table-wrap">
+      <table class="dt">
+        <tr><th>line</th><th>figure</th><th>status</th></tr>
+        <tr><td>Addressable lives</td><td class="mono">1,300,000</td><td>case, BCBS Hawaii exhibit (~p. 9 / Exhibit 9)</td></tr>
+        <tr><td>Members</td><td class="mono">750,000</td><td>case</td></tr>
+        <tr><td>Non-member co-pay per visit</td><td class="mono">USD 45</td><td>case</td></tr>
+        <tr><td>— to physician</td><td class="mono">USD 25</td><td>case</td></tr>
+        <tr><td>— to AW</td><td class="on">USD 5</td><td>case (AW's recurring revenue)</td></tr>
+        <tr><td>Visits per patient per year</td><td class="mono">2</td><td>instructor's conservative assumption</td></tr>
+        <tr><td>AW revenue</td><td class="on">1,300,000 × 2 × USD 5 = USD 13 million</td><td>computed in class</td></tr>
+        <tr><td>HIC from non-members</td><td class="mono">≈ USD 16 million</td><td>quoted by the instructor; not re-derived here</td></tr>
+        <tr><td>HIC from members</td><td class="mono" style="color:var(--rust)">—</td><td style="color:var(--rust)">unit disputed in transcript; not computed</td></tr>
+        <tr><td>Who earns more</td><td class="mono">HIC &gt; 3 × AW</td><td>instructor's conclusion, consistent with the HIC bearing the risk</td></tr>
+      </table>
+    </div>
+    <p class="table-key">The HIC's per-visit share and its member revenue were never stated cleanly in class, so this page does not recompute the HIC total. Learn the AW line and the conclusion.</p>
+
+    <div class="note">
+      <p>Segment and situation decide value (S5):</p>
+      <ul>
+        <li>A student challenged the model: a physical visit checks vitals, and the doctor's touch gives <strong>confidence</strong>. The instructor replied that this is the <strong>Context C</strong>, and that value depends on segment and situation, which is why the market has to be segmented.</li>
+        <li><strong>Goa</strong>: the hospital can be ~50 km away, so an immediate online consultation gives <strong>psychological relief</strong>.</li>
+        <li><strong>Working professionals</strong>: give them at most half an hour for a cold and they take no leave, so the organisation keeps running smoothly.</li>
+        <li>But a <strong>~30-minute wait</strong> makes a busy professional abandon the platform.</li>
+        <li>The instructor admits he <strong>still prefers in-person visits</strong>.</li>
+        <li>A doctor working <strong>9 am–5 pm</strong> in a clinic can consult <strong>7–10 pm</strong> online: "The more you interact, the more nuances you understand."</li>
+      </ul>
+    </div>
+
+    <div class="note">
+      <p>Adoption needs an attitudinal shift (S5, S6):</p>
+      <ul>
+        <li><strong>Three parallels (S5):</strong> your first time on <strong>Zoom</strong> 5–6 years ago ("healthcare is far more critical than meetings"); linking a bank account to <strong>UPI</strong>; apprehension about uploading documents to <strong>AI</strong>.</li>
+        <li><strong>Indian platforms (S6):</strong> Flipkart returns show overuse. UPI shows underuse driven by trust.</li>
+      </ul>
+    </div>
+
+    <div class="note">
+      <p>The insurer's side (S6):</p>
+      <ul>
+        <li>In India a hospital's first question is <strong>"Are you insured?"</strong>, which shows how central insurers are.</li>
+        <li>A student's <strong>Netflix analogy</strong>: the HIC is the platform and AW is the content creator. Letting the HIC take the risk and the larger profit is fine, because AW keeps its recurring revenue and stays the innovator.</li>
+        <li>AW's <strong>TriWest Healthcare</strong> collaboration (connecting military families to doctors and psychologists) was offered as an emotional campaign idea.</li>
+      </ul>
+    </div>
+
+    <h3 class="sub">WORKED EXAMPLES</h3>
+    <details class="worked">
+      <summary>BCBS Hawaii: compute AW's revenue, and explain why AW "plays smart".<span class="tag">S6 · Exhibit 9</span></summary>
+      <ol>
+        <li>Inputs: 1,300,000 addressable lives. Each USD 45 co-pay sends USD 25 to the physician and <code>USD 5</code> to AW.</li>
+        <li>Assume 2 visits per patient per year (conservative).</li>
+        <li><code>AW = 1,300,000 × 2 × USD 5 = USD 13,000,000</code>.</li>
+        <li>The HIC: about USD 16 million from non-members alone (as quoted), plus member revenue. The instructor's conclusion was that the HIC earns more than three times AW.</li>
+        <li>Why "smart": AW draws recurring revenue from two sources (insured and uninsured), invests little, and sits in a safe zone. The HIC absorbs any failure to break even and puts its image on the line.</li>
+      </ol>
+      <p class="answer">AW ≈ USD 13 million; the HIC earns &gt; 3× but bears the risk</p>
+    </details>
+    <details class="worked">
+      <summary>Who should lead advertising, the HIC or AW, and why?<span class="tag">S6</span></summary>
+      <ol>
+        <li>Start from risk. The HIC is the larger risk bearer and takes the larger revenue share.</li>
+        <li>The HIC faces the consumer (B2C). AW sells to insurers (B2B).</li>
+        <li>So the HIC leads D2C/B2C marketing. AW supplies the technical communication and campaign material.</li>
+        <li>AW still needs visibility, so the campaign is co-branded with a small "powered by AW" / "in partnership with" tag.</li>
+      </ol>
+      <p class="answer">The HIC leads D2C; co-branded, with AW tagged</p>
+    </details>
+    <details class="worked">
+      <summary>Should AW add PCP-to-specialist links now?<span class="tag">S6</span></summary>
+      <ol>
+        <li><strong>Friction:</strong> almost every patient will want a specialist. When the HIC can't supply one, the result is friction, delays and unclear processes.</li>
+        <li><strong>Pricing clarity:</strong> nobody knows the extra co-pay, how repeat specialist visits are billed, or what caps apply. The model is already complex.</li>
+        <li><strong>Risk bearer:</strong> the HIC carries the risk, so it would not want to add effort and complexity.</li>
+        <li><strong>Pilot first:</strong> pilot selectively, phase-wise and not "big bang", then wait and watch. One group proposed adding specialists later as a premium add-on once the model is proven.</li>
+      </ol>
+      <p class="answer">Not now. Pilot, set clear pricing, and possibly add later as a premium add-on</p>
+    </details>
+  </div>
+  <div class="wrap-wide"><p class="module-tag" style="margin-top:18px">Auto-checked against the lecture notes: <a href="https://github.com/n0tv1cky/msdsm-notes/blob/main/term2/dsm201-marketing-management/lectures/DSM-201-5_2026-12-07_Purvendu-Sharma.md" style="color:inherit">S5</a> · <a href="https://github.com/n0tv1cky/msdsm-notes/blob/main/term2/dsm201-marketing-management/lectures/DSM-201-6_2026-12-10_Purvendu-Sharma.md" style="color:inherit">S6</a></p></div>
+</section>
+
+<!-- ============ m4: 4 · Aqualisa Quartz ============ -->
+<section class="module" id="m4">
+  <div class="wrap-wide">
+    <div class="module-head">
+      <p class="module-tag">S7 (21 Dec) · S8 (21 Dec) · S9 opening (22 Dec) — Prof. Sharma</p>
+      <h2>Aqualisa Quartz: buying cycle, plumbers, channels and promotion</h2>
+      <p class="lede">A technically superior shower that did not sell, because the value never reached the people who decide: buyers who never heard of it, and plumbers who filtered it out.</p>
+    </div>
+
+    <div class="cheat-grid">
+      <div class="cheat-card">
+        <h3>CASE FACTS (S7)</h3>
+        <dl>
+          <dt>Aqualisa</dt><dd>Established UK shower maker. Existing lines sell well, with <strong>high loyalty</strong>. Little competition in the market (S8).</dd>
+          <dt>Quartz (~2001)</dt><dd>Electronic shower. Fixes inconsistent pressure, temperature fluctuation and scalding, and difficult installation.</dd>
+          <dt>the puzzle</dt><dd>Technically superior and R&amp;D-heavy, yet sales were <strong>far below expectations</strong>.</dd>
+          <dt>case numbers</dt><dd>Replacements = <strong>44%</strong> of sales · sales force ≈ <strong>20</strong>, time split <strong>90%</strong> existing / <strong>10%</strong> new customers · stocked in only <strong>40%</strong> of shops · guarantee / replacement cycle ≈ <strong>10 years</strong></dd>
+          <dt>internal tension</dt><dd>Sales and marketing ask "why do we need Quartz?" The fear is <strong>cannibalisation</strong> of the existing lines.</dd>
+        </dl>
+      </div>
+      <div class="cheat-card">
+        <h3>SEGMENTS BY VALUE, NOT "WHO CAN BUY" (S7)</h3>
+        <ul>
+          <li><strong>Innovation seekers</strong>: want designer fixtures, the phone-changer type. Compare Kohler, which advertises look and feel.</li>
+          <li><strong>Replacement buyers</strong>: leaks, poor temperature and pressure, repeated repairs. 44% of sales.</li>
+          <li><strong>Premium upgraders</strong>: renovating, moving from gravity-fed to electronic.</li>
+          <li><strong>New offices and households</strong>: new builds and fit-outs.</li>
+          <li><strong>Corporate</strong>: hotels (Taj, Oberoi), airport lounges, gyms and sports venues.</li>
+          <li><strong>Student dorms.</strong></li>
+          <li><strong>Kids and the elderly</strong>: value = <strong>convenience + lower risk</strong>. Temperature is preset by remote or button, so no scalding.</li>
+          <li>Channels are the <strong>second</strong> step, after segmentation.</li>
+        </ul>
+      </div>
+      <div class="cheat-card">
+        <h3>PLUMBERS = COLLABORATOR + INFLUENCER (S7)</h3>
+        <dl>
+          <dt class="t">why they matter</dt><dd>Expert opinion · first-hand local water knowledge · network · <strong>purchase control</strong> ("go with B").</dd>
+          <dt class="t">value to them</dt><dd>Faster installs → more jobs. Reliability, because a <strong>second visit is unpaid</strong>. A "wow" product keeps the customer loyal to the plumber.</dd>
+          <dt>resistance</dt><dd>Habit · the <strong>failed 1980s</strong> electronic push-button controls · unknown problems with an unfamiliar product.</dd>
+          <dt>fixes raised</dt><dd>Commissions · training · technical support and warranties. Free water-quality checks were debated and treated as a <strong>separate vertical</strong>.</dd>
+          <dt class="t">conclusion</dt><dd><strong>Convince plumbers first.</strong> Their value then turns into customer purchases.</dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="cheat-grid">
+      <div class="cheat-card">
+        <h3>NINE-STAGE BUYING CYCLE (S7) — a funnel</h3>
+        <ul>
+          <li><strong>1 Need recognition</strong>: the foundation. Without a need, nothing after it happens.</li>
+          <li><strong>2 Information search</strong>: friends, relatives, people who have installed one.</li>
+          <li><strong>3 Awareness set</strong>: many didn't know Quartz existed.</li>
+          <li><strong>4 Consideration set</strong>: heuristics (fit, price range). E.g. 5 known → 3 fit.</li>
+          <li><strong>5 Evaluation</strong>: personal weights (durability, service, colour…).</li>
+          <li><strong>6 Retailer / channel choice.</strong></li>
+          <li><strong>7 Purchase decision</strong>, including the payment mode.</li>
+          <li><strong>8 Post-purchase evaluation</strong>: reviews, ratings, expectation gaps.</li>
+          <li><strong>9 Loyalty and repeat purchase.</strong></li>
+          <li>The cycle must <strong>not end at purchase</strong>.</li>
+        </ul>
+      </div>
+      <div class="cheat-card">
+        <h3>THE NEWSPAPER AD, CRITIQUED (S7)</h3>
+        <ul>
+          <li>Too <strong>text-heavy</strong>. A picture of how to use it would work better.</li>
+          <li>Jargon: <code>"thermostatic"</code></li>
+          <li><code>"0 to 18 litres in under a second"</code>: a spec that means nothing to customers. The instructor read it as a signal of <strong>over-promising</strong>.</li>
+          <li>Aimed at newspaper readers, not the decision-makers (<strong>plumbers, builders</strong>).</li>
+          <li>Verdict: not impactful for a premium, R&amp;D-heavy product. A good campaign <strong>quickly conveys what the product is</strong>.</li>
+        </ul>
+      </div>
+      <div class="cheat-card">
+        <h3>THREE LENSES (S7–S8)</h3>
+        <dl>
+          <dt>trade-off rule (S7)</dt><dd>You cannot satisfy every customer on every attribute, so trade off toward your <strong>USP / point of differentiation</strong>.</dd>
+          <dt>diffusion (S8)</dt><dd>Innovators → early adopters → early majority → late majority → laggards. Quartz penetration is <strong>slow, not spontaneous</strong>. More innovators early means faster diffusion.</dd>
+          <dt>continuous innovation (S8)</dt><dd>Products 1, 2, 3, 4 each have their own PLC curve (introduction → growth → maturity → decline). Launch the next as one declines, and never sit in maturity or decline.</dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="cheat-grid two">
+      <div class="cheat-card">
+        <h3>CHANNEL: THE INSTRUCTOR PICKS SHOWROOMS (S8)</h3>
+        <ul>
+          <li><strong>1 Dedicated, informed selling</strong> of a new product. You are received well, as in an Armani showroom: a professional demonstrates and explains the nuances.</li>
+          <li><strong>2 It bypasses the plumber's gatekeeping.</strong> The customer learns directly and decides; installation comes via the showroom or the customer's own plumber.</li>
+          <li><strong>3 It protects brand equity</strong>: <strong>high margins, not high volume</strong>. Trade shops or trade shows may not preserve it.</li>
+          <li>DIY and D2C are still worth exploring, but they <strong>still need plumbers</strong>.</li>
+        </ul>
+      </div>
+      <div class="cheat-card">
+        <h3>AR / VR / AI PROMOTION PITCHES (S9)</h3>
+        <ul>
+          <li><strong>Group 2</strong>: VR goggles to "feel" the shower and its temperature control before buying · AI-targeted ads, emails and comparisons.</li>
+          <li><strong>Group 1, "smart installation prep package"</strong>: the claim (student statement) is that Quartz has no product problem and installs in half a day instead of two; people just can't <em>experience</em> it. Pitch: AR bathroom visualiser · AR installation guidance so plumbers avoid repeat visits · AI failure prediction · a "Quartz care" plan like AppleCare · <strong>no discounting, "sell confidence"</strong> · "smart shower" positioning.</li>
+          <li><strong>Group 5</strong>: 3D fit checks against existing plumbing · incentives for architects and planners, who reach the customer first.</li>
+          <li><strong>Trial shower pods</strong> in malls: feeling beats seeing in AR.</li>
+          <li><strong>Instructor</strong>: this is <strong>Promotion</strong> in the 4Ps. It appeals to innovators and early adopters. Keep it uniform across the future product line, and lean on brand equity.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="sub">BARRIERS TO ADOPTION (S7)</h3>
+    <div class="table-wrap">
+      <table class="dt">
+        <thead><tr><th>#</th><th>Barrier</th><th>What the class said</th><th>Related idea from class</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>Financial cost</td><td>The upgrade may cost more than anticipated.</td><td>—</td></tr>
+          <tr><td>2</td><td>Technology anxiety and trust</td><td>Non-tech-savvy users, especially the elderly, struggle with electronic controls. UPI parallel; echoes the American Well trust issue.</td><td>Experience before buying: VR trial, shower pods (S9)</td></tr>
+          <tr><td>3</td><td>Installation disruption</td><td>Replacing a shower is disruptive. Electric showers already bring a bulky wall box and poor flow.</td><td>AR bathroom visualiser, 3D fit check (S9)</td></tr>
+          <tr><td>4</td><td>DIY preference</td><td>Self-fitters choose cheap, easy-to-fit electric showers.</td><td>DIY / D2C worth exploring, but plumbers still needed (S8)</td></tr>
+          <tr><td>5</td><td>Plumbers pick the brand</td><td>Many customers who hire a plumber don't care about the brand.</td><td>Convince plumbers first: commissions, training, support (S7)</td></tr>
+          <tr><td>6</td><td>Low availability</td><td>Only <strong>40%</strong> of shops stock it, so many don't know it exists.</td><td>Counterpoint: a deliberate premium, showroom-only strategy? (S7)</td></tr>
+          <tr><td>7</td><td>Little demonstration</td><td>No demonstration of benefits → no market.</td><td>Showroom selling (S8); trial pods (S9)</td></tr>
+          <tr><td>8</td><td>Weak advertising</td><td>Text-heavy, jargon, a meaningless spec, the wrong audience.</td><td>A picture of use; target plumbers and builders (S7)</td></tr>
+          <tr><td>9</td><td>Appearance</td><td>The look of the fittings may not appeal.</td><td>—</td></tr>
+          <tr><td>10</td><td>Safety</td><td>Electricity plus water; perceived as not tested enough.</td><td>—</td></tr>
+          <tr><td>11</td><td>No urgency</td><td>Temperature and pressure control seen as just an add-on feature.</td><td>—</td></tr>
+          <tr><td>12</td><td>After-sales worries</td><td>Waiting for repairs. UPI again: people see the value but fear the risk.</td><td>Warranties, dedicated problem lines (S7); "Quartz care" plan (S9)</td></tr>
+          <tr><td>13</td><td>Sales-force misallocation</td><td>~20 people spend <strong>90%</strong> of their time on existing customers, <strong>10%</strong> on new ones.</td><td>~10-year repurchase cycle → acquisition must be core (S7)</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="sub">CHANNEL DEBATE (S8)</h3>
+    <div class="table-wrap">
+      <table class="dt">
+        <thead><tr><th>Channel</th><th>Case for it (students / instructor)</th><th>Caveat</th></tr></thead>
+        <tbody>
+          <tr><td>Showrooms <span class="xtag">instructor's pick</span></td><td>See and experience it, e.g. a walk-in trial cabin. Premium "feel-good factor". Plus the instructor's three reasons above.</td><td>Fixed showrooms have geographic limits (the argument for live stalls).</td></tr>
+          <tr><td>Trade shops</td><td>Plumber-driven, demand-based sales.</td><td>The plumber stays the gatekeeper. May not preserve equity (instructor).</td></tr>
+          <tr><td>DIY outlets</td><td>Volume and revenue. Cheaper and easier for retrofits.</td><td>Still needs plumbers (instructor).</td></tr>
+          <tr><td>Institutional / bulk</td><td>Large corporates and residential societies. Bulk sales help recover the heavy R&amp;D and sales investment.</td><td>—</td></tr>
+          <tr><td>Trade shows</td><td>E.g. an IIT hydro/polymer fair. Technical demos, specs and brochures build awareness.</td><td>May not preserve equity (instructor).</td></tr>
+          <tr><td>Live demos, video, influencers</td><td>Show the digital control and platform integration without geographic limits.</td><td>—</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="sub">PROMOTION: THE MISSING P (S8)</h3>
+    <div class="table-wrap">
+      <table class="dt">
+        <thead><tr><th>Idea</th><th>Rationale</th><th>Instructor's take</th></tr></thead>
+        <tbody>
+          <tr><td>Celebrity + lifestyle</td><td>"These people use it": a better lifestyle.</td><td>Doubts it is impactful enough alone.</td></tr>
+          <tr><td>Subtle social-message campaign</td><td>Build image softly while leveraging existing equity and loyalty.</td><td>His own hint: a shower-industry campaign with a social message.</td></tr>
+          <tr><td>"Relief after a hard day"</td><td>Multi-directional showers with control sensors ease tiredness after hard work.</td><td>—</td></tr>
+          <tr><td>Social media, pranks</td><td>Viral, shareable, fast reach (as shampoo brands do).</td><td>—</td></tr>
+          <tr><td>Real-estate builders</td><td>Quartz as a standard fitting in new and existing societies.</td><td>Raised by him: bulk orders, less plumber dependence.</td></tr>
+          <tr><td>Interior designers</td><td>A route if the plumber relationship fails.</td><td>"Fertile area".</td></tr>
+          <tr><td>Co-branding (paint, adjacent industries)</td><td>A niche, low-competition market gets little awareness from standalone promotion.</td><td>Promotion goes hand in hand with <strong>Collaborators</strong> (5Cs).</td></tr>
+          <tr><td>Sports recovery</td><td>Recovery is a big part of an athlete's lifestyle.</td><td>—</td></tr>
+          <tr><td>Nurses, hospitality</td><td>Being fresh and "on top" matters in these jobs.</td><td>—</td></tr>
+          <tr><td>Film placement</td><td>Integrate the shower into popular films.</td><td>—</td></tr>
+          <tr><td>AI / VR</td><td>An edge even in a not-very-competitive market.</td><td>His hint for the S9 pitch.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note">
+      <p>Stories and repeated points (S7):</p>
+      <ul>
+        <li><strong>Kids and the elderly</strong>: "100 percent, that's what I was looking for." Segment by the value the product brings.</li>
+        <li><strong>The UPI parallel, twice</strong>: easy for tech-savvy users, hard for others (technology anxiety); and people see the value but fear the risk (after-sales).</li>
+        <li><strong>Showers vs groceries</strong>: with a ~10-year repurchase cycle, existing customers come back only for repairs. So the 90/10 sales-force split is backwards, and acquisition must be core.</li>
+        <li><strong>The 40% counterpoint</strong>: was low stocking a deliberate premium, exclusive-showroom strategy?</li>
+        <li><strong>Bike awareness set</strong>: comparing Bajaj (Pulsar), Honda and others. These are the options you know before you filter.</li>
+        <li>"<strong>If they try to enter into everything, they might not get anything.</strong>" Brands have failed this way, so trade off toward your USP.</li>
+      </ul>
+    </div>
+    <div class="note">
+      <p>From S8:</p>
+      <ul>
+        <li><strong>The cricket umpire</strong>: a student's memory of a TV ad in which an umpire, after a day in the sun, relaxes with a hot bath. This became the "relief after a hard day" idea.</li>
+        <li><strong>ChatGPT's stream of releases</strong> = continuous innovation: the next product arrives before the last one declines.</li>
+        <li><strong>Armani showroom</strong>: you are received well and the product is explained. A genuinely new product needs that.</li>
+      </ul>
+    </div>
+
+    <div class="panel nomath" id="m4Funnel">
+      <div class="panel-head"><span class="panel-title">The buying funnel, and where Quartz leaks</span><span class="readout" id="m4FunnelRead">2 leaks · stages 3–4</span></div>
+      <p class="panel-sub">Each stage narrows the options. Red stages are where Quartz drops out. Teal stages come after purchase, where the cycle must continue.</p>
+      <div class="viz-body">
+        <div>
+          <svg class="chart" id="m4FunnelSvg" viewBox="0 0 440 362" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="m4FunnelTitle">
+            <title id="m4FunnelTitle">Nine-stage buying funnel narrowing from need recognition to loyalty; stages 3 and 4 marked as Quartz leaks; stages 8 and 9 marked as post-purchase.</title>
+            <polygon points="10,8 430,8 418.1,42 21.9,42" style="fill:rgba(237,234,226,.06);stroke:var(--ink-faint)"/>
+            <text x="220" y="30" text-anchor="middle" font-family="'Source Sans 3',sans-serif" font-size="16" style="fill:var(--ink)">1 Need recognition — foundation</text>
+            <polygon points="21.9,47 418.1,47 406.3,81 33.8,81" style="fill:rgba(237,234,226,.06);stroke:var(--ink-faint)"/>
+            <text x="220" y="69" text-anchor="middle" font-family="'Source Sans 3',sans-serif" font-size="16" style="fill:var(--ink)">2 Information search</text>
+            <polygon points="33.8,86 406.3,86 394.4,120 45.6,120" style="fill:rgba(193,89,74,.16);stroke:var(--rust)"/>
+            <text x="220" y="108" text-anchor="middle" font-family="'Source Sans 3',sans-serif" font-size="16" style="fill:var(--rust)">3 Awareness set · LEAK</text>
+            <polygon points="45.6,125 394.4,125 382.5,159 57.5,159" style="fill:rgba(193,89,74,.16);stroke:var(--rust)"/>
+            <text x="220" y="147" text-anchor="middle" font-family="'Source Sans 3',sans-serif" font-size="16" style="fill:var(--rust)">4 Consideration set · LEAK</text>
+            <polygon points="57.5,164 382.5,164 370.6,198 69.4,198" style="fill:rgba(237,234,226,.06);stroke:var(--ink-faint)"/>
+            <text x="220" y="186" text-anchor="middle" font-family="'Source Sans 3',sans-serif" font-size="16" style="fill:var(--ink)">5 Evaluation of alternatives</text>
+            <polygon points="69.4,203 370.6,203 358.8,237 81.3,237" style="fill:rgba(237,234,226,.06);stroke:var(--ink-faint)"/>
+            <text x="220" y="225" text-anchor="middle" font-family="'Source Sans 3',sans-serif" font-size="16" style="fill:var(--ink)">6 Retailer / channel choice</text>
+            <polygon points="81.3,242 358.8,242 346.9,276 93.1,276" style="fill:rgba(237,234,226,.06);stroke:var(--ink-faint)"/>
+            <text x="220" y="264" text-anchor="middle" font-family="'Source Sans 3',sans-serif" font-size="16" style="fill:var(--ink)">7 Purchase decision</text>
+            <polygon points="93.1,281 346.9,281 335,315 105,315" style="fill:rgba(79,168,160,.10);stroke:var(--teal)"/>
+            <text x="220" y="303" text-anchor="middle" font-family="'Source Sans 3',sans-serif" font-size="16" style="fill:var(--teal)">8 Post-purchase evaluation</text>
+            <polygon points="105,320 335,320 323.1,354 116.9,354" style="fill:rgba(79,168,160,.10);stroke:var(--teal)"/>
+            <text x="220" y="342" text-anchor="middle" font-family="'Source Sans 3',sans-serif" font-size="16" style="fill:var(--teal)">9 Loyalty &amp; repeat</text>
+          </svg>
+        </div>
+        <div class="side">
+          <div class="note">
+            <p>Reading the funnel (S7):</p>
+            <ul>
+              <li><strong>3 Awareness</strong>: only 40% of shops stock Aqualisa, and the ad is text-heavy, full of jargon and aimed at the wrong readers. Many never knew Quartz existed. An introduction-stage product needs a strong awareness campaign.</li>
+              <li><strong>4 Consideration</strong>: the plumber often picks the brand, and plumbers have distrusted electronics since the failed 1980s controls. Quartz is filtered out before it is ever evaluated.</li>
+              <li><strong>8–9</strong>: reviews and expectation gaps tell the firm what to fix. Open question: will loyalty to the earlier lines transfer to Quartz?</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="verdict bad">Quartz is lost at stages 3–4, before buyers ever weigh its technical superiority.</div>
+    </div>
+
+    <h3 class="sub">WORKED EXAMPLES</h3>
+    <details class="worked">
+      <summary>The plumber's economics: 2 installations a day with conventional showers vs 3–4 with Quartz, and no pay for a second visit. Why does reliability matter as much as speed?<span class="tag">S7 (illustrative numbers)</span></summary>
+      <ol>
+        <li>Extra paid jobs per day: 3 − 2 = 1 up to 4 − 2 = 2. As a share of today's 2: 1/2 = +50% up to 2/2 = +100%.</li>
+        <li>With more jobs, the plumber can hire and train apprentices, scale up and go out to convince more customers. This assumes customers want Quartz in the first place.</li>
+        <li>But the case says a second visit is <strong>unpaid</strong>. Every callback takes up time the plumber is not paid for, which eats into the speed gain.</li>
+        <li>Plumbers remember the 1980s electronic push-button controls that failed. So they avoid anything they are not sure will work, however fast it installs.</li>
+        <li>Reliability also protects <strong>retention</strong>: a happy customer stays loyal to the plumber. Value to both stakeholders is what makes the product make sense.</li>
+      </ol>
+      <p class="answer">+1 to +2 paid jobs a day (+50% to +100%), but only if there are no unpaid callbacks. Speed sells the plumber; reliability keeps him.</p>
+    </details>
+    <details class="worked">
+      <summary>Walk a replacement buyer through the nine stages and name the stage where Quartz is lost.<span class="tag">S7</span></summary>
+      <ol>
+        <li><strong>Need</strong>: leaks, poor temperature or pressure control, repeated repairs. This segment is 44% of sales.</li>
+        <li><strong>Information search</strong>: asks friends and relatives who have installed a shower, and the plumber.</li>
+        <li><strong>Awareness set</strong>: Quartz is in only 40% of shops, and its newspaper ad targets general readers. This buyer may never hear of it. <em>First leak.</em></li>
+        <li><strong>Consideration set</strong>: the buyer lets the plumber choose. A plumber wary of electronics since the 1980s recommends a familiar product. <em>Second leak.</em></li>
+        <li>Stages 5–7 (evaluation, channel, purchase) are where Quartz's superiority would count, but it never gets there.</li>
+        <li>Stages 8–9: had it been bought, Aqualisa's existing loyalty could carry it, which is the open question from S7.</li>
+      </ol>
+      <p class="answer">Lost at stage 3 (not aware) or stage 4 (plumber filter), before evaluation.</p>
+    </details>
+    <details class="worked">
+      <summary>Choose a channel and defend it with the instructor's three reasons. Then say why trade shops alone would not preserve equity.<span class="tag">S8</span></summary>
+      <ol>
+        <li><strong>Choice: showrooms.</strong></li>
+        <li><strong>Reason 1</strong>: a genuinely new product needs dedicated, informed selling: a professional who demonstrates and explains it (the Armani experience).</li>
+        <li><strong>Reason 2</strong>: the customer learns directly and decides. Installation comes via the showroom or the customer's own plumber, so resistant plumbers are not gatekeepers.</li>
+        <li><strong>Reason 3</strong>: a premium product runs on high margins, not high volume, and needs strong brand equity, which Aqualisa's loyalty already provides.</li>
+        <li><strong>Trade shops alone</strong> serve plumber-driven demand. The plumber stays the gatekeeper, there is no dedicated explanation, and the instructor said trade shops or trade shows may not preserve that equity.</li>
+        <li>Keep DIY / D2C as options to explore, but remember they still need plumbers.</li>
+      </ol>
+      <p class="answer">Showrooms: dedicated selling · bypass the plumber · protect equity and margins. Trade shops keep the plumber in control and trade equity for volume.</p>
+    </details>
+  </div>
+  <div class="wrap-wide"><p class="module-tag" style="margin-top:18px">Auto-checked against the lecture notes: <a href="https://github.com/n0tv1cky/msdsm-notes/blob/main/term2/dsm201-marketing-management/lectures/DSM-201-7_2026-12-21_Purvendu-Sharma.md" style="color:inherit">S7</a> · <a href="https://github.com/n0tv1cky/msdsm-notes/blob/main/term2/dsm201-marketing-management/lectures/DSM-201-8_2026-12-21_Purvendu-Sharma.md" style="color:inherit">S8</a> · <a href="https://github.com/n0tv1cky/msdsm-notes/blob/main/term2/dsm201-marketing-management/lectures/DSM-201-9_2026-12-22_Purvendu-Sharma.md" style="color:inherit">S9</a></p></div>
+</section>
+
+<!-- ============ m5: 5 · STP & HubSpot CLV ============ -->
+<section class="module" id="m5">
+  <div class="wrap-wide">
+    <div class="module-head">
+      <p class="module-tag">S9 (22 Dec) · S10 (22 Dec) — Sharma</p>
+      <h2>Segmentation, targeting, positioning and HubSpot's customer lifetime value</h2>
+      <p class="lede">STP is a sequence (segment → target → position). In HubSpot, churn gives lifetime, lifetime gives <code class="t">CLV</code>, and CLV picks the segment.</p>
+    </div>
+
+    <div class="cheat-grid">
+      <div class="cheat-card">
+        <h3>SEGMENTATION (S9)</h3>
+        <dl>
+          <dt>definition</dt><dd><strong>Internally homogeneous</strong> groups drawn from a <strong>heterogeneous</strong> population. Members share an interest, age, geography or price range.</dd>
+          <dt>buyers' filters</dt><dd>Price → quality → brand value. Segments can be read off these successive filters.</dd>
+          <dt>bases</dt><dd>Geographic · demographic (income, age, gender) · psychographic · behavioural · <strong>hybrid</strong>.</dd>
+          <dt>cluster analysis</dt><dd>Statistical grouping by "distance" on behaviour, habits, age, income, gender.</dd>
+          <dt>why segment</dt><dd>It is the <strong>backbone</strong> of targeting. It saves resources and sharpens objectives. Not easy to do well.</dd>
+          <dt>Royal Enfield (slide)</dt><dd>Demographic: income, age · psychographic: adventure, lifestyle, retro nostalgia, independence · behavioural: community members, loyalists, style/adventure/retro seekers.</dd>
+        </dl>
+      </div>
+      <div class="cheat-card">
+        <h3>TARGETING (S9)</h3>
+        <dl>
+          <dt>definition</dt><dd>Choose the segment(s) to serve by <strong>market attractiveness</strong>: the most profitable, most "fertile" one.</dd>
+          <dt>Royal Enfield</dt><dd>Working professionals with disposable income. <strong>Lifestyle buyers</strong> who want an iconic retro identity, not just transport.</dd>
+          <dt>LIC</dt><dd>Studies consumer profiles and behavioural traits to match plans to people.</dd>
+          <dt>payoff</dt><dd>Well-defined segments give a focused appeal and save marketing effort and money.</dd>
+          <dt>STP sequence</dt><dd>Segment → target → position. <strong>Wrong segmentation → wrong targeting → wrong positioning.</strong> Firms often redesign their STP.</dd>
+        </dl>
+      </div>
+      <div class="cheat-card">
+        <h3>POSITIONING (S9)</h3>
+        <dl>
+          <dt class="t">definition</dt><dd>Where the brand sits <strong>in the consumer's mind</strong> relative to competitors. It must be distinct enough to deliver value.</dd>
+          <dt class="t">Royal Enfield</dt><dd>Emotion (freedom, heritage) · engine sound as the ad hook · Ladakh/Leh rides and rider community.</dd>
+          <dt class="t">Domino's / McDonald's</dt><dd>Category ownership: think pizza → Domino's; think burger → McDonald's.</dd>
+          <dt class="t">Zepto</dt><dd>Fast, convenient grocery at the doorstep.</dd>
+          <dt class="t">Aqualisa Quartz</dt><dd>Convenience + innovation. Warrants a premium line and premium distribution.</dd>
+          <dt>POP + POD</dt><dd>Build points of parity <strong>and</strong> points of difference into the advertising.</dd>
+          <dt>value type</dt><dd>Align positioning with the value sought: emotional, financial, innovation.</dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="cheat-grid two">
+      <div class="cheat-card">
+        <h3>HUBSPOT: THE CASE (S9)</h3>
+        <dl>
+          <dt>basics</dt><dd>Founded <strong>2006</strong> by two MIT graduates. Inbound-marketing software. About <strong>1,000 customers</strong>; wants faster, more profitable growth. SaaS pricing is <strong>out of scope</strong>.</dd>
+          <dt>inbound | outbound</dt><dd>Pull: blogs, search, social | push: cold calls, ads. "Marketing hasn't changed; the <strong>tools</strong> of marketing have changed."</dd>
+          <dt>personas</dt><dd>An <strong>extra layer</strong> cutting across company size and marketing capability. B2B partly covers both.</dd>
+          <dt>Owner Ollie</dt><dd>Small firm, low acumen, wants to learn marketing. Sees value <strong>early</strong>, then churns.</dd>
+          <dt class="t">Marketer Mary</dt><dd>Larger firm with in-house experts. Sees value <strong>later</strong>, then stays.</dd>
+        </dl>
+      </div>
+      <div class="cheat-card">
+        <h3>CLV AND THE DECISION (S9–S10)</h3>
+        <dl>
+          <dt>lifetime</dt><dd><code>expected lifetime (months) = 1 ÷ monthly churn</code>. Inverse relation: halve churn, double lifetime.</dd>
+          <dt class="t">CLV</dt><dd><code class="t">CLV = lifetime × monthly profit − CAC</code>. No margin and no discounting in the class version.</dd>
+          <dt>always subtract CAC</dt><dd>One group forgot it (S10).</dd>
+          <dt>don't decide on churn alone</dt><dd>A high-churn segment can still bring more money (S9).</dd>
+          <dt class="t">decision (S10)</dt><dd>Target <strong>Marketer Mary</strong> and <strong>B2B</strong>.</dd>
+          <dt class="t">positioning (S10)</dt><dd>Annual discounts · inbound focus · one integrated umbrella of tools · start with SMBs, then scale (no "big bang").</dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table class="dt">
+        <thead><tr><th>SEGMENT</th><th>MONTHLY CHURN</th><th>CALCULATION</th><th>EXPECTED LIFETIME</th></tr></thead>
+        <tbody>
+          <tr><td>Owner Ollie</td><td class="on">4.3%</td><td class="mono">1 ÷ 0.043 = 23.26</td><td class="o1">≈ 23.3 months (class rounded to 23)</td></tr>
+          <tr><td>Total B2B</td><td class="on">3.3%</td><td class="mono">1 ÷ 0.033 = 30.30</td><td class="o1">≈ 30 months</td></tr>
+          <tr><td>B2C</td><td class="on">6%</td><td class="mono">1 ÷ 0.06 = 16.67</td><td class="o1">≈ 17 months</td></tr>
+          <tr><td>Marketer Mary</td><td class="mono">not used</td><td class="mono">15,625 ÷ 500</td><td class="o1">31.25 months</td></tr>
+          <tr><td>"small business B2B" (wrong table)</td><td class="mono" style="color:var(--rust)">1.4%</td><td class="mono">1 ÷ 0.014 ≈ 71.4</td><td class="mono" style="color:var(--rust)">≈ 6 years: impossible</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-key">Table A churn rates as read in S9. Mary's lifetime comes from her gross figure in S10; her churn rate was not stated.</p>
+
+    <div class="table-wrap">
+      <table class="dt">
+        <thead><tr><th></th><th>B2C</th><th>B2B</th></tr></thead>
+        <tbody>
+          <tr><td>Buyer</td><td>Individual end customer</td><td>Organisation (organisational buying)</td></tr>
+          <tr><td>Relationship</td><td>Closer, informal</td><td>Formal: hierarchy, approvals, procedures</td></tr>
+          <tr><td>Needs</td><td>Simpler, individually driven</td><td>Deeper explanation; consulting-style, nuanced solutions; expects exact results</td></tr>
+          <tr><td>Willingness to pay</td><td>Lower</td><td>Higher</td></tr>
+          <tr><td>Example</td><td>Aqualisa selling showers direct to customers</td><td>—</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note">
+      <p>Segmentation examples (S9):</p>
+      <ul>
+        <li><strong>Zepto</strong>: put resources into the most profitable territory. Hypothetically, customers with an AOV of about ₹240–250 and above are the "most fertile" segment.</li>
+        <li><strong>Amazon</strong>: phone price bands (₹5,000–10,000, ₹10,000–20,000, …) work as clusters.</li>
+        <li><strong>Harley-Davidson</strong>: psychographic. It targets adventure seekers who want a distinctly different two-wheeler brand.</li>
+        <li><strong>Malls</strong>: grouping kidswear, grocery and electronics raises the chance of purchase. It is a win-win for customers and retailers.</li>
+      </ul>
+    </div>
+
+    <div class="note">
+      <p>The annual-plan argument (S9):</p>
+      <ul>
+        <li><strong>Free first, pay later</strong> is an acquisition tool. Jio gave the service free, then raised prices. Netflix free-trial users often don't convert.</li>
+        <li><strong>Commitment gives steady revenue</strong>: antivirus 6- or 12-month plans, gyms' 12-month memberships, Tata Sky / Airtel DTH annual plans with a free month.</li>
+        <li><strong>Airline</strong>: you may cancel for a fee, but seats are committed before departure. A business cannot run on last-hour uncertainty.</li>
+        <li><strong>Two hats</strong>: as a customer he prefers flexibility and a pause option. As a brand, survival and sustainability favour annual commitments. HubSpot is early-stage and VC-funded, so it needs cash flow.</li>
+        <li><strong>Student counterpoints</strong>: an annual plan blocks the customer's money, and costs can rise mid-year while the price stays locked.</li>
+      </ul>
+    </div>
+
+    <div class="note">
+      <p>Reading Table A (S9):</p>
+      <ul>
+        <li>A student read "small business B2B 1.4%" from another table. That gives 1 ÷ 0.014 ≈ 71 months, about 6 years, which is <strong>longer than the company had existed</strong>. The class went back to Table A.</li>
+        <li>Another student said "target small businesses for low churn". The instructor corrected this: <strong>smaller businesses churn more</strong>.</li>
+        <li>Don't decide on churn alone: a high-churn segment might still bring more money.</li>
+      </ul>
+    </div>
+
+    <div class="note">
+      <p>Why Mary stays and Ollie leaves (S10):</p>
+      <ul>
+        <li>Ollie wants a quick fix: value early, then he stops, so churn is high and CLV low. Mary sees little value at first; value builds, so she stays.</li>
+        <li><strong>Gym</strong>: results come only after 6–12 months. Inbound marketing works the same way.</li>
+        <li><strong>SEO</strong>: ranking #1 or #2 for a keyword takes 2–5 years of consistent effort, and organic rankings are viewed more favourably than paid ones.</li>
+        <li>Hence annual (12-month) plans: they keep customers onboarded long enough to see results.</li>
+        <li>Repeated warning: <strong>always subtract CAC</strong>. One group forgot it.</li>
+      </ul>
+    </div>
+
+    <div class="panel nomath" id="m5Panel">
+      <div class="panel-head"><span class="panel-title">CLV from churn</span><span class="readout" id="m5Read"></span></div>
+      <p class="panel-sub">Slide monthly churn along the amber curve, lifetime = 1 ÷ churn. The dashed teal ring is the same customer at half the churn: twice the lifetime. CLV (teal) = lifetime × monthly profit − CAC.</p>
+      <div class="presets" id="m5Pre">
+        <button class="btn on" data-p="b2b">B2B · 3.3% (S10)</button>
+        <button class="btn" data-p="b2c">B2C · 6% (S10)</button>
+        <button class="btn" data-p="wrong">Wrong table · 1.4% (S9)</button>
+      </div>
+      <svg class="chart" id="m5Chart" viewBox="0 0 760 320" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Expected lifetime in months against monthly churn, with the current point marked"></svg>
+      <div class="controls">
+        <div class="slider-group"><span class="slider-label"><span>monthly churn</span><span id="m5ChurnVal"></span></span><input type="range" id="m5Churn" min="1" max="10" step="0.1" value="3.3" aria-label="monthly churn in percent"></div>
+        <label class="field">profit/month USD <input type="number" id="m5Profit" value="375" min="0" step="25"></label>
+        <label class="field">CAC USD <input type="number" id="m5Cac" value="3000" min="0" step="100"></label>
+        <button class="btn on" id="m5CacBtn" aria-pressed="true">subtract CAC: on</button>
+      </div>
+      <p class="caption" id="m5Cap"></p>
+      <div class="vars" id="m5Out"></div>
+      <div id="m5Verdict" class="verdict good"></div>
+
+      <p class="panel-sub" style="margin-top:20px">Persona check (S10, fixed figures, not a preset):</p>
+      <div class="table-wrap">
+        <table class="dt">
+          <thead><tr><th>PERSONA</th><th>LIFETIME</th><th>PROFIT / MONTH</th><th>GROSS</th><th>CAC</th><th>CLV</th></tr></thead>
+          <tbody>
+            <tr><td>Marketer Mary</td><td class="mono">31.25 months</td><td class="mono">USD 500</td><td class="mono">31.25 × 500 = USD 15,625</td><td class="mono">USD 5,000 (case)</td><td class="o1">USD 10,625 (≈ 10,000)</td></tr>
+            <tr><td>Owner Ollie</td><td class="mono">1 ÷ 0.043 = 23.26 months (class: ≈ 23)</td><td class="mono">USD 250</td><td class="mono">—</td><td class="mono">not given</td><td class="o1">≈ USD 4,814 (≈ 5,000)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-key" style="margin:-12px 0 0">Ollie's CAC is not given in the transcript, so his gross and CAC are left blank. The ≈ USD 4,814 is the instructor's stated result.</p>
+    </div>
+
+    <h3 class="sub">WORKED EXAMPLES</h3>
+    <details class="worked">
+      <summary>B2B churns 3.3% a month and B2C 6%. Both earn USD 375 a month and cost USD 3,000 to acquire. Compute each CLV. Which segment should HubSpot target?<span class="tag">S10</span></summary>
+      <ol>
+        <li>Lifetime: B2B 1 ÷ 0.033 = 30.30 months; B2C 1 ÷ 0.06 = 16.67 months (≈ 17).</li>
+        <li>Gross: B2B 30.30 × 375 = 11,363.6 ≈ USD 11,364; B2C 16.67 × 375 = USD 6,250.</li>
+        <li>Subtract CAC: B2B 11,364 − 3,000 = USD 8,364; B2C 6,250 − 3,000 = USD 3,250.</li>
+        <li>Ratio 8,364 ÷ 3,250 = 2.57. Profit and CAC are identical, so the whole gap comes from churn.</li>
+      </ol>
+      <p class="answer">B2B USD 8,364 vs B2C USD 3,250 (≈ 2.6×) → target B2B</p>
+    </details>
+    <details class="worked">
+      <summary>Marketer Mary stays 31.25 months at USD 500 a month, and acquiring her costs USD 5,000. What is her CLV, and what do you get if you forget the CAC?<span class="tag">S10</span></summary>
+      <ol>
+        <li>Gross: 31.25 × 500 = USD 15,625.</li>
+        <li>CLV: 15,625 − 5,000 = USD 10,625 (the instructor rounded to ≈ USD 10,000).</li>
+        <li>Forgetting CAC reports 15,625 as CLV, which overstates it by USD 5,000. One group made exactly this mistake.</li>
+        <li>Compare Owner Ollie at ≈ USD 4,814 (instructor's figure). Mary's higher CAC still leaves her the more valuable customer.</li>
+      </ol>
+      <p class="answer">CLV USD 10,625 (not 15,625) → target Marketer Mary</p>
+    </details>
+    <details class="worked">
+      <summary>A student read "small business B2B: 1.4%" and argued for small businesses because of their low churn. What went wrong, twice?<span class="tag">S9</span></summary>
+      <ol>
+        <li>Sanity-check the lifetime: 1 ÷ 0.014 = 71.4 months ≈ 6 years. That is longer than HubSpot had existed, so the figure came from the wrong table. Use Table A.</li>
+        <li>Table A says the opposite: Owner Ollie (the small business) churns 4.3%, above total B2B at 3.3%. Smaller businesses churn more.</li>
+        <li>Even a correct churn figure is not a decision on its own. A high-churn segment can still bring more money, so combine churn with monthly profit and CAC in CLV before choosing.</li>
+      </ol>
+      <p class="answer">wrong table (71 months is impossible) · decide on CLV, not churn alone</p>
+    </details>
+  </div>
+  <div class="wrap-wide"><p class="module-tag" style="margin-top:18px">Auto-checked against the lecture notes: <a href="https://github.com/n0tv1cky/msdsm-notes/blob/main/term2/dsm201-marketing-management/lectures/DSM-201-9_2026-12-22_Purvendu-Sharma.md" style="color:inherit">S9</a> · <a href="https://github.com/n0tv1cky/msdsm-notes/blob/main/term2/dsm201-marketing-management/lectures/DSM-201-10_2026-12-22_Purvendu-Sharma.md" style="color:inherit">S10</a></p></div>
+</section>
+
+<!-- ============ m6: 6 · Market research ============ -->
+<section class="module" id="m6">
+  <div class="wrap-wide">
+    <div class="module-head">
+      <p class="module-tag">S10 (22 Dec) — Purvendu Sharma</p>
+      <h2>The market research process and measuring engagement</h2>
+      <p class="lede">The six steps run from problem to limitations, and a raw count of <code>likes</code> or <code>dwell time</code> is not the same as <span style="color:var(--teal)">engagement</span>.</p>
+    </div>
+
+    <div class="cheat-grid">
+      <div class="cheat-card">
+        <h3>THE SIX STEPS (S10)</h3>
+        <dl>
+          <dt>1 · identify the research problem</dt><dd>Pin down the key problem, e.g. falling sales or poor brand reception. Researchers identify problems <strong>and</strong> propose solutions.</dd>
+          <dt>2 · market scanning / literature review</dt><dd>Academic articles, past studies, industry reports, journals. <strong>"The more rigour, the better."</strong> E.g. before pricing a new Apple product, review how Apple priced earlier ones (higher or lower, inflation effects).</dd>
+          <dt>3 · data collection</dt><dd>Primary quantitative, qualitative, ethnography, online / NLP, netnography (see the table below).</dd>
+          <dt>4 · analysis</dt><dd>Conceptual model → questionnaire → Likert → regression / SEM. Use mixed methods for robustness.</dd>
+          <dt>5 · findings</dt><dd>Simple but complete. Well-designed dashboards.</dd>
+          <dt>6 · limitations</dt><dd>Biases; restricted segments, cohorts, geographies, demographics. Products early in their life cycle are fertile ground for future research, which can track a product stage by stage.</dd>
+        </dl>
+      </div>
+      <div class="cheat-card">
+        <h3>WHY RESEARCH · PROBLEMS RAISED</h3>
+        <ul>
+          <li><strong>Class definitions:</strong> understand the "battlefield" (market size, segments, competing products) and where you fit in the "food chain" (profitable segments, why customers come, what they'll pay, which features matter, who competes).</li>
+          <li>Zepto sales not happening in an area: why, where, in what context?</li>
+          <li>HubSpot: why customers churn; which segment is right.</li>
+          <li>AI influencers: do they actually drive sales or persuade?</li>
+          <li>Which influencer attributes translate into purchase intention?</li>
+          <li>Aqualisa Quartz: priced higher or lower? American Well: which collaborators to add?</li>
+          <li>An EV launch; a poorly received luxury brand; airline dynamic-pricing fluctuations.</li>
+          <li><strong>"These cannot be decided randomly"</strong>: you need competitor and consumer research.</li>
+        </ul>
+      </div>
+      <div class="cheat-card">
+        <h3>DATA COLLECTION (STEP 3)</h3>
+        <dl>
+          <dt>primary · quantitative</dt><dd>Surveys (<strong>most popular</strong>), experiments.</dd>
+          <dt>primary · qualitative</dt><dd>In-depth interviews, FGDs, one-on-one with clients (<strong>dyadic data</strong>), expert opinion, observation.</dd>
+          <dt>ethnography (offline)</dt><dd>Long periods in the field: notes, interviews, FGDs, observation. Very rigorous, less common today.</dd>
+          <dt>netnography (online ethnography)</dt><dd>Conversations in online brand communities. Follow ethical guidelines and take the <strong>moderator's permission</strong>, then join. Only the context changes.</dd>
+          <dt>formats</dt><dd>Paper and pencil (offline) and survey link (online). <strong>Both are primary data.</strong></dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="cheat-grid">
+      <div class="cheat-card">
+        <h3>ENGAGEMENT: METRIC VS CONSTRUCT</h3>
+        <dl>
+          <dt>standard metrics</dt><dd><code>engagement</code>, <code>conversions</code>, <code>CTR</code>, <code>cost per acquisition</code>, <code>cost per click</code>. Scholars argue engagement itself is poorly understood.</dd>
+          <dt>weighted engagement</dt><dd><code>likes &lt; comments &lt; shares</code>: lowest to highest weight, depending on priorities, instead of counting them equally.</dd>
+          <dt class="t">multidimensional, higher-order construct</dt><dd>Three components:</dd>
+          <dt class="t">affective</dt><dd>enjoying the content</dd>
+          <dt class="t">cognitive</dt><dd>attention, learning, absorbing information</dd>
+          <dt class="t">behavioural</dt><dd>endorsing, sharing, commenting, taking action</dd>
+          <dt class="t">they can diverge</dt><dd>Low attention with high enjoyment; a like without a share.</dd>
+        </dl>
+      </div>
+      <div class="cheat-card">
+        <h3>NEW MEASUREMENT TOOLS</h3>
+        <dl>
+          <dt>eye tracking</dt><dd>Pupil / eyeball movement across <strong>screen coordinates</strong>. Counts only while the eyes are on the page, stops when the user looks away. Compare offers along one coordinate path vs another, then design the layout around the better path.</dd>
+          <dt>facial-expression analysis</dt><dd>Detects emotions (happy, sad). Used in experiments with happy, emotional or negative versions of an ad.</dd>
+          <dt>Google Analytics</dt><dd>Real-time traffic by geography, age, gender, page, organic vs paid. Used e.g. in influencer-campaign dashboards.</dd>
+          <dt class="t">caveat</dt><dd>Eye tracking <strong>adds rigour</strong> but does not by itself capture "true" engagement.</dd>
+        </dl>
+      </div>
+      <div class="cheat-card">
+        <h3>RESPONDENTS · INSTRUMENT · ETHICS · BIAS</h3>
+        <ul>
+          <li><strong>Respondent selection:</strong> social-media studies need respondents aged <strong>18+</strong>, the minimum age for an account.</li>
+          <li><strong>Questionnaire = the key instrument:</strong> free of bias, clear and legible, clear instructions up front.</li>
+          <li><strong>Ethics:</strong> IRB approval before collecting data (mandatory especially in clinical / healthcare research); informed consent; participants may skip or withdraw at any point.</li>
+          <li><strong>Biases:</strong> instrument, respondent / selection, geographic, platform (e.g. sampling only one social network).</li>
+          <li>Bias limits <strong>generalisability</strong>. Declare it in Step 6.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cheat-grid two">
+      <div class="cheat-card">
+        <h3>ANALYSIS · QUANTITATIVE ROUTE + MIXED METHODS (STEP 4)</h3>
+        <ul>
+          <li><code>conceptual model → questionnaire → 7-point Likert → regression / SEM / correlations</code></li>
+          <li>Likert: <code>1 = strongly disagree … 7 = strongly agree</code>. The instructor uses these himself.</li>
+          <li><strong>Mixed methods:</strong> quantitative and qualitative methods both have limits. If a relationship fails quantitatively, qualitative probing explains <em>why</em>. Together they add robustness, quality and rigour.</li>
+        </ul>
+      </div>
+      <div class="cheat-card">
+        <h3>ONLINE DATA + NLP</h3>
+        <ul>
+          <li><strong>Topic modelling:</strong> extract ~10 prominent topics (e.g. luxury services, fine dining).</li>
+          <li><strong>Sentiment analysis:</strong> positive / negative / neutral.</li>
+          <li><strong>Combined:</strong> sentiment <em>within each topic</em>.</li>
+          <li>Tools a student named: <strong>Meta Business Suite</strong> (sentiment, engagement, mentions); CRM such as <strong>Salesforce</strong> (retention, conversion analysis).</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="sub">WHICH DATA METHOD WHEN</h3>
+    <div class="table-wrap">
+      <table class="dt">
+        <thead><tr><th>method</th><th>type</th><th>lecture example / use</th><th>watch out</th></tr></thead>
+        <tbody>
+          <tr><td>Survey</td><td>primary · quantitative</td><td>Most popular. Conceptual model → 7-point Likert questionnaire → regression / SEM. Paper and pencil or online link.</td><td>Instrument bias; respondent selection (social media: 18+)</td></tr>
+          <tr><td>Experiment</td><td>primary · quantitative</td><td>Happy / emotional / negative ad versions to craft campaigns; offers on one coordinate path vs another.</td><td>Pair with a tool that records the response (eye, face)</td></tr>
+          <tr><td>Interview / FGD</td><td>primary · qualitative</td><td>In-depth interviews, FGDs, one-on-one (dyadic data), expert opinion. Explains <em>why</em> a quantitative relationship failed; Netflix mixed-method idea.</td><td>Use alongside quant for robustness</td></tr>
+          <tr><td>Ethnography</td><td>offline · qualitative</td><td>Harley-Davidson: qualitative and ethnographic research over 3–5 years.</td><td>Very rigorous but slow; less common today</td></tr>
+          <tr><td>Netnography</td><td>online ethnography</td><td>Conversations inside online brand communities; highly relevant for this cohort.</td><td>Ethical guidelines; moderator's permission before joining</td></tr>
+          <tr><td>NLP on big text data</td><td>online · secondary text</td><td>Luxury hotel: 20 lakh guest comments → ~10 topics + sentiment within topics; the instructor's luxury-brand study.</td><td>Platform, selection, geographic bias</td></tr>
+          <tr><td>Eye tracking / facial expression</td><td>device-based measurement</td><td>Pupil movement across screen coordinates; emotion detection in ad experiments. Best as a pilot before launching a site or app.</td><td>Adds rigour, not "true" engagement by itself</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note">
+      <p>Is it really engagement? The S10 debate:</p>
+      <ul>
+        <li><strong>Poster:</strong> seeing a poster is only information. Telling a friend about the brand is engagement: you are engaged with the brand, not just exposed to it. Absorbing the poster, finding it useful and <strong>calling the number</strong> = affective engagement followed by a behavioural call to action, so it counts.</li>
+        <li><strong>LinkedIn:</strong> most people click "like" without reading the post. Is that engagement?</li>
+        <li><strong>The <span style="color:var(--rust)">dwell-time flaw</span>:</strong> the instructor had two windows open, looked away from both and paused the video, yet the timer kept counting 15, 30, 80, 90 minutes. A long time on site with no purchase suggests the user was not engaged. Time-based measures can capture the wrong thing.</li>
+        <li><strong>Lurkers</strong> in WhatsApp and community groups never post but absorb everything. Absorption without sharing is still engagement.</li>
+        <li><strong>Cadbury:</strong> an ad that connects prompts an immediate purchase or a search.</li>
+      </ul>
+    </div>
+
+    <div class="note">
+      <p>Research stories (S10):</p>
+      <ul>
+        <li><strong>Green-marketing dissertation (a student):</strong> ITC's off-balance-sheet work with farmers (seed varieties, literacy) built consumer association with the brand and indirectly lifted profit. It was evaluated with statistical data.</li>
+        <li><strong>Harley-Davidson</strong> ran qualitative and ethnographic research for 3–5 years.</li>
+        <li>The instructor's own <strong>luxury-brand study</strong> found clear topic–sentiment patterns.</li>
+        <li><strong>Netflix (link to S1):</strong> a mixed-method study (survey plus qualitative analysis) could explain why Netflix's move did not go well.</li>
+        <li>Closing message: research is most valuable when rigorous and robust. It informs ad campaigns, sales behaviour, consumer and attitudinal behaviour, and the objectives set in Step 1.</li>
+      </ul>
+    </div>
+
+    <div class="note">
+      <p>From the Q&amp;A (S10):</p>
+      <ul>
+        <li><strong>Ferns N Petals:</strong> a student got a discount call 10–15 minutes after abandoning a cart and asked about privacy. Answer: formal research follows IRB protocols (prior information, a consent form, the right to skip or withdraw), and students should follow the same practice in their own research.</li>
+        <li><strong>When to eye-track:</strong> as a pilot or dry run <strong>before launching</strong> a website or app, with users who haven't seen it. It shows where they look, so you can fix layout gaps (e.g. which coordinate path) before investing in the launch. Later is possible if issues arise, but beforehand is preferred.</li>
+      </ul>
+    </div>
+
+    <h3 class="sub">WORKED EXAMPLES</h3>
+    <details class="worked">
+      <summary>Lay out the six research steps for "Zepto sales are not happening in area X".<span class="tag">S10 22 Dec</span></summary>
+      <ol>
+        <li><strong>Problem:</strong> sales are not happening in area X. Frame it as why, where and in what context.</li>
+        <li><strong>Market scanning:</strong> review past studies, industry reports and journals, plus competitor and consumer research. "These cannot be decided randomly."</li>
+        <li><strong>Data collection:</strong> a survey (primary quantitative) of respondents who fit the area, backed by interviews / FGDs. The questionnaire must be bias-free, clear and open with instructions. Get IRB approval and informed consent, and let respondents skip or withdraw.</li>
+        <li><strong>Analysis:</strong> build a conceptual model, then a 7-point Likert questionnaire, then regression / SEM. If a relationship fails, probe it qualitatively (mixed methods).</li>
+        <li><strong>Findings:</strong> simple but complete, e.g. a dashboard.</li>
+        <li><strong>Limitations:</strong> one area means geographic bias and restricted segments or demographics, so generalisability is limited.</li>
+      </ol>
+      <p class="answer">problem → scanning → collection → analysis → findings → limitations</p>
+    </details>
+    <details class="worked">
+      <summary>Classify by engagement component: a LinkedIn like without reading; a lurker; calling the poster's number; sharing a reel.<span class="tag">S10 22 Dec</span></summary>
+      <ol>
+        <li><strong>LinkedIn like without reading:</strong> a behavioural click with no cognitive absorption. The lecture questioned whether it counts at all, and likes get the lowest weight.</li>
+        <li><strong>Lurker:</strong> cognitive (absorbing content) with no behavioural posting. Still engagement.</li>
+        <li><strong>Calling the poster's number:</strong> affective (finds it useful) followed by a behavioural call to action. Counts as engagement.</li>
+        <li><strong>Sharing a reel:</strong> behavioural (sharing). Shares get the highest weight in weighted engagement.</li>
+        <li>Components diverge, so no single count captures engagement.</li>
+      </ol>
+      <p class="answer">like: weak behavioural · lurker: cognitive · call: affective → behavioural · share: behavioural</p>
+    </details>
+    <details class="worked">
+      <summary>A luxury hotel has 20 lakh guest comments. Which method, and which biases go in the limitations?<span class="tag">S10 22 Dec</span></summary>
+      <ol>
+        <li>20 lakh = 2,000,000 comments, which is "big data". Nobody codes that by hand, so use NLP.</li>
+        <li><strong>Topic modelling:</strong> extract ~10 prominent topics (e.g. luxury services, fine dining).</li>
+        <li><strong>Sentiment analysis:</strong> label each comment positive / negative / neutral, then read <strong>sentiment within each topic</strong>. The instructor's luxury-brand study found clear topic–sentiment patterns this way.</li>
+        <li><strong>Limitations:</strong> platform bias (comments from one channel), respondent / selection bias (only guests who chose to comment), geographic and segment restrictions. All of these limit generalisability.</li>
+      </ol>
+      <p class="answer">topic modelling + sentiment within topics · declare platform, selection, geographic bias</p>
+    </details>
+  </div>
+  <div class="wrap-wide"><p class="module-tag" style="margin-top:18px">Auto-checked against the lecture notes: <a href="https://github.com/n0tv1cky/msdsm-notes/blob/main/term2/dsm201-marketing-management/lectures/DSM-201-10_2026-12-22_Purvendu-Sharma.md" style="color:inherit">S10</a></p></div>
+</section>
+
+<footer>
+  <div class="wrap-wide"><p>DSM-201 Full Course Recap. Written by AI from the lecture notes and checked automatically, not by a person. If something looks off, go by the linked notes.</p></div>
+</footer>
+<script>
+(function(){
+  "use strict";
+  const COLORS = { amber:'#E8A33D', teal:'#4FA8A0', ink:'#EDEAE2', dim:'#9BA3AF', faint:'#5B6270', line:'#2A2F38', rust:'#C1594A' };
+  const NS = 'http://www.w3.org/2000/svg';
+  const REDUCED = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function el(tag, attrs){ const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); return e; }
+  function h(tag, cls, txt){ const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
+  function clear(node){ while(node.firstChild) node.removeChild(node.firstChild); }
+  function esc(s){ return String(s).replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c])); }
+  const ns = s => String(s).replace(/-/g,'−');
+  function frame(opts){ const {x0=70,y0=20,w=640,h=250} = opts; return {x0,y0,w,h,x1:x0+w,y1:y0+h}; }
+  function ticks(min,max,step){ const a=[]; for(let v=min; v<=max+1e-9; v+=step) a.push({val:Math.round(v*100)/100, frac:(v-min)/(max-min)}); return a; }
+  function drawAxes(svg,f,xTicks,yTicks,xLabel,yLabel,xFmt,yFmt){
+    xTicks.forEach(t=>{ const gx=f.x0+t.frac*f.w;
+      svg.appendChild(el('line',{x1:gx,y1:f.y0,x2:gx,y2:f.y1,class:'gridline'}));
+      svg.appendChild(el('text',{x:gx,y:f.y1+18,class:'tick','text-anchor':'middle'})).textContent = xFmt?xFmt(t.val):t.val;
+    });
+    yTicks.forEach(t=>{ const gy=f.y1-t.frac*f.h;
+      svg.appendChild(el('line',{x1:f.x0,y1:gy,x2:f.x1,y2:gy,class:'gridline'}));
+      const lbl=el('text',{x:f.x0-10,y:gy+4,class:'tick','text-anchor':'end'}); lbl.textContent=yFmt?yFmt(t.val):t.val; svg.appendChild(lbl);
+    });
+    svg.appendChild(el('line',{x1:f.x0,y1:f.y1,x2:f.x1,y2:f.y1,class:'axis'}));
+    svg.appendChild(el('line',{x1:f.x0,y1:f.y0,x2:f.x0,y2:f.y1,class:'axis'}));
+    svg.appendChild(el('text',{x:(f.x0+f.x1)/2,y:f.y1+40,class:'axislabel','text-anchor':'middle'})).textContent = xLabel;
+    const yl=el('text',{x:16,y:(f.y0+f.y1)/2,class:'axislabel','text-anchor':'middle'});
+    yl.setAttribute('transform',`rotate(-90 16 ${(f.y0+f.y1)/2})`); yl.textContent=yLabel; svg.appendChild(yl);
+  }
+  window.__ds = {}; window.__recap = {};   // debug hook: each widget exposes its pure step generator for verification
+
+  // Keyed element pool: reuse the same DOM element for the same logical item across
+  // steps, so a CSS transition carries it from its old spot to its new one.
+  function Pool(parent){
+    const map = new Map();
+    return {
+      get(key, make){
+        let e = map.get(key), fresh = false;
+        if (!e){ e = make(); parent.appendChild(e); map.set(key, e); fresh = true; }
+        e.__seen = true; return [e, fresh];
+      },
+      begin(){ map.forEach(e => e.__seen = false); },
+      end(){ map.forEach((e,k) => { if (!e.__seen){ e.remove(); map.delete(k); } }); },
+      clear(){ map.forEach(e => e.remove()); map.clear(); }
+    };
+  }
+  // Place an element; a brand-new element can start from `from` and glide in.
+  function place(e, x, y, fresh, from, anim){
+    if (fresh && from && anim && !REDUCED){
+      e.style.transition = 'none'; e.style.left = from[0]+'px'; e.style.top = from[1]+'px';
+      if (from[2] != null) e.style.opacity = from[2];
+      void e.offsetWidth; e.style.transition = ''; e.style.opacity = '';
+    }
+    if (!anim){ e.style.transition = 'none'; }
+    e.style.left = x+'px'; e.style.top = y+'px';
+    if (!anim){ void e.offsetWidth; e.style.transition = ''; }
+  }
+
+  // Fit a stage into its scroller: shrink a wide drawing (never below minK, so text stays
+  // legible) and let the rest scroll sideways; follow() keeps the action in view.
+  function fit(stage, w, h, minK){
+    const sc = stage.parentNode, avail = sc.clientWidth || w;
+    w = Math.max(w, avail);
+    const k = Math.max(minK || 0.72, Math.min(1, avail / w));
+    stage.style.width = w + 'px'; stage.style.height = h + 'px';
+    stage.style.transformOrigin = '0 0'; stage.style.transform = k < 1 ? `scale(${k})` : '';
+    stage.style.marginRight = (k < 1 ? -(1-k)*w : 0) + 'px'; stage.style.marginBottom = (k < 1 ? -(1-k)*h : 0) + 'px';
+    stage.__k = k; return k;
+  }
+  function follow(stage, x, anim){
+    const sc = stage.parentNode, k = stage.__k || 1;
+    if (x == null || sc.scrollWidth <= sc.clientWidth + 2) return;
+    const left = Math.max(0, x*k - sc.clientWidth/2);
+    if (Math.abs(sc.scrollLeft - left) < 30) return;
+    try { sc.scrollTo({ left, behavior: anim && !REDUCED ? 'smooth' : 'auto' }); } catch(e){ sc.scrollLeft = left; }
+  }
+
+  // ---------- the shared player: precomputed states, render(state i) from scratch ----------
+  function Player(panel, render, opts){
+    opts = opts || {};
+    const q = s => panel.querySelector(s);
+    const codeEl = q('pre.pcode'), varsEl = q('.vars'), cap = q('.caption');
+    const bReset = q('[data-act=reset]'), bBack = q('[data-act=back]'), bPlay = q('[data-act=play]'), bNext = q('[data-act=next]');
+    const ctr = q('.ctr'), bar = q('.bar i');
+    let states = [], code = [], i = 0, timer = null, prevVars = {};
+    function setCode(lines){
+      code = lines; clear(codeEl);
+      lines.forEach((l,k) => { const s = h('span','ln'); s.textContent = l || ' '; s.dataset.k = k; codeEl.appendChild(s); });
+    }
+    function paint(anim){
+      const s = states[i];
+      codeEl.querySelectorAll('.ln').forEach(ln => {
+        const k = +ln.dataset.k, on = [].concat(s.line == null ? [] : s.line);
+        ln.classList.toggle('on', on.includes(k) && !(s.bad && s.bad.includes(k)));
+        ln.classList.toggle('bad', !!(s.bad && s.bad.includes(k)));
+      });
+      clear(varsEl);
+      (s.vars || []).forEach(([k,v]) => {
+        const sp = h('span'); sp.innerHTML = esc(k)+' = <b>'+esc(v)+'</b>';
+        if (anim && prevVars[k] !== undefined && prevVars[k] !== String(v)) sp.classList.add('chg');
+        varsEl.appendChild(sp);
+      });
+      prevVars = {}; (s.vars || []).forEach(([k,v]) => prevVars[k] = String(v));
+      cap.innerHTML = s.cap || '';
+      ctr.textContent = 'step ' + i + ' / ' + (states.length-1);
+      bar.style.width = (states.length > 1 ? i/(states.length-1)*100 : 0) + '%';
+      bBack.disabled = bReset.disabled = i === 0; bNext.disabled = i === states.length-1;
+      render(s, anim, i);
+    }
+    function go(k, anim){ i = Math.max(0, Math.min(states.length-1, k)); paint(anim); }
+    function stop(){ if (timer){ clearInterval(timer); timer = null; } bPlay.textContent = '▶ Play'; }
+    function play(){
+      if (timer){ stop(); return; }
+      if (i >= states.length-1) go(0, false);
+      bPlay.textContent = '❚❚ Pause';
+      timer = setInterval(() => { if (i >= states.length-1) stop(); else go(i+1, true); }, opts.delay || 1150);
+    }
+    bNext.addEventListener('click', () => { stop(); go(i+1, true); });
+    bBack.addEventListener('click', () => { stop(); go(i-1, true); });
+    bReset.addEventListener('click', () => { stop(); go(0, true); });
+    bPlay.addEventListener('click', play);
+    panel.addEventListener('keydown', e => {
+      if (e.target.matches('input,select,textarea')) return;
+      if (e.key === 'ArrowRight'){ e.preventDefault(); stop(); go(i+1, true); }
+      if (e.key === 'ArrowLeft'){ e.preventDefault(); stop(); go(i-1, true); }
+      if (e.key === ' '){ e.preventDefault(); play(); }
+    });
+    let rz; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => states.length && paint(false), 120); });
+    return {
+      load(st, lines, at){ stop(); states = st; if (lines) setCode(lines); prevVars = {}; go(at == null ? 0 : at, false); },
+      goto(k){ stop(); go(k, true); },
+      get index(){ return i; }, get length(){ return states.length; }
+    };
+  }
+  // Wire a preset button row: data-p attributes → callback, with the active one highlighted.
+  function presets(row, cb){
+    row.querySelectorAll('[data-p]').forEach(b => b.addEventListener('click', () => {
+      row.querySelectorAll('[data-p]').forEach(x => x.classList.toggle('on', x === b)); cb(b.dataset.p);
+    }));
+  }
+
+  // ================= m5: 5 · STP & HubSpot CLV =================
+// ================= m5 widget: CLV from churn (S9 Table A, S10 B2B/B2C) =================
+  (function(){
+    const panel = document.getElementById('m5Panel'); if (!panel) return;
+    const svg = document.getElementById('m5Chart'), slider = document.getElementById('m5Churn'), churnVal = document.getElementById('m5ChurnVal');
+    const profitIn = document.getElementById('m5Profit'), cacIn = document.getElementById('m5Cac'), cacBtn = document.getElementById('m5CacBtn');
+    const out = document.getElementById('m5Out'), readout = document.getElementById('m5Read'), verdict = document.getElementById('m5Verdict');
+    const cap = document.getElementById('m5Cap'), pre = document.getElementById('m5Pre');
+
+    // Pure calculations. Churn is given in percent per month.
+    const lifetime = pct => 100 / pct;                       // months = 1 / (pct/100)
+    const gross = (pct, profit) => lifetime(pct) * profit;   // lifetime x monthly profit
+    const clv = (pct, profit, cac) => gross(pct, profit) - cac;
+    const ratioB2B = (profit, cac) => clv(3.3, profit, cac) / clv(6, profit, cac);
+    const P = { b2b:{ churn:3.3, profit:375, cac:3000 }, b2c:{ churn:6, profit:375, cac:3000 }, wrong:{ churn:1.4 } };
+    window.__recap = window.__recap || {};
+    window.__recap.m5 = { lifetime, gross, clv, ratioB2B, presets:P,
+      mary: () => ({ lifetime:15625/500, gross:31.25*500, clv:31.25*500 - 5000 }) };
+
+    const usd = v => (v < 0 ? '−' : '') + 'USD ' + Math.round(Math.abs(v)).toLocaleString('en-US');
+    const trim = (x, d) => parseFloat((+x).toFixed(d));
+    const pctTxt = p => trim(p, 2) + '%';
+    const readNum = inp => { const v = parseFloat(inp.value); return Number.isFinite(v) && v >= 0 ? Math.min(v, 1e7) : 0; };
+    let mode = 'normal', cacOn = true;
+
+    function draw(pct, wrong){
+      const narrow = (svg.parentNode.clientWidth || 760) < 560;
+      svg.setAttribute('viewBox', narrow ? '0 0 420 330' : '0 0 760 320');
+      svg.classList.toggle('narrow', narrow);
+      const f = narrow ? frame({ x0:52, y0:18, w:348, h:250 }) : frame({ x0:70, y0:18, w:660, h:250 });
+      const xMin = 1, xMax = 10, yMax = 110;
+      const X = c => f.x0 + (c - xMin) / (xMax - xMin) * f.w, Y = m => f.y1 - m / yMax * f.h;
+      clear(svg);
+      const defs = el('defs', {}), cp = el('clipPath', { id:'m5Clip' });
+      cp.appendChild(el('rect', { x:f.x0, y:f.y0, width:f.w, height:f.h })); defs.appendChild(cp); svg.appendChild(defs);
+      const yT = [0, 20, 40, 60, 80, 100].map(v => ({ val:v, frac:v / yMax }));
+      drawAxes(svg, f, ticks(1, 10, narrow ? 3 : 1), yT, 'monthly churn', narrow ? '' : 'expected lifetime (months)', v => v + '%', v => v);
+      const lg = el('text', { x:f.x1 - 8, y:f.y0 + 16, class:'tick', 'text-anchor':'end' });
+      lg.textContent = narrow ? 'months = 1 ÷ churn' : 'lifetime (months) = 1 ÷ monthly churn'; lg.style.fill = COLORS.amber; svg.appendChild(lg);
+
+      const g = el('g', { 'clip-path':'url(#m5Clip)' }); svg.appendChild(g);
+      let d = '';
+      for (let c = xMin; c <= xMax + 1e-9; c += 0.05) d += (d ? 'L' : 'M') + X(c).toFixed(1) + ',' + Y(lifetime(c)).toFixed(1);
+      g.appendChild(el('path', { d, fill:'none', stroke:COLORS.amber, 'stroke-width':2.4 }));
+
+      // Table A reference points (S10 presets), labels below-left where the curve is not
+      [[3.3, 'B2B'], [6, 'B2C']].forEach(([c, lbl]) => {
+        g.appendChild(el('circle', { cx:X(c), cy:Y(lifetime(c)), r:3.5, fill:COLORS.faint }));
+        const t = el('text', { x:X(c) - 7, y:Y(lifetime(c)) + 18, class:'tick', 'text-anchor':'end' }); t.textContent = lbl; svg.appendChild(t);
+      });
+
+      const cx = X(pct), cy = Y(lifetime(pct)), col = wrong ? COLORS.rust : COLORS.amber;
+      // ghost: same customer at half the churn, twice the lifetime
+      const half = pct / 2;
+      if (half >= 1 - 1e-9){
+        const gx = X(half), gy = Y(lifetime(half));
+        g.appendChild(el('circle', { cx:gx, cy:gy, r:6.5, fill:'none', stroke:COLORS.teal, 'stroke-width':1.6, 'stroke-dasharray':'3 3' }));
+        const t = el('text', { x:gx - 9, y:gy + 18, class:'tick', 'text-anchor':'end' }); t.textContent = '2×'; t.style.fill = COLORS.teal; svg.appendChild(t);
+      }
+      svg.appendChild(el('line', { x1:cx, y1:cy, x2:cx, y2:f.y1, stroke:col, 'stroke-dasharray':'4 4', 'stroke-width':1, opacity:0.7 }));
+      svg.appendChild(el('line', { x1:f.x0, y1:cy, x2:cx, y2:cy, stroke:col, 'stroke-dasharray':'4 4', 'stroke-width':1, opacity:0.7 }));
+      svg.appendChild(el('circle', { cx, cy, r:6.5, fill:col, stroke:'#14171C', 'stroke-width':2 }));
+      const lw = narrow ? 120 : 100;
+      let ly = cy - 12; if (ly < f.y0 + 14) ly = cy + 24;
+      const lt = el('text', { x:Math.min(cx + 10, f.x1 - lw), y:ly, class:'tick' });
+      lt.textContent = lifetime(pct).toFixed(2) + ' months'; lt.style.fill = wrong ? COLORS.rust : COLORS.ink; svg.appendChild(lt);
+    }
+
+    function render(){
+      const pct = +slider.value, p = readNum(profitIn), cac = readNum(cacIn);
+      const L = lifetime(pct), G = gross(pct, p), C = clv(pct, p, cac), wrong = mode === 'wrong';
+      churnVal.textContent = pctTxt(pct) + ' / month';
+      cacBtn.textContent = 'subtract CAC: ' + (cacOn ? 'on' : 'off');
+      cacBtn.classList.toggle('on', cacOn); cacBtn.setAttribute('aria-pressed', cacOn ? 'true' : 'false');
+      draw(pct, wrong);
+
+      clear(out);
+      const add = (k, v, col, dim) => {
+        const s = h('span'); s.innerHTML = esc(k) + ' = <b>' + esc(v) + '</b>'; const b = s.querySelector('b');
+        if (dim){ s.style.color = 'var(--ink-faint)'; b.style.color = 'var(--ink-faint)'; } else if (col) b.style.color = col;
+        out.appendChild(s);
+      };
+      add('lifetime', L.toFixed(2) + ' months (≈ ' + (L / 12).toFixed(1) + ' yr)');
+      add('gross lifetime profit', wrong ? 'n/a' : usd(G), null, wrong);
+      if (wrong) add('CLV', 'n/a: no profit or CAC given', null, true);
+      else if (cacOn) add('CLV', usd(C), C < 0 ? 'var(--rust)' : 'var(--teal)');
+      else add('CLV (CAC not subtracted)', usd(G), 'var(--amber)');
+      readout.textContent = 'churn ' + pctTxt(pct) + ' · ' + L.toFixed(2) + ' mo · ' + (wrong ? 'CLV n/a' : (cacOn ? 'CLV ' + usd(C) : 'gross ' + usd(G)));
+
+      const fr = trim(pct / 100, 4), half = pct / 2;
+      const halfTxt = 'Halve churn to ' + pctTxt(half) + ' and lifetime doubles to ' + (2 * L).toFixed(2) + ' months' + (half < 1 ? ' (off the chart to the left).' : ' (dashed ring).');
+      if (wrong){
+        cap.innerHTML = 'A student read <b>1.4%</b> ("small business B2B") from a different table. 1 ÷ ' + fr + ' = <b>' + L.toFixed(2) + ' months ≈ ' + (L / 12).toFixed(0) + ' years</b>, longer than HubSpot (founded 2006) had existed, so the reading cannot be right. No profit or CAC goes with this figure, so gross and CLV are greyed out.';
+        verdict.className = 'verdict bad';
+        verdict.textContent = L.toFixed(2) + ' months ≈ ' + (L / 12).toFixed(0) + ' years: longer than HubSpot has existed. Use Table A (S9).';
+        return;
+      }
+      let t = 'At <b>' + pctTxt(pct) + '</b> monthly churn a customer stays 1 ÷ ' + fr + ' = <b>' + L.toFixed(2) + ' months</b>. ' + halfTxt +
+        ' Gross = ' + L.toFixed(2) + ' × ' + usd(p) + ' = ' + usd(G) + '; ';
+      t += cacOn
+        ? 'CLV = gross − CAC ' + usd(cac) + ' = <span class="' + (C < 0 ? 'r' : 't') + '">' + usd(C) + '</span>.'
+        : '<span class="a">the CAC of ' + usd(cac) + ' is still in, so this is gross, not CLV.</span>';
+      if (cacOn && C < 0 && p > 0 && cac > 0) t += ' <span class="r">Negative: the customer leaves before the acquisition cost is earned back (break-even churn ' + pctTxt(p / cac * 100) + ').</span>';
+      cap.innerHTML = t;
+
+      if (!cacOn){
+        verdict.className = 'verdict warn';
+        verdict.textContent = 'Gross ' + usd(G) + ' is not CLV: the CAC of ' + usd(cac) + ' was not subtracted. This is the mistake one group made (S10).';
+        return;
+      }
+      const b = clv(3.3, p, cac), s = clv(6, p, cac);
+      if (b > 0 && s > 0){
+        const r = b / s;
+        verdict.className = 'verdict good';
+        verdict.textContent = 'B2B ' + usd(b) + ' ÷ B2C ' + usd(s) + ' = ' + r.toFixed(2) + ' ≈ ' + r.toFixed(1) + '×. Same profit and CAC, only churn differs → target B2B.';
+      } else if (b > 0){
+        verdict.className = 'verdict good';
+        verdict.textContent = 'B2C CLV ' + usd(s) + ' never repays its CAC; B2B ' + usd(b) + ' does → target B2B.';
+      } else {
+        verdict.className = 'verdict bad';
+        verdict.textContent = 'At these inputs neither B2B (' + usd(b) + ') nor B2C (' + usd(s) + ') repays its CAC.';
+      }
+    }
+
+    presets(pre, key => {
+      const q = P[key]; slider.value = q.churn;
+      if (q.profit != null){ profitIn.value = q.profit; cacIn.value = q.cac; cacOn = true; }
+      mode = key === 'wrong' ? 'wrong' : 'normal'; render();
+    });
+    const manual = () => { mode = 'normal'; pre.querySelectorAll('[data-p]').forEach(x => x.classList.remove('on')); render(); };
+    slider.addEventListener('input', manual); profitIn.addEventListener('input', manual); cacIn.addEventListener('input', manual);
+    cacBtn.addEventListener('click', () => { cacOn = !cacOn; render(); });
+    let rz; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(render, 150); });
+    render();
+  })();
+
+  // ---------- page chrome ----------
+  const progress = document.getElementById('progress');
+  window.addEventListener('scroll', () => {
+    const d = document.documentElement;
+    progress.style.width = (d.scrollTop/(d.scrollHeight-d.clientHeight)*100) + '%';
+  });
+  // Jump-nav via JS, not native #anchors: the preview pane loads pages as data: URIs where anchor jumps fail
+  document.querySelectorAll('nav.jumpnav a[href^="#"]').forEach(a => {
+    a.addEventListener('click', (e) => {
+      e.preventDefault();
+      const target = document.getElementById(a.getAttribute('href').slice(1));
+      if (!target) return;
+      const navH = document.querySelector('nav.jumpnav').offsetHeight + 12;
+      window.scrollTo({ top: target.getBoundingClientRect().top + window.scrollY - navH, behavior:'smooth' });
+    });
+  });
+  let closedForPrint = [];
+  window.addEventListener('beforeprint', () => {
+    closedForPrint = [...document.querySelectorAll('details:not([open])')];
+    closedForPrint.forEach(d => d.open = true);
+  });
+  window.addEventListener('afterprint', () => closedForPrint.forEach(d => d.open = false));
+})();
+
+</script>
+</body>
+</html>
