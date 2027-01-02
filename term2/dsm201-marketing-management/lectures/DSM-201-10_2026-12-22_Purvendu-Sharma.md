@@ -2,15 +2,15 @@
 course: DSM 201
 date: 2026-12-22
 start: 2:45pm
-session: "13"
+session: "10"
 faculty: Purvendu sharma
 ---
 
 <!-- nav -->
-← [Session 12 (2026-12-22)](DSM-201-12_2026-12-22_Purvendu-Sharma.md) · [All lectures](./) · (latest lecture) →
+← [Session 9 (2026-12-22)](DSM-201-9_2026-12-22_Purvendu-Sharma.md) · [All lectures](./) · (latest lecture) →
 <!-- /nav -->
 
-# DSM-201 Marketing Management, Session 13: HubSpot CLV Wrap-up and Market Research
+# DSM-201 Marketing Management, Session 10: HubSpot CLV Wrap-up and Market Research
 
 **Instructor:** Prof. Purvendu Sharma
 **Session:** Last session of Marketing Management Module 1 (MM1)
@@ -305,5 +305,5 @@ Present results clearly. Well-designed dashboards are now common. Keep the prese
 **Instructor's research areas:** influencer marketing, luxury marketing, brand communities, social media marketing, digital marketing, travel and tourism, and destination marketing.
 
 <!-- nav -->
-← [Session 12 (2026-12-22)](DSM-201-12_2026-12-22_Purvendu-Sharma.md) · [All lectures](./) · (latest lecture) →
+← [Session 9 (2026-12-22)](DSM-201-9_2026-12-22_Purvendu-Sharma.md) · [All lectures](./) · (latest lecture) →
 <!-- /nav -->

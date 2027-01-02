@@ -2,15 +2,15 @@
 course: DSM 204
 date: 2026-12-25
 start: 10:45am
-session: "16-17"
+session: "9-10"
 faculty: Pradip Banerjee
 ---
 
 <!-- nav -->
-← [Session 12-13 (2026-12-22)](DSM-204-12-13_2026-12-22_Pradip-Banerjee.md) · [All lectures](./) · (latest lecture) →
+← [Session 7-8 (2026-12-22)](DSM-204-7-8_2026-12-22_Pradip-Banerjee.md) · [All lectures](./) · (latest lecture) →
 <!-- /nav -->
 
-# DSM-204 — Session 16–17: Inventory Valuation, Corporate Actions on Equity, and an Introduction to the Cash Flow Statement
+# DSM-204 — Session 9–10: Inventory Valuation, Corporate Actions on Equity, and an Introduction to the Cash Flow Statement
 
 **Instructor:** Pradip Banerjee
 **Course:** DSM-204, Understanding Financial Statements and Functions of Finance
@@ -531,5 +531,5 @@ No explicit exam or assignment announcement was made in this session. The follow
 - **numerical problems on preparing a cash flow statement.**
 
 <!-- nav -->
-← [Session 12-13 (2026-12-22)](DSM-204-12-13_2026-12-22_Pradip-Banerjee.md) · [All lectures](./) · (latest lecture) →
+← [Session 7-8 (2026-12-22)](DSM-204-7-8_2026-12-22_Pradip-Banerjee.md) · [All lectures](./) · (latest lecture) →
 <!-- /nav -->

@@ -2,18 +2,18 @@
 course: DSM 201
 date: 2026-12-22
 start: 2:45pm
-session: "12"
+session: "9"
 faculty: Purvendu sharma
 ---
 
 <!-- nav -->
-← [Session 9 (2026-12-21)](DSM-201-9_2026-12-21_Purvendu-Sharma.md) · [All lectures](./) · [Session 13 (2026-12-22)](DSM-201-13_2026-12-22_Purvendu-Sharma.md) →
+← [Session 8 (2026-12-21)](DSM-201-8_2026-12-21_Purvendu-Sharma.md) · [All lectures](./) · [Session 10 (2026-12-22)](DSM-201-10_2026-12-22_Purvendu-Sharma.md) →
 <!-- /nav -->
 
-# DSM-201 Marketing Management, Session 12: Segmentation, Targeting & Positioning, and the HubSpot Case
+# DSM-201 Marketing Management, Session 9: Segmentation, Targeting & Positioning, and the HubSpot Case
 
 **Instructor:** Purvendu Sharma
-**Session file:** DSM-201-12 (2026-12-22)
+**Session file:** DSM-201-9 (2026-12-22)
 
 > **Transcription note:** The audio transcript had many speech-to-text errors. I have corrected them where the meaning was clear:
 > - "actual visa courts" → **Aqualisa Quartz**
@@ -310,5 +310,5 @@ Wrong segmentation leads to wrong targeting and then wrong positioning. Firms of
 - **Scope note:** HubSpot's SaaS pricing is **not** the focus. The case is used for segmentation and targeting.
 
 <!-- nav -->
-← [Session 9 (2026-12-21)](DSM-201-9_2026-12-21_Purvendu-Sharma.md) · [All lectures](./) · [Session 13 (2026-12-22)](DSM-201-13_2026-12-22_Purvendu-Sharma.md) →
+← [Session 8 (2026-12-21)](DSM-201-8_2026-12-21_Purvendu-Sharma.md) · [All lectures](./) · [Session 10 (2026-12-22)](DSM-201-10_2026-12-22_Purvendu-Sharma.md) →
 <!-- /nav -->

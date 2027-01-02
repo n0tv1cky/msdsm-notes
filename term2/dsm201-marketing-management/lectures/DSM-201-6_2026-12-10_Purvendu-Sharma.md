@@ -7,7 +7,7 @@ faculty: Purvendu sharma
 ---
 
 <!-- nav -->
-← [Session 5 (2026-12-07)](DSM-201-5_2026-12-07_Purvendu-Sharma.md) · [All lectures](./) · [Session 8 (2026-12-21)](DSM-201-8_2026-12-21_Purvendu-Sharma.md) →
+← [Session 5 (2026-12-07)](DSM-201-5_2026-12-07_Purvendu-Sharma.md) · [All lectures](./) · [Session 7 (2026-12-21)](DSM-201-7_2026-12-21_Purvendu-Sharma.md) →
 <!-- /nav -->
 
 # DSM-201 Marketing Management, Session 6: American Well (continued)
@@ -335,5 +335,5 @@ The case explicitly names several competitors. A fuller competitor analysis may 
 - Check official communications closer to the dates.
 
 <!-- nav -->
-← [Session 5 (2026-12-07)](DSM-201-5_2026-12-07_Purvendu-Sharma.md) · [All lectures](./) · [Session 8 (2026-12-21)](DSM-201-8_2026-12-21_Purvendu-Sharma.md) →
+← [Session 5 (2026-12-07)](DSM-201-5_2026-12-07_Purvendu-Sharma.md) · [All lectures](./) · [Session 7 (2026-12-21)](DSM-201-7_2026-12-21_Purvendu-Sharma.md) →
 <!-- /nav -->

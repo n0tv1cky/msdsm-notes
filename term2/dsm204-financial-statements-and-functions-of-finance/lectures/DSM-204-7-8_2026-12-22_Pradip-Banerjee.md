@@ -2,17 +2,17 @@
 course: DSM 204
 date: 2026-12-22
 start: 10:45am
-session: "12-13"
+session: "7-8"
 faculty: Pradip Banerjee
 ---
 
 <!-- nav -->
-← [Session 8-9 (2026-12-18)](DSM-204-8-9_2026-12-18_Pradip-Banerjee.md) · [All lectures](./) · [Session 16-17 (2026-12-25)](DSM-204-16-17_2026-12-25_Pradip-Banerjee.md) →
+← [Session 5-6 (2026-12-18)](DSM-204-5-6_2026-12-18_Pradip-Banerjee.md) · [All lectures](./) · [Session 9-10 (2026-12-25)](DSM-204-9-10_2026-12-25_Pradip-Banerjee.md) →
 <!-- /nav -->
 
 # DSM-204: Accounting Mechanics and Accounting Policy Issues
 
-**Session:** DSM-204-12-13 · 22 Dec 2026 · Instructor: Prof. Pradip Banerjee
+**Session:** DSM-204-7-8 · 22 Dec 2026 · Instructor: Prof. Pradip Banerjee
 
 > **Transcription notes:** The audio was noisy and partly code-switched (Hindi/Bengali). Some figures had to be reconstructed. Each one is marked **⚠ inferred**. All amounts are in Indian rupees (₹), even where the transcript shows "\$".
 
@@ -479,5 +479,5 @@ No explicit exam or assignment announcement was made. The instructor emphasised 
 - **Next class:** Policy Issue 4, **inventory valuation**. Then a new topic.
 
 <!-- nav -->
-← [Session 8-9 (2026-12-18)](DSM-204-8-9_2026-12-18_Pradip-Banerjee.md) · [All lectures](./) · [Session 16-17 (2026-12-25)](DSM-204-16-17_2026-12-25_Pradip-Banerjee.md) →
+← [Session 5-6 (2026-12-18)](DSM-204-5-6_2026-12-18_Pradip-Banerjee.md) · [All lectures](./) · [Session 9-10 (2026-12-25)](DSM-204-9-10_2026-12-25_Pradip-Banerjee.md) →
 <!-- /nav -->

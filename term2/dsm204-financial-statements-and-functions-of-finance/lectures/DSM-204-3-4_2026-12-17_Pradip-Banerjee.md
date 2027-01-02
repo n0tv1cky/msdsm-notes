@@ -2,17 +2,17 @@
 course: DSM 204
 date: 2026-12-17
 start: 2:45pm
-session: "4-5"
+session: "3-4"
 faculty: Pradip Banerjee
 ---
 
 <!-- nav -->
-← [Session 1-2 (2026-12-05)](DSM-204-1-2_2026-12-05_Pradip-Banerjee.md) · [All lectures](./) · [Session 8-9 (2026-12-18)](DSM-204-8-9_2026-12-18_Pradip-Banerjee.md) →
+← [Session 1-2 (2026-12-05)](DSM-204-1-2_2026-12-05_Pradip-Banerjee.md) · [All lectures](./) · [Session 5-6 (2026-12-18)](DSM-204-5-6_2026-12-18_Pradip-Banerjee.md) →
 <!-- /nav -->
 
 # DSM-204: Understanding Financial Statements and Functions of Finance
 
-**Session:** DSM-204-4-5 (17 Dec 2026). **Instructor:** Pradip Banerjee
+**Session:** DSM-204-3-4 (17 Dec 2026). **Instructor:** Pradip Banerjee
 
 > **About these notes:** They are reconstructed from a noisy speech-to-text transcript. Figures marked ⚠️ were **inferred** from garbled speech or worked out from other numbers. Each inference is explained where it occurs. The Smoky Valley Cafe case is in US dollars (\$). The instructor's everyday examples are in rupees (₹).
 
@@ -568,5 +568,5 @@ No accounting standard (Ind AS, IFRS or US GAAP) was named in this session.
 - **Next class (in person, on campus):** prepare **both** the income statement and the balance sheet from a single case. Bring a pen, notebook, calculator "and brain".
 
 <!-- nav -->
-← [Session 1-2 (2026-12-05)](DSM-204-1-2_2026-12-05_Pradip-Banerjee.md) · [All lectures](./) · [Session 8-9 (2026-12-18)](DSM-204-8-9_2026-12-18_Pradip-Banerjee.md) →
+← [Session 1-2 (2026-12-05)](DSM-204-1-2_2026-12-05_Pradip-Banerjee.md) · [All lectures](./) · [Session 5-6 (2026-12-18)](DSM-204-5-6_2026-12-18_Pradip-Banerjee.md) →
 <!-- /nav -->

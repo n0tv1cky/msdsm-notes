@@ -54,7 +54,8 @@ def update_lectures_dir(lectures_dir):
             "session": field(front, "session"),
             "start": _start_minutes(field(front, "start")),
         })
-    notes.sort(key=lambda n: (n["date"], n["start"]))
+    # Two halves of one recording share a start time, so the session number breaks the tie.
+    notes.sort(key=lambda n: (n["date"], n["start"], int(re.match(r"\d*", n["session"]).group(0) or 0)))
     changed = 0
     for i, note in enumerate(notes):
         nav = nav_line(notes[i - 1] if i else None, notes[i + 1] if i + 1 < len(notes) else None)

@@ -2,17 +2,17 @@
 course: DSM 204
 date: 2026-12-18
 start: 10:45am
-session: "8-9"
+session: "5-6"
 faculty: Pradip Banerjee
 ---
 
 <!-- nav -->
-← [Session 4-5 (2026-12-17)](DSM-204-4-5_2026-12-17_Pradip-Banerjee.md) · [All lectures](./) · [Session 12-13 (2026-12-22)](DSM-204-12-13_2026-12-22_Pradip-Banerjee.md) →
+← [Session 3-4 (2026-12-17)](DSM-204-3-4_2026-12-17_Pradip-Banerjee.md) · [All lectures](./) · [Session 7-8 (2026-12-22)](DSM-204-7-8_2026-12-22_Pradip-Banerjee.md) →
 <!-- /nav -->
 
-# DSM-204 — Session 8–9: Opening Balance Sheet and the Cash Account (Frank Knight Franchise Case)
+# DSM-204 — Session 5–6: Opening Balance Sheet and the Cash Account (Frank Knight Franchise Case)
 
-**Instructor:** Pradip Banerjee | **Session file:** DSM-204-8-9_2026-12-18
+**Instructor:** Pradip Banerjee | **Session file:** DSM-204-5-6_2026-12-18
 
 > **About the transcript.** Large parts of the recording are inaudible or garbled, including the whole final section. Figures marked ⚠️ were inferred or reconstructed and should be checked against the case handout.
 >
@@ -319,5 +319,5 @@ Many individual figures were garbled. The lecturer's **stated totals** are the r
 No specific exam or assignment instructions were audible in this recording.
 
 <!-- nav -->
-← [Session 4-5 (2026-12-17)](DSM-204-4-5_2026-12-17_Pradip-Banerjee.md) · [All lectures](./) · [Session 12-13 (2026-12-22)](DSM-204-12-13_2026-12-22_Pradip-Banerjee.md) →
+← [Session 3-4 (2026-12-17)](DSM-204-3-4_2026-12-17_Pradip-Banerjee.md) · [All lectures](./) · [Session 7-8 (2026-12-22)](DSM-204-7-8_2026-12-22_Pradip-Banerjee.md) →
 <!-- /nav -->

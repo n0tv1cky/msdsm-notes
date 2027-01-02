@@ -7,299 +7,423 @@ faculty: Purvendu sharma
 ---
 
 <!-- nav -->
-← [Session 6 (2026-12-10)](DSM-201-6_2026-12-10_Purvendu-Sharma.md) · [All lectures](./) · [Session 9 (2026-12-21)](DSM-201-9_2026-12-21_Purvendu-Sharma.md) →
+← [Session 7 (2026-12-21)](DSM-201-7_2026-12-21_Purvendu-Sharma.md) · [All lectures](./) · [Session 9 (2026-12-22)](DSM-201-9_2026-12-22_Purvendu-Sharma.md) →
 <!-- /nav -->
 
-# DSM-201 Marketing Management, Session 8: Aqualisa Quartz and the Consumer Buying Cycle
+# DSM-201 Marketing Management, Session 8: 5C Framework Group Presentations and the Aqualisa Quartz Case (Channels and Promotion)
 
 **Instructor:** Purvendu Sharma
-**Session file:** DSM-201-8_2026-12-21_Purvendu-Sharma
+**Session file:** DSM-201-8, 2026-12-21
 
-> **Note on transcript quality:** The ASR garbled the case name as "equalizer parts", "Apple is a course", "aqua lisa cores" and similar. All of these refer to the **Aqualisa Quartz** shower (Harvard Business School case). "Perpetual/petrol maps" means **perceptual maps**.
+> **Transcription note:** The speech-to-text badly garbled several brand names. The corrections used here are: "Pisces / FICI / FIC" = **5Cs**; "Apple user cards / Apple Visa courts / aquilizer court" = **Aqualisa Quartz** (the shower case); "Zumato" = **Zomato**; "both" = **boAt**; "Relan's geo" = **Reliance Jio**; "Tomino's / Dominovers" = **Domino's**; "half spot" = **HubSpot**. Where a number was unclear in the audio, it is flagged.
 
 ---
 
 ## 1. Overview
 
-The session opened with a recap of the previous class: the **American Well** case, the **5C framework**, **perceptual maps** and the **innovation diffusion** cycle. It then moved to a new HBS case, **Aqualisa Quartz**. Aqualisa, a UK shower company, launched Quartz around 2001. Quartz is a technically superior electronic shower that solves long-standing customer problems with water pressure and temperature, yet it sold far below expectations.
+The session had two parts.
 
-The class worked through four areas:
+**Part 1: group presentations.** Six student groups each applied the **5C framework** (Company, Customers, Competitors, Collaborators, Context) to a real brand:
 
-- **Target segments** for Quartz.
-- **Barriers to adoption**, including weak advertising, low stocking and safety concerns.
-- **The plumber as the key influencer**, covering both their incentives and their resistance.
-- **The consumer buying cycle**, presented as a nine-stage process that ends in post-purchase evaluation and loyalty.
+1. Nike
+2. Zomato
+3. Royal Enfield
+4. boAt
+5. Reliance Jio
+6. Domino's
 
-The session closed with a question on how a brand should make trade-offs when trying to enter a customer's consideration set. It also set up the second session: group presentations on the 5C framework, then a discussion of Aqualisa's channel strategy and advertising campaign.
+**Part 2: Aqualisa Quartz case.** The instructor resumed the case from the previous session. He recapped:
+
+- the value of the product to consumers and to plumbers,
+- the low-competition, high-loyalty market,
+- the **innovation diffusion curve** and the **product life cycle**, including the idea of **continuous innovation**.
+
+He then led a debate on the ideal **distribution channel**: showrooms vs. trade shops vs. DIY outlets. Students argued for each option, and the instructor gave three reasons why he favours **showrooms**. The discussion then moved to **promotion**, with students proposing campaign ideas. These included celebrity endorsement, social-message ads, social media, co-branding and collaboration with real estate, interior design, paint, sports and hospitality, and film product placement.
+
+The session closed with the assignment and agenda for the next day:
+
+- Aqualisa closure,
+- the HubSpot case on STP,
+- a market research exercise.
 
 ---
 
-## 2. Topics and Concepts Covered (in teaching order)
+## 2. Topics and Concepts Covered (in order)
 
-### 2.1 Recap of the previous session
+### 2.1 The 5C Framework (situation analysis)
 
-**American Well case.** This is an innovative telehealth service. It was analysed as an example of an innovation entering the market.
+The 5C framework is used to analyse a firm's situation before making marketing decisions.
 
-**The 5C framework.** The class used it to analyse American Well and to show how the five elements interlink:
-
-| C | Meaning |
+| C | What it covers |
 |---|---|
-| **Customers** | Who buys, their needs and their value drivers |
-| **Collaborators** | Partners who help deliver value (e.g. doctors for American Well, plumbers for Aqualisa) |
-| **Company** | The firm's own capabilities, resources and product lines |
-| **Competitors** | Rival offerings in the same category |
-| **Context** | The external environment (technology, regulation, economy, social factors) |
+| **Company** | The firm's own strengths, weaknesses, resources, capabilities, brand, business model and product portfolio. |
+| **Customers** | Who buys, the segments (demographics, needs) and their motivations or drivers of purchase. |
+| **Competitors** | Direct and indirect rivals, often grouped into tiers, and how the firm differentiates from them. |
+| **Collaborators** | Partners who help create and deliver value: suppliers, manufacturers, distributors, retailers, e-commerce platforms, ambassadors, investors and franchisees. |
+| **Context** | External macro-environment factors, usually analysed with a **PEST/PESTEL** lens: political, economic, social, technological, environmental and legal. |
 
-**Perceptual maps**
-- These are 2-D maps that position competing brands on attributes customers care about. The example last session plotted **price vs. platforms**.
-- They show how competitors are positioned against us.
-
-**Innovation diffusion cycle**
-- The sequence runs from innovators to early adopters, then the early majority, late majority and laggards.
-- Innovators are risk-takers who try new products as soon as they launch.
-- Contemporary examples given: **UPI**, **ChatGPT/AI**, American Well.
-
-### 2.2 Today's agenda
-
-1. Consumer behaviour and the buying cycle, the theory needed for the Aqualisa case.
-2. About one and a half sessions on Aqualisa Quartz.
-3. Group exercises: the 5C framework applied to each group's chosen brand.
-
-### 2.3 Aqualisa Quartz: case background (facts raised in class)
-
-**The company**
-- Aqualisa is an established UK shower manufacturer.
-- Its existing (conventional) products were selling well, so the brand was already well known.
-
-**The product**
-- Quartz is an electronic shower, a shift away from traditional mixer, gravity-fed and electric showers.
-- It was introduced around 2001.
-
-**Customer problems Quartz solves**
-- Inconsistent water pressure.
-- Temperature fluctuation and the risk of scalding.
-- Difficult installation.
-
-**The core problem**
-- Quartz is technically superior and backed by heavy R&D investment.
-- Despite this, its sales were well below expectations.
-
-**Key numbers cited from the case**
-
-| Fact | Figure |
-|---|---|
-| Share of sales that are **replacements** | 44% |
-| Size of the sales force | about 20 people |
-| Sales team time spent on **existing customers** | 90% |
-| Sales team time spent on **new customers** | 10% |
-| Share of shops that stock Aqualisa | only 40% |
-| Typical guarantee or replacement cycle mentioned | about 10 years |
-| Installation of competing customised products | about a two-day job |
-
-The instructor linked Quartz to American Well. Both are innovations, so Quartz's market acceptance should be read through the **innovation diffusion** lens.
-
-### 2.4 Customer segments for Aqualisa Quartz
-
-The instructor asked: "What kind of customers will buy Quartz?" The class built this list:
-
-1. **Innovation seekers.** These customers want new, innovative or designer fixtures in their bathrooms. They are the same type of customer who frequently changes mobile phones. Comparison brand: **Kohler**, which advertises on look-and-feel.
-2. **Replacement buyers.** These are existing customers facing plumbing problems: leakages, poor temperature control, poor pressure and repeated repairs. Since 44% of sales are replacements, this is a major chunk.
-3. **Premium or elite upgraders.** These customers are renovating and want to move from gravity-fed showers to an electronic, temperature- and pressure-controlled premium product.
-4. **New offices and households.** These include new builds and fit-outs.
-5. **Corporate clientele.** The instructor merged several student suggestions into this one segment:
-   - Hotels, including posh hotels such as **Taj** and **Oberoi**.
-   - Airport lounges.
-   - Gyms, fitness centres and sports facilities, including venues for national or international tournaments.
-6. **Student dormitories.**
-7. **Kids and the elderly.** The instructor said "100 percent, that's what I was looking for." Quartz's value for this group:
-   - **Value proposition = convenience plus lower risk.**
-   - The temperature is preset and controlled by a remote or button, not adjusted manually.
-   - This avoids scalding from very hot water. Mixing hot and cold water from a solar heater, for example, can be problematic and risky.
-   - It delivers exactly the desired temperature, saves time and is safer.
-
-**Lesson:** Identify segments by asking what value the product brings to customers, not just who could physically buy it. Choosing channels (DIY stores, showrooms and others) is the *second* step, after segmentation.
-
-### 2.5 Barriers to adoption: why customers may resist Quartz
-
-**1. Financial cost.** The upgrade may cost more than anticipated.
-
-**2. Non-financial costs**
-- *Technology anxiety and trust.* Customers who are not tech-savvy, especially the elderly, may struggle with electronic temperature controls. This parallels UPI, which is easy for mobile-savvy users but harder for others. It also echoes the **trust issue** from American Well. Lower trust means lower willingness to buy.
-- *Installation.* Replacing existing showers is disruptive. Electric showers already carry problems such as a bulky wall box and poor water flow.
-- *DIY preference.* Some customers fit showers themselves, so they choose cheap, easy-to-fit electric showers.
-
-**3. Reliance on the plumber's opinion.** Many customers who hire a plumber do not care about the brand. They let the plumber pick.
-
-**4. Low availability.** Quartz is stocked in only 40% of shops, so many potential buyers do not know it exists.
-- The instructor added a counterpoint for students to consider: was limited stocking perhaps a **deliberate premium or exclusive positioning** strategy, using selected showrooms only?
-
-**5. Limited demonstration.** If customers are not shown the benefits, there will be no market. Demonstration and explanation are essential.
-
-**6. Weak advertising.** The class critiqued the newspaper ad shown in the case exhibit:
-- It is too text-heavy. A picture showing how to use the product would work better.
-- It uses jargon such as "thermostatic" that confuses the average customer.
-- Specifications such as "0 to 18 litres in under a second" are meaningless to customers. The instructor interpreted this as signalling **over-promising**, which is a bad signal.
-- It targets a broad newspaper readership instead of the **key decision-makers**: plumbers and home builders.
-- The instructor's verdict: for a premium, luxury, R&D-heavy product, the campaign is not impactful. A good campaign must **quickly convey what the product is** and **resonate with the offering**.
-
-**7. Physical appearance.** The look of the fittings may not appeal to many customers.
-
-**8. Safety concerns.** Electricity and water together raise a safety issue, and the product was perceived as not tested enough.
-
-**9. No urgency to switch.** Customers may see temperature control and better pressure as just an add-on feature. Without urgency, they will not replace their existing fittings.
-
-**10. After-sales service.** Customers worry about waiting for repairs. The parallel is UPI again: people see the value but remain apprehensive about the risk.
-
-**11. Sales-force misallocation.** The team spends 90% of its time on existing customers and only 10% on new ones.
-- The instructor called this an excellent point.
-- Showers have a **very long repurchase cycle** (around 10 years), unlike groceries.
-- Existing customers mostly return only for service and repairs.
-- **Acquiring new customers** must therefore be a core strategy, alongside serving existing ones.
-
-### 2.6 Plumbers: the key stakeholder and influencer
-
-Plumbers act as the collaborator in the 5C framework. The instructor's two guiding questions were:
-- (a) Do plumbers get any value from Quartz?
-- (b) If so, what value?
-
-**Why plumbers matter**
-- **Expert opinion.** For a technical product, the plumber is the customer's first-hand expert.
-- **First-hand market information.** Plumbers work across areas, so they know local water pressure and water conditions.
-- **Network.** They know many people and can be used to reach and influence customers.
-- **Purchase control.** Customers often ask the plumber to choose. Advice such as "product A will need repairs for two to four years; go with B" is highly persuasive because it comes from someone who installs these products all the time.
-
-**Value Quartz offers plumbers**
-
-*Easier, faster installation means more jobs.* The instructor elaborated this with a worked illustration. Suppose a plumber manages 2 installations a day with conventional showers:
-
-```math
-\text{Before Quartz: } 2 \text{ installations/day} \;\longrightarrow\; \text{With Quartz: } 3\text{–}4 \text{ installations/day}
-```
-
-- The plumber earns money on the extra jobs every day.
-- The plumber can hire and train apprentices and scale up.
-- The plumber can then go out into the market and convince more people.
-- The assumption behind all of this is that customers are willing to buy Quartz in the first place.
-
-*Reliability.* According to the case, a plumber does **not get paid for a second visit**. A reliable product avoids unpaid callbacks, so plumbers will avoid installing anything they are unsure will work.
-
-*Customer retention.* A reliable product with a "wow factor" keeps the customer happy and loyal to the plumber.
-- This parallels American Well, where doctors recommending a good service kept patients on the platform.
-- When a product creates value for **both** stakeholders, the plumber and the customer, it makes sense to everyone.
-
-**Why plumbers resist Quartz**
-- **Habit.** They have installed the same products for years and know the procedures.
-- **History.** In the 1980s, manufacturers introduced electronic push-button temperature controls that were poorly designed and failed. Plumbers have distrusted electronic innovations ever since, unless an innovation is easy to install and use.
-- **Unknown problems.** An unfamiliar product carries unknown performance problems.
-- **Hard to sell.** The cost of customised products and the two-day installation of competing products make them hard to sell to customers.
-
-**Suggestions from the class to win plumbers over**
-- **Commissions or incentives**, so plumbers are motivated to learn the new skill and promote the product.
-- **Training** in installation.
-- **Technical support and after-sales service.** This includes extended warranties and dedicated lines or channels for reporting problems, with fast resolution.
-- **Free water-quality assessments.** This was debated:
-  - The instructor said it was a good idea but possibly out of scope at this stage.
-  - A counterpoint was that customers do not see plumbers as water-quality experts. They call plumbers for rudimentary fixes such as leaks and geysers.
-  - The instructor treated it as a **separate vertical**. It would add value but is open for debate.
-
-**Internal tension at Aqualisa**
-- The sales and marketing teams felt current products were doing great and asked, "Why do we need Quartz?"
-- The fear was **cannibalisation** of the well-performing existing product lines.
-- The open question the class should keep in mind: is introducing Quartz at this stage needed?
-
-**Instructor's conclusion:** To get customers to buy, Aqualisa must **first convince plumbers** that Quartz offers them real value. That value then translates into customer purchases.
-
-### 2.7 The consumer buying cycle (nine stages)
-
-The instructor stressed that a **need** is the foundation of all buying. Without it, none of the later stages happen. At each stage the set of options narrows, which the instructor called a **funnel** approach.
-
-**1. Need recognition**
-- The customer asks: Do I need this product? Do I need a repair? Do I want innovation?
-- General examples: "I don't have a laptop, so do I need one?" and grocery needs.
-- Aqualisa example: replacement, renovation or a wish for innovation.
-
-**2. Information search**
-- *Sources:* friends, relatives and professional networks. For a shower, the customer asks people who have installed one.
-- *Information sought:* specifications, fit with requirements, price, service options and where to buy.
-- *Marketer's job:* make buying more convenient. This links to Aqualisa's channel choice.
-
-**3. Awareness set**
-- This is all the options the customer knows of in the category.
-- Example: comparing bikes from Bajaj (Pulsar), Honda and others.
-- Aqualisa issue: many potential customers did not even know Quartz existed.
-- A product in the introduction stage of its life cycle needs a strong awareness campaign.
-
-**4. Consideration set**
-- The customer applies heuristics to filter the awareness set. Typical filters: Does it fit my requirements? Is it within my price range? "I don't need a big heater."
-- Example: out of 5 known options, 3 fit the requirements.
-- To get in, a brand must offer compelling features on price, quality or communicated value.
-
-**5. Evaluation of alternatives**
-- The customer compares the shortlisted 3 or 4 options on personal criteria: durability, service, post-sale support, quality, colour and nearby service centres.
-- Customers weight attributes differently. Price may matter little to one buyer while quality matters a lot.
-
-**6. Retailer or channel choice**
-- The customer decides between an e-commerce-only channel and a particular physical store.
-
-**7. Purchase decision**
-- The actual purchase, including the payment mode.
-
-**8. Post-purchase evaluation**
-- Was the customer happy? Did the product meet expectations?
-- Customers write **online reviews and ratings**, which strongly influence other buyers. Some customers place special emphasis on ratings.
-- Any gap between expectations and experience tells the firm what to redesign or amend. This is critical for new products and brands.
-
-**9. Loyalty and repeat purchase**
-- If the experience is good, customers become **loyal patrons**.
-
-**Key points the instructor attached to the cycle**
-- The buying cycle should **not end at purchase**. Marketers must manage the post-purchase experience.
-- This is the B2C cycle, and it matters because the firm connects directly with customers.
-- **Aqualisa's advantage:** strong loyalty from its earlier products. The open question is whether that loyalty can transfer to the Quartz brand extension.
-- **Aqualisa's weakness:** no compelling, dominant advertising. Luxury brands position themselves strongly, and Quartz did not.
-
-### 2.8 Q&A: how should a brand make trade-offs to enter the consideration set?
-
-**Student question:** Customers narrow options down to a small consideration set. To make it in, a company must fit many criteria at once, such as price and brand value. That is very hard, so what should the trade-off be based on?
-
-**Instructor's answer:** A brand cannot satisfy every customer on every attribute. Illustration:
-
-```math
-500 \text{ customers} \times 100 \text{ attributes} = 50{,}000 \text{ customer–attribute combinations}
-```
-
-The instructor actually said "100 cross 100", but the point is the same: the combinations are unmanageable.
-
-- Satisfying one customer's needs may lose you another customer.
-- **Trade off in favour of your most prominent factors:** your **USP / point of differentiation**, the unique value you are known for.
-- "If they try to enter into everything, they might not get anything." The instructor noted that brands have failed this way.
-
-**Applied to Aqualisa**
-- Aqualisa is trading off between being innovative (Quartz) and staying loyal to its successful existing lines.
-- The risk is **cannibalisation**: pushing the fourth product line may take sales from the first three.
+The instructor's instruction for the presentations: give **one or two strong points per C** and keep it condensed. The stated purpose was to help students see how the 5C framework works in an industry of their choice.
 
 ---
 
-## 3. Exam and Assignment Pointers
+### 2.2 Group 1: Nike
 
-**Group exercise (immediately after the break)**
-- Each group presents the **5C framework** for the brand it selected earlier.
-- Keep it crisp and condensed, like a pitch.
-- About **5–7 minutes** per group, starting with **Group 1**.
-- Ideally, integrate the **nine buying-cycle stages** into the brand analysis.
+**Customers**
+- Segments: professional athletes, runners, fitness enthusiasts and streetwear wearers.
+- Core age group: roughly 18–34.
+- Drivers:
+  - self-empowerment and a "message mindset" (e.g. "Just Do It" printed on apparel and shoes),
+  - social progress and social identity,
+  - comfort in athleisure and footwear,
+  - **comfort and injury prevention** during running and fitness, which is a key Nike focus.
 
-**Upcoming Aqualisa discussion (second session)**
-1. **Channels and distribution.** Should Aqualisa go direct-to-customer, B2B or B2C? Which channel fits: DIY stores, showrooms or plumbers?
-2. **Advertising campaign.** What campaign would make a stronger market move?
-3. **Recommendations and conclusion** for Quartz.
+**Company**
+- Very large footwear business. The figure was stated as "about 45 billion"; it is unclear whether this was revenue.
+- Owns the Jordan brand, among others.
+- **Owns zero factories.** Nike concentrates on R&D, design and brand marketing.
+- Strengths: positioning ("Just Do It"), technology, licensing and market dominance.
+- Weaknesses noted:
+  - Over-reliance in recent years on classics such as Air Force 1, Dunk and Air Jordan.
+  - The direct-to-consumer (DTC) push has made the brand feel somewhat "cheaper".
 
-**Recurring themes to master**
-- The **innovation diffusion** link between American Well and Aqualisa Quartz.
-- **Segmenting by value proposition**: convenience and safety for kids and the elderly.
-- The **plumber as collaborator and influencer**, including their incentives (more installations, no unpaid callbacks) and their resistance (the failed 1980s electronic controls).
-- The **full buying cycle**, including the post-purchase and loyalty stages.
-- **Trade-offs based on USP**, and the risk of **cannibalisation**.
+**Competitors, grouped in tiers**
+- Global running specialists: ASICS and New Balance.
+- Athleisure and women's wear: Lululemon.
+- Regional and mass-market players: Skechers.
+
+**Context**
+- Economic: inflation, changing purchasing power, currency fluctuations, and international trade tariffs affecting price and profitability.
+- Technological: advances in AI.
+- Social factors were also mentioned.
+
+**Collaborators**
+- Contract manufacturers. Nike makes only the **soles** in-house and ships them to partner factories, which were said to be based in Vietnam.
+
+---
+
+### 2.3 Group 2: Zomato
+
+| C | Key points |
+|---|---|
+| **Company** | Strong brand recognition and continuous technology advancement. |
+| **Customers** | Mainly students and working professionals. |
+| **Competitors / weaknesses** | Many competitors. Zomato depends heavily on delivery partners and restaurants. Late delivery hurts the customer experience even when the restaurant is not at fault. |
+| **Collaborators** | Event participation and organisation. Heavy advertising during IPL cricket breaks. A "hand cricket" in-app feature was introduced. |
+| **Context** | Food-safety regulation. Social recommendations (friends' favourite dishes at a restaurant). |
+
+**Instructor's addition on Context:** the key challenges for Zomato are:
+- changing food preferences,
+- rising smartphone use,
+- digital payments,
+- intense competition,
+- government regulation.
+
+He noted that these map closely to a **PEST analysis**.
+
+---
+
+### 2.4 Group 4: boAt (consumer audio, India)
+
+**Company**
+- Value-for-money portable audio aimed at everyday listeners.
+- Dominant segment: affordable, youth-oriented personal audio, especially wireless (TWS earbuds and wireless headphones).
+- A ranking claim and a valuation figure were mentioned but were inaudible or garbled.
+
+**Customers**
+- boAt spotted a **gap in the middle of the market**. Buyers had two options:
+  - expensive brands such as JBL and Apple, or
+  - cheap local earphones that failed within a month.
+- boAt targeted this middle segment.
+- Buyers: college students, Gen Z and working professionals.
+- What they care about:
+  - **price, roughly ₹800–₹2,500**,
+  - look and feel.
+
+**Competitors**
+- No players in this segment at launch in **2016**, which gave boAt a **first-mover advantage**.
+- Now crowded with Noise, Boult, Fire-Boltt, Mivi and others. They all use the same playbook: low price and more features, with little focus on reliability.
+- Phone makers (OnePlus, Realme, Redmi) also sell audio products, but wearables are not their exclusive focus.
+
+**Collaborators**
+- E-commerce: Amazon and Flipkart.
+- Quick commerce: Blinkit, Zepto and Swiggy (10-minute delivery).
+- Offline retail for walk-in buyers: Reliance Digital and Croma.
+- Celebrity and sports ambassadors, including film celebrities.
+- Tech investors: Qualcomm Ventures and Fireside (probable, from "Farsett").
+- Partnerships also support retail expansion and fast-charging protocol support.
+
+**Context, using a social/PESTEL lens**
+- Health and safety perception concerns:
+  - children listening at high volume,
+  - safety risks when people wear headphones while driving or walking,
+  - worries about Bluetooth's effect on the brain.
+- These concerns push some people back to wired earphones or towards limiting usage.
+- **Opportunity:** extend the same playbook into other electronics categories.
+
+The instructor praised this group's analysis as comprehensive.
+
+---
+
+### 2.5 Group 5: Reliance Jio
+
+**Company and industry**
+- Launched in **2016** as a first mover in mass 4G.
+- The group referenced **Porter's Five Forces**. The industry is highly competitive, but the **threat of new entrants is low** because entry barriers (investment) are very high.
+
+**Customers**
+- Jio offered **free data**, so customers' **switching costs were very low**. This made acquiring new customers easy.
+- Segments: students, working professionals, small businesses and families.
+- Offer:
+  - low-cost, affordable plans,
+  - broadband and 5G,
+  - bundles such as JioHotstar and JioCinema,
+  - better connectivity and digital access in rural areas.
+
+**Competitors**
+- Jio competes through aggressive pricing, extensive 4G/5G infrastructure, a massive customer base, and an integrated mobile, broadband and entertainment ecosystem.
+- Rivals compete mainly on **network quality**. Jio instead bundles **affordable connectivity with an all-in-one digital ecosystem**.
+
+**Additional points from the group**
+1. First-mover advantage.
+2. Unique selling proposition (USP): **differential, low entry-level pricing** (value-based pricing to customers).
+3. **Changed customer behaviour** from call-centric use to data-centric use.
+
+**Context that enabled Jio's rise**
+- Cheap data in India at the time of launch.
+- Recent 4G (and later 5G) spectrum auctions.
+- Affordable smartphones becoming widely available.
+- A young, data-hungry population.
+
+---
+
+### 2.6 Group 3: Royal Enfield
+
+**Company**
+- One of the oldest and most iconic motorcycle brands. Its heritage was said to date "from 1900"; the brand's roots go back to around 1901.
+- Known for classic design and strong brand identity.
+- Combines traditional styling with modern technology and builds a riding community.
+
+**Customers**
+- Broad range: youth, urban professionals, long-time loyalists, touring enthusiasts and rural buyers.
+- **What unites them:** they buy more than a motorcycle. They buy identity, pride and freedom, and membership in the "riders' family".
+- **Key insight:** the brand is positioned on emotion, not transport.
+
+**Competitors**
+- Success is less about defeating competitors and more about **understanding the customer and delivering superior value**.
+- Royal Enfield does this through strong brand recognition, product variety, customer experience and a unique identity.
+- "It doesn't just sell motorcycles; it sells an emotion and a lifestyle."
+
+**Collaborators**
+- Custom builders.
+- Mobile games, e.g. BGMI.
+- State tourism boards, e.g. Madhya Pradesh Tourism.
+- **Limited-edition Shotgun 650.** The audio is unclear here: either 25 or 100 units, which were said to sell out in about 3 minutes. The lesson is scarcity and exclusivity.
+- Riding gear and experience partners, plus a vintage-rides partnership.
+- Motorsport: American Flat Track.
+
+**Context (demographic, political, environmental)**
+- Stricter emission norms: BS6 Phase 2 and Euro 5+.
+- Aggressive rivals formed through joint ventures: Harley-Davidson (with Hero) and Triumph (with Bajaj).
+- These pressures pushed Royal Enfield beyond its legacy air-cooled engines to **liquid-cooled 450cc** engines and electric platforms such as **Flying Flea**.
+- Rising incomes drive commuters to upgrade to **350cc+ lifestyle bikes**.
+- **Battery-as-a-service** helps overcome EV price sensitivity and range anxiety.
+
+The instructor said Royal Enfield is his usual example for teaching STP.
+
+---
+
+### 2.7 Group 6: Domino's (India vs. global comparison)
+
+The group framed Domino's as a giant that **combined gourmet food with fast food**.
+
+**Company**
+- **India:** affordable pizza, bringing Italian food to the masses with Indian flavours. Fast delivery is the key USP, made famous by **"30 minutes or it's free"**.
+- **Global:** similar positioning, but with a much heavier **technology focus**.
+
+**Customers**
+- Students, families and young professionals looking for a quick, value meal ("bang for the buck").
+- An extra segment in India: people who like spicy food but want a non-Indian cuisine.
+
+**Competitors**
+- **India:** Pizza Hut, La Pino'z, Oven Story and local pizzerias. In the group's view, none competes directly.
+- **Global:** Papa John's, Little Caesars and other global chains, which do compete directly.
+
+**Collaborators**
+- **Global:** technology partners **Middleby Marshall** and **XLT**, which build thermodynamically designed **conveyor ovens** that cook a pizza in about 8 minutes. Franchise owners are also key.
+- **India:**
+  - **Jubilant FoodWorks**, the master franchisee,
+  - in-house delivery,
+  - third-party aggregators: Zomato, Swiggy, earlier Foodpanda, and Uber Eats.
+- In India logistics partners matter more. Globally, technology partners and franchisees dominate.
+- A further student point: delivery partners are vital to quality and retention, because poor delivery causes customers to switch.
+
+**Context**
+- **FSSAI and Indian law:** certain wheat must be sourced locally, which gives a different taste in India.
+- Indian palate: seasoning has to be adapted.
+- Online ordering heavily shapes the Indian market. External factors matter less in global markets.
+
+---
+
+### 2.8 Aqualisa Quartz Case: Recap from the Previous Session
+
+**The product:** Aqualisa Quartz, a breakthrough, electronically controlled shower. It delivers exact pressure and temperature and is easier to install.
+
+**Value to consumers**
+- Comfort and precise control.
+- A product of heavy R&D investment.
+
+**Value to plumbers**
+- Easier and faster installation, so more installations per day.
+- Fewer service call-backs.
+- Together these translate into financial value for plumbers.
+
+**The problem**
+- Plumbers were **resistant**. They prefer installing the familiar products already on the market.
+- Plumbers are **strong influencers**, with a hold over retailers, distributors and customers.
+- The case shows **no compelling advertising or promotion** so far, unlike contemporary premium brands that position themselves strongly.
+
+**Market structure**
+- **Very little competition** in the shower market.
+- **High existing loyalty and brand equity** for Aqualisa.
+- Combining low competition with high loyalty makes launching Quartz a smart move.
+- However, Aqualisa's sales and marketing teams were apprehensive about the launch.
+
+---
+
+### 2.9 Diffusion of Innovation
+
+**Adopter categories**, in order of adoption:
+1. **Innovators:** very keen to try new products. Examples given: AI-based apps and services.
+2. **Early adopters:** embrace and are open to new ideas, but adoption is still slow.
+3. **Early majority.**
+4. **Late majority.**
+5. **Laggards.**
+
+**Applied to Quartz:** penetration will be **slow, not spontaneous**. It speeds up as awareness builds. The more innovators there are in the early stages, the faster the innovation diffuses.
+
+> Standard textbook proportions (Rogers), added for reference and not stated in lecture: innovators $`2.5\%`$, early adopters $`13.5\%`$, early majority $`34\%`$, late majority $`34\%`$, laggards $`16\%`$.
+
+### 2.10 Product Life Cycle and Continuous Innovation
+
+**Product life cycle stages:** Introduction → Growth → Maturity → Decline.
+
+**Continuous innovation**
+- Picture successive products 1, 2, 3, 4, each with its own life-cycle curve.
+- As one product begins to decline, the firm launches the next.
+- The firm therefore **never lets the portfolio sit in maturity or decline**.
+- The analogy given was ChatGPT's rapid stream of successive releases.
+- Aqualisa's earlier products were well known and built loyalty. Quartz continues this pattern.
+
+---
+
+### 2.11 Channel Debate: Showrooms vs. Trade Shops vs. DIY (Place)
+
+The question posed: which channel is ideal for distributing Quartz, and why?
+
+**Student positions**
+
+- **Large corporate institutions and residential societies (new channel).**
+  - Logic: bulk sales.
+  - These help Aqualisa leverage, and recover, its heavy R&D and sales investment.
+- **Showrooms.**
+  - Customers can see and experience the product, e.g. a trial cabin they can walk into.
+  - Customer-focused.
+- **Market the comfort, not the plumbing.**
+  - The end user buys for comfort: exact pressure and temperature.
+  - Ease of installation matters for supply-chain smoothness, but comfort should be the consumer message.
+- **The channel depends on the product mix.** The percentages below are as quoted by students from the case exhibits; the audio was unclear.
+  - Premium customers → **showrooms**, for the "feel-good factor".
+  - Volume and revenue → **DIY outlets**, where the student said there was a "70% gap" the company is missing.
+  - Plumber-driven, demand-based sales → **trade shops**, with a quoted "60% gap".
+- **Trade shows**, as distinct from trade shops.
+  - The example was an IIT hydro/polymer fair.
+  - Technical demonstrations, listed specifications and brochures build awareness and explain the technology to corporate and household visitors.
+- **All three channels matter.** Figures as quoted:
+  - Top plumbers buy from trade shops (about $`40\%`$ of the plumber market).
+  - Showrooms display high-end products in a realistic setting; about $`25\%`$ of Aqualisa sales were said to come through showrooms.
+  - DIY outlets are cheaper and easier for retrofits. A competitor's brand was said to be available in about $`70\%`$ of outlets.
+- **Live demonstrations and stalls, video marketing and influencers.**
+  - Shows digital control and platform integration.
+  - Avoids the geographic constraints of fixed showrooms.
+
+**Instructor's position: favours showrooms, for three reasons**
+
+1. **Dedicated, informed selling of a new product.**
+   - In a luxury showroom (the example given was Armani) you are received well.
+   - A dedicated sales professional demonstrates the product and explains its value, detailing and nuances.
+   - A genuinely new product needs this kind of explanation.
+2. **It bypasses the plumber's influence.**
+   - The customer learns about the product directly and decides what they want.
+   - Installation can then be arranged by the showroom or by the customer's own plumber, so resistant plumbers are not the gatekeepers.
+3. **It maintains strong brand equity.**
+   - Aqualisa's loyalty and equity have been a theme throughout the case.
+   - Premium and luxury products need high equity and operate on **high margins rather than high volume**.
+   - Trade shops or trade shows may not preserve that equity.
+
+He added that DIY and direct-to-consumer options are still worth exploring, but they still require engaging the plumbers.
+
+---
+
+### 2.12 Promotion: Campaign Ideas for Quartz
+
+The 4Ps covered so far in the case discussion were **Product** (the breakthrough shower) and **Place** (channels). The gap identified was **Promotion**: there is no impactful, engaging promotion to stimulate trial among new adopters.
+
+**Ideas raised**
+
+| Idea | Rationale and lesson |
+|---|---|
+| **Celebrity endorsement plus lifestyle positioning** | "These people use it." It positions Quartz as a better lifestyle. The instructor questioned whether this alone would be impactful enough. |
+| **Social-message campaign** (the instructor's hint) | He cited an excellent shower-industry campaign that also carried a social message. A soft, subtle message lets the brand build image while leveraging existing equity and loyalty. |
+| **"Relief after a hard day" ad** | A student recalled a TV ad in which a cricket umpire, after a day in the sun, relaxes with a hot bath. For Quartz, multi-directional showers with control sensors would ease tiredness after hard work. |
+| **Social media and public pranks** | Viral, shareable content reaches large audiences quickly. Similar prank ads exist for shampoo brands. |
+| **Real estate collaboration** (raised by the instructor) | Partner with builders for existing and upcoming residential societies, so Quartz is fitted as a standard facility in flats. This gives bulk orders and reduces dependence on plumbers. |
+| **Interior designers** | Described as a "fertile area"; an alternative route if the plumber relationship fails. |
+| **Paint industry and related industries: co-branding** | Promotion goes hand in hand with **Collaborators** (one of the 5Cs). In a niche, low-competition market, standalone promotion may not earn much awareness, so collaborating with adjacent industries amplifies it. |
+| **Sports and athletes** | Recovery is a big part of an athlete's lifestyle. |
+| **Nurses and healthcare, hospitality** | Being fresh and "on top" matters in these professions. Links to the earlier discussion of hospitality and fitness. |
+| **Film product placement** | Integrate the shower into popular films. |
+| **AI and VR** (the instructor's hint for the assignment) | Embedding AI or offering a virtual-reality experience could give an edge, even though the market is not very competitive. |
+
+---
+
+## 3. Important for Exams and Assignments
+
+### Assignment for the next session (group, very condensed)
+
+1. **Promotion pitch for Aqualisa Quartz.**
+   - Each group gets **one minute, with a hard stop**, in the first 5–7 minutes of the next session.
+   - Suggested direction: AI and VR. Other creative ideas are welcome.
+2. **How Aqualisa Quartz should go ahead overall.** This closes the remaining case questions.
+
+### Next session agenda
+
+- Closure of the Aqualisa Quartz case.
+- **HubSpot case on Segmentation, Targeting and Positioning (STP):** identifying the right segment and how to target it.
+  - Some theory on STP comes first. Come prepared with the case and the theory.
+  - STP is the last module before the close of the first ten sessions.
+- **A small market research exercise**, to be shared with the class soon.
+
+### Takeaways to remember
+
+- **5C framework:** know all five components and how to give one or two sharp points per C. Context is usually analysed with PEST/PESTEL.
+- **Channel selection** should match:
+  - product newness,
+  - the need for demonstration,
+  - influencer power (plumbers),
+  - the brand-equity and margin strategy.
+- The instructor's three reasons for showrooms are likely discussion material: dedicated selling of a new product, bypassing plumber influence, and protecting equity and high margins.
+- **Diffusion of innovation** (innovators → laggards) and the **PLC** (introduction → decline), including **continuous innovation** (launch the next product as the current one declines).
+- **Brand lessons from the presentations:**
+
+| Brand | Lesson |
+|---|---|
+| Nike | An asset-light model that owns no factories and focuses on R&D and brand. Message-driven identity. |
+| boAt | Find the gap in the middle of the market. First-mover advantage. Omnichannel collaborators. |
+| Jio | Free data lowered switching costs. Differential low pricing. Shifted behaviour from calls to data. |
+| Royal Enfield | Sell an emotion and a community, not transport. Scarcity through limited editions. |
+| Domino's | Speed as the USP ("30 minutes or free"). Localisation for Indian taste and FSSAI rules. Technology partners globally. |
+| Zomato | Dependence on collaborators (delivery partners) can become a weakness. |
 
 <!-- nav -->
-← [Session 6 (2026-12-10)](DSM-201-6_2026-12-10_Purvendu-Sharma.md) · [All lectures](./) · [Session 9 (2026-12-21)](DSM-201-9_2026-12-21_Purvendu-Sharma.md) →
+← [Session 7 (2026-12-21)](DSM-201-7_2026-12-21_Purvendu-Sharma.md) · [All lectures](./) · [Session 9 (2026-12-22)](DSM-201-9_2026-12-22_Purvendu-Sharma.md) →
 <!-- /nav -->

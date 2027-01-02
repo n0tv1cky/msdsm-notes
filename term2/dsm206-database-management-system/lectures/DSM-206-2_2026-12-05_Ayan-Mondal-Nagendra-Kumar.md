@@ -7,7 +7,7 @@ faculty: Ayan Mondal, Dr. Nagendra Kumar
 ---
 
 <!-- nav -->
-← [Session 1 (2026-12-03)](DSM-206-1_2026-12-03_Nagendra-Kumar.md) · [All lectures](./) · [Session 4 (2026-12-08)](DSM-206-4_2026-12-08_Nagendra-Kumar.md) →
+← [Session 1 (2026-12-03)](DSM-206-1_2026-12-03_Nagendra-Kumar.md) · [All lectures](./) · [Session 3 (2026-12-08)](DSM-206-3_2026-12-08_Nagendra-Kumar.md) →
 <!-- /nav -->
 
 # DSM-206 Database Management Systems: Session 2 Study Notes
@@ -434,5 +434,5 @@ No explicit "this will be on the exam" statement was made. The instructor did fl
   - answer a multi-table lookup query such as "the building where Raul works".
 
 <!-- nav -->
-← [Session 1 (2026-12-03)](DSM-206-1_2026-12-03_Nagendra-Kumar.md) · [All lectures](./) · [Session 4 (2026-12-08)](DSM-206-4_2026-12-08_Nagendra-Kumar.md) →
+← [Session 1 (2026-12-03)](DSM-206-1_2026-12-03_Nagendra-Kumar.md) · [All lectures](./) · [Session 3 (2026-12-08)](DSM-206-3_2026-12-08_Nagendra-Kumar.md) →
 <!-- /nav -->

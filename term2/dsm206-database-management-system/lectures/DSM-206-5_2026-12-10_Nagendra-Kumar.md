@@ -7,7 +7,7 @@ faculty: Nagendra Kumar
 ---
 
 <!-- nav -->
-← [Session 3 (2026-12-08)](DSM-206-3_2026-12-08_Nagendra-Kumar.md) · [All lectures](./) · (latest lecture) →
+← [Session 4 (2026-12-08)](DSM-206-4_2026-12-08_Nagendra-Kumar.md) · [All lectures](./) · (latest lecture) →
 <!-- /nav -->
 
 # DSM-206 Database Management Systems: Lecture Notes
@@ -403,5 +403,5 @@ No explicit "this will be on the exam" statement was made. The instructor repeat
 - **Next class:** Relational Algebra.
 
 <!-- nav -->
-← [Session 3 (2026-12-08)](DSM-206-3_2026-12-08_Nagendra-Kumar.md) · [All lectures](./) · (latest lecture) →
+← [Session 4 (2026-12-08)](DSM-206-4_2026-12-08_Nagendra-Kumar.md) · [All lectures](./) · (latest lecture) →
 <!-- /nav -->

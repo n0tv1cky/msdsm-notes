@@ -1,7 +1,7 @@
 ---
 course: DSM 207
 date: 2026-12-05
-start: 4:00 pm - 5:00 pm
+start: 4:00 pm
 session: "2"
 faculty: Bodhisatwa Mazumdar
 ---

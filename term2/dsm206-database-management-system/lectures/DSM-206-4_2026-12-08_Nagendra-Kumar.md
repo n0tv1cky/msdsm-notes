@@ -7,7 +7,7 @@ faculty: Nagendra Kumar
 ---
 
 <!-- nav -->
-← [Session 2 (2026-12-05)](DSM-206-2_2026-12-05_Ayan-Mondal-Nagendra-Kumar.md) · [All lectures](./) · [Session 3 (2026-12-08)](DSM-206-3_2026-12-08_Nagendra-Kumar.md) →
+← [Session 3 (2026-12-08)](DSM-206-3_2026-12-08_Nagendra-Kumar.md) · [All lectures](./) · [Session 5 (2026-12-10)](DSM-206-5_2026-12-10_Nagendra-Kumar.md) →
 <!-- /nav -->
 
 # DSM-206 Database Management Systems, Session 4 (08 Dec 2026, Instructor: Nagendra Kumar)
@@ -341,5 +341,5 @@ No explicit exam or assignment announcement was made. The instructor stressed th
   - The other must be declared **`UNIQUE`**.
 
 <!-- nav -->
-← [Session 2 (2026-12-05)](DSM-206-2_2026-12-05_Ayan-Mondal-Nagendra-Kumar.md) · [All lectures](./) · [Session 3 (2026-12-08)](DSM-206-3_2026-12-08_Nagendra-Kumar.md) →
+← [Session 3 (2026-12-08)](DSM-206-3_2026-12-08_Nagendra-Kumar.md) · [All lectures](./) · [Session 5 (2026-12-10)](DSM-206-5_2026-12-10_Nagendra-Kumar.md) →
 <!-- /nav -->
