@@ -303,7 +303,7 @@ Closing quote (Andrej Karpathy): *"Build Iron Man suits, not Iron Man robots."* 
 **Format:** the group **role-played a board briefing**. Each member took a persona: Chief HR Officer, Gen Z associate, senior manager, data/analytics lead, external consultant, and welfare officer. This was a strong use of audience framing.
 
 **CHRO opening**
-- Hook: a stat on the multiplier by which **workplace culture outweighs salary in predicting voluntary turnover**. The figure is not clearly audible (*likely the MIT Sloan finding of about $`10.4\times`$*).
+- Hook: a stat on the multiplier by which **workplace culture outweighs salary in predicting voluntary turnover**. The figure is not clearly audible (*likely the MIT Sloan finding of about* $`10.4\times`$).
 - Claim: no high performer left for pay; they left due to a breakdown in operational infrastructure.
 - Thesis: **"Modernize the means, preserve the mission."**
 - The friction is neither a Gen Z work-ethic crisis nor a leadership failure. It is an **infrastructural mismatch**: industrial-era management systems applied to a digital-native workforce.

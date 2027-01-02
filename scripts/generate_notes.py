@@ -27,6 +27,7 @@ first after any Drive rename.
 import json
 import re
 import sys
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -160,9 +161,21 @@ COURSE_GUIDANCE = {
     ),
     "204": (
         "DSM-204 (Understanding Financial Statements and Functions of Finance)",
-        "Reproduce every accounting entry, statement extract and ratio as a "
-        "table with the actual figures; show how each transaction affects "
-        "assets, liabilities and equity. Write ratio and valuation formulas "
+        "Give every balance sheet, income statement, cash account and cash "
+        "flow statement taught or worked in class as one complete table: every "
+        "line item with its figure, every subtotal and the totals, not an "
+        "extract or a description. A balance sheet shows all assets and all "
+        "liabilities and capital, with both totals. A cash flow statement shows "
+        "operating, investing and financing sections with every line, each "
+        "section's net cash, the net change, and opening and closing cash. If "
+        "only the format was taught, give the full blank format. Check that "
+        "each table adds up (both balance sheet sides agree; closing cash "
+        "matches the balance sheet). If a figure is missing or unclear in the "
+        "transcript, write 'not clear in the recording' in its cell; never "
+        "work backwards to fill it or to make a total agree, and say below the "
+        "table if it does not add up. Reproduce every journal entry and ratio "
+        "as a table too, and show how each transaction affects assets, "
+        "liabilities and equity. Write ratio and valuation formulas "
         "exactly (e.g. NPV, WACC) with worked numbers, units and currency. "
         "Define each term and any accounting standard named. Flag any "
         "figure you had to infer from unclear speech.",
@@ -217,12 +230,50 @@ def infer_course_code(transcripts_dir: Path) -> str:
     return m.group(1)
 
 
+class KeyProblem(SystemExit):
+    """The API account can't be used (key revoked or wrong, or no credit), so no call will
+    work until a person fixes it. A SystemExit, so it passes the "one lecture must not
+    stop the rest" handlers, and a script run by hand just prints it and stops."""
+
+
+KEY_REJECTED = "ANTHROPIC API KEY REJECTED"
+NO_CREDIT = "ANTHROPIC ACCOUNT OUT OF CREDIT"
+
+
+def open_api(req, timeout):
+    """urlopen for api.anthropic.com that tells a dead key or account from other errors."""
+    try:
+        return urllib.request.urlopen(req, timeout=timeout)
+    except urllib.error.HTTPError as e:
+        detail = e.read().decode("utf-8", "replace")
+        if e.code == 401:
+            raise KeyProblem(f"{KEY_REJECTED}: it was revoked, deleted or mistyped. Make a new one at "
+                             "console.anthropic.com and put it in masters/.env as ANTHROPIC_API_KEY") from None
+        if e.code == 402 or "credit balance" in detail:
+            raise KeyProblem(f"{NO_CREDIT}: add credit at console.anthropic.com") from None
+        try:
+            detail = json.loads(detail)["error"]["message"]
+        except (ValueError, KeyError, TypeError):
+            pass
+        raise RuntimeError(f"API error {e.code}: {detail[:160]}") from None
+
+
+def check_key():
+    """Raise KeyProblem if the key no longer works. Free: it only lists a model."""
+    req = urllib.request.Request("https://api.anthropic.com/v1/models?limit=1", headers={
+        "x-api-key": load_api_key(), "anthropic-version": "2023-06-01"})
+    try:
+        open_api(req, 30).close()
+    except (OSError, RuntimeError):
+        pass  # offline or a server error: the real calls will report it
+
+
 def load_api_key():
     for line in ENV_PATH.read_text().splitlines():
         line = line.strip()
         if line.startswith("ANTHROPIC_API_KEY="):
             return line.split("=", 1)[1].strip().strip('"').strip("'")
-    raise RuntimeError("ANTHROPIC_API_KEY not found in .env")
+    raise KeyProblem("ANTHROPIC API KEY MISSING: add ANTHROPIC_API_KEY=... to masters/.env")
 
 
 def build_prompt(course_name, guidance, name, transcript):
@@ -273,7 +324,7 @@ def call_api(api_key, prompt):
         },
         method="POST",
     )
-    with urllib.request.urlopen(req, timeout=900) as resp:
+    with open_api(req, 900) as resp:
         return json.loads(resp.read())
 
 

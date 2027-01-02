@@ -282,15 +282,15 @@ Wrong segmentation leads to wrong targeting and then wrong positioning. Firms of
 > **Not completed in class.** The calculation was set as the break task. Below is a worked version using the numbers above. It uses the same simple formula, with no gross margin and no discounting. Verify the inputs against the case exhibits.
 >
 > **Owner Ollie:**
-> $$
+> ```math
 > \text{CLV} \approx 23.26 \times 250 - 1000 \approx 5814 - 1000 = 4814
-> $$
+> ```
 > That is about \$4,800.
 >
 > **Marketer Mary:**
-> $$
+> ```math
 > \text{CLV} = 31.25 \times 500 - 5000 = 15625 - 5000 = 10625
-> $$
+> ```
 > That is about \$10,600.
 >
 > On these figures, Marketer Mary yields roughly twice the CLV despite a CAC five times higher. This points toward prioritising Marketer Mary. The class conclusion is pending the post-break discussion.

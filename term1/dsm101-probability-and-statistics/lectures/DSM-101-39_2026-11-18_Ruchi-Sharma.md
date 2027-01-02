@@ -182,7 +182,7 @@ Y_i = \beta_0 + \beta_1 X_i + u_i, \qquad i = 1, 2, \dots, n
   - It captures **all factors that explain $`Y_i`$ over and above $`X_i`$**. For example, if only one of the crop-yield variables is included, the others go into $`u_i`$.
   - It also absorbs measurement and proxy problems. For example, R&D expenditure used as a proxy for new products does not guarantee a product was launched, so the gap goes into $`u_i`$.
   - It also absorbs **model specification errors**.
-- **Main interest:** the *expected effect on $`Y`$ of a unit change in $`X`$*. Examples:
+- **Main interest:** the *expected effect on $`Y`$ of a unit change in* $`X`$. Examples:
   - income up by one unit → change in consumption;
   - managerial experience up by one year → change in market cap;
   - rainfall up by one unit → change in crop yield.

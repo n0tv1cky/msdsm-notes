@@ -42,7 +42,7 @@ import recap_checks as rc
 from github_math import from_github
 from home_page import TREE
 from sessions import STEM_RE
-from weekly_notes import FOLDERS, LOCK, STATE_DIR, SUBJECTS, hub_result, log
+from weekly_notes import FOLDERS, LOCK, STATE_DIR, SUBJECTS, hub_result, log, notify
 
 REPO = Path(__file__).resolve().parent.parent
 ROOT = STATE_DIR / "recaps"
@@ -368,6 +368,7 @@ class Course:
             return f"waiting: {len(self.notes)} usable notes, the first recap needs {CONF['minNotes']}"
         if args.dry_run:
             return f"would {'build the first recap' if first else 'update the recap'} from {len(todo)} note(s)"
+        self.tried = todo
         for s in todo:
             self.state["attempts"][s] = self.state["attempts"].get(s, 0) + 1
         self.save()
@@ -475,6 +476,14 @@ class Course:
         return None
 
 
+def key_problem(e):
+    log(f"STOPPED: {e}")
+    SUMMARY.write_text(f"Recaps {datetime.now():%Y-%m-%d %H:%M}\nNEEDS YOU:\n  {e}\n")
+    notify(str(e), "MSDSM weekly recaps")
+    hub_result("failed", str(e)[:180])
+    return 1
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
@@ -491,11 +500,21 @@ def main():
         hub_result("nothing", "another run is in progress")
         return 0
     lines, did, failed, needs = [], False, False, []
+    if not args.dry_run:
+        try:
+            gen.check_key()
+        except gen.KeyProblem as e:
+            return key_problem(e)
     for code in [args.only] if args.only else list(FOLDERS):
         c = Course(code)
-        c.suggestions, c.stuck = [], []
+        c.suggestions, c.stuck, c.tried = [], [], []
         try:
             result = c.update(args)
+        except gen.KeyProblem as e:
+            for s in c.tried:  # not the lectures' fault: don't use up their tries
+                c.state["attempts"][s] -= 1
+            c.save()
+            return key_problem(e)
         except (Skip, pub.Hold) as e:
             result = f"not updated: {e}"
         except Exception as e:

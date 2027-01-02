@@ -84,7 +84,7 @@ This session picks up from the previous lecture's discussion of probability dist
 ```math
 \bar{\rho} = \frac{M}{V}
 ```
-  This is *independent of $`X`$* — it's just $`\bar\rho`$, a constant.
+  This is *independent of* $`X`$ — it's just $`\bar\rho`$, a constant.
 - But some regions of **parameter space carry more "mass" (probability)** than others → hence a *local* density that varies with position. That local quantity is the **probability density**.
 - **Dimensionality:** density need **not** be 3-dimensional. It is defined in whatever dimension the problem has:
   - 1 random variable → PDF defined in **1-D space**; the "volume" element is just a **length** (the bin width $`x_2 - x_1`$).

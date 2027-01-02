@@ -309,7 +309,7 @@ P(S\mid C,T)=\frac{P(C\mid S,T)P(S\mid T)}{P(C\mid S,T)P(S\mid T)+P(C\mid\tilde 
 ## 4. Flagged as Important for Exams / Assignments
 
 - **Method flagged repeatedly:** before doing any algebra, **write down as precisely as possible exactly which (conditional) probability you want to compute.** Only then decompose it with Bayes' theorem. The instructor said this is how he ended the previous class and repeated it here.
-- **Do not lose the implicit conditioning information.** In Monty Hall, the fact that *you chose door $`a`$* should formally appear (after a comma) in every conditional probability, exactly like the $`M`$ (model) and $`I`$ (prior information) symbols in the full-form Bayes' theorem given in an earlier lecture. Most errors come from dropping this.
+- **Do not lose the implicit conditioning information.** In Monty Hall, the fact that *you chose door* $`a`$ should formally appear (after a comma) in every conditional probability, exactly like the $`M`$ (model) and $`I`$ (prior information) symbols in the full-form Bayes' theorem given in an earlier lecture. Most errors come from dropping this.
 - **The evidence term $`P(\text{data})`$ will be revisited later in the course in the context of model selection.** Understand it now.
 - **Homework / self-study (explicitly requested):**
   - Work through the **two additional problems** included in the same posted slide deck (slides will be posted).

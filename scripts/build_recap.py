@@ -42,23 +42,15 @@ import time
 import urllib.request
 from pathlib import Path
 
+from generate_notes import load_api_key, open_api
 from github_math import from_github
 
 REPO = Path(__file__).resolve().parent.parent
-ENV_PATH = Path("/Users/n0tv1cky/Documents/Personal/masters/.env")
 KIT = REPO / ".claude/skills/building-course-recaps/kit"
 MODEL = "claude-opus-5-5"
 EFFORT = "high"
 MAX_TOKENS = 128000
 PRICE_IN, PRICE_OUT, PRICE_CACHE_READ, PRICE_CACHE_WRITE = 4.0, 20.0, 0.20, 5.0  # $/MTok (5-min cache write = 1.25x)
-
-
-def load_api_key():
-    for line in ENV_PATH.read_text().splitlines():
-        line = line.strip()
-        if line.startswith("ANTHROPIC_API_KEY="):
-            return line.split("=", 1)[1].strip().strip('"').strip("'")
-    raise RuntimeError("ANTHROPIC_API_KEY not found in .env")
 
 
 RULES = """You draft ONE module of a self-contained HTML revision page ("course recap") for a
@@ -177,7 +169,7 @@ def call_stream(api_key, system_blocks, user_text):
             "anthropic-beta": "server-side-fallback-2026-07-01",
         })
     text, usage, stop, served = [], {}, None, MODEL
-    with urllib.request.urlopen(req, timeout=1800) as resp:
+    with open_api(req, 1800) as resp:
         for raw in resp:
             line = raw.decode("utf-8").rstrip("\n")
             if not line.startswith("data: "):

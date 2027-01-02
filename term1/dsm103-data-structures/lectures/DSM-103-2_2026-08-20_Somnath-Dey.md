@@ -12,7 +12,7 @@ faculty: Somnath Dey
 
 # DSM-103 — Data Structures
 ## Session Notes: Arrays — Basic Operations (Traversal, Sorting, Searching)
-**File:** DSM-103-2_2026-08-20_Somnath-Dey**
+**File:** DSM-103-2_2026-08-20_Somnath-Dey
 
 ---
 

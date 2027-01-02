@@ -11,6 +11,9 @@ indented ```math fences inside list items as plain code, and rejects
   * top-level display maths      -> a ```math fence
   * display maths in a list item -> $`\\displaystyle ...`$ on its own line
   * inline maths                 -> GitHub verbatim $`...`$ (LaTeX unchanged)
+  * display maths in a blockquote -> a ```math fence inside the quote
+  * in fences, < before a letter -> \\lt (else "0<y<1" in a cases block is read as an HTML tag)
+  * *italics ending in $`x`$*   -> the star moves before the maths (GitHub skips $ before * or _)
   * no \\phantom
   * in table rows, | inside maths -> \\vert{} and \\| -> \\Vert{}
   * unescaped currency $ (spans holding prose) and anything inside code
@@ -272,13 +275,59 @@ def macro_pass(text):
     return "\n".join(res)
 
 
+# ---- faults found by looking at the rendered pages (github_render.py) ----
+QUOTE_ONE = re.compile(r"^(\s*>[\s>]*)\$\$(.+?)\$\$\s*$")
+QUOTE_EDGE = re.compile(r"^(\s*>[\s>]*)\$\$\s*$")
+ANY_FENCE = re.compile(r"^[\s>]*(```|~~~)")
+# A single * or _ that closes italics straight after maths; ** is fine on GitHub.
+EM_AFTER_MATH = re.compile(r"(?<=[^\s*_])(\s+)(\$`[^`]*`\$)([*_])(?![*_\w])")
+EM_ONLY_MATH = re.compile(r"(?<![*_\w\\])([*_])(\$`[^`]*`\$)\1(?![*_\w])")
+
+
+def quote_pass(text):
+    """$$ blocks inside a blockquote -> ```math fences inside it."""
+    res, fence, opened = [], None, False
+    for ln in text.split("\n"):
+        f = ANY_FENCE.match(ln)
+        if fence:
+            fence = None if f and f.group(1) == fence else fence
+        elif f:
+            fence = f.group(1)
+        elif m := QUOTE_ONE.match(ln):
+            res += [m.group(1) + "```math", m.group(1) + m.group(2).strip(), m.group(1) + "```"]
+            continue
+        elif m := QUOTE_EDGE.match(ln):
+            res.append(m.group(1) + ("```" if opened else "```math"))
+            opened = not opened
+            continue
+        res.append(ln)
+    return text if opened else "\n".join(res)  # unpaired $$: leave it for the checks
+
+
+def render_pass(text):
+    res, fence, is_math = [], None, False
+    for ln in text.split("\n"):
+        f = ANY_FENCE.match(ln)
+        if fence:
+            if f and f.group(1) == fence:
+                fence = None
+            elif is_math:
+                ln = re.sub(r"(?<!\\)<(?=[A-Za-z])", r"\\lt ", ln)
+        elif f:
+            fence, is_math = f.group(1), ln.strip(" >") == "```math"
+        else:
+            ln = EM_AFTER_MATH.sub(r"\3\1\2", EM_ONLY_MATH.sub(r"\2", ln))
+        res.append(ln)
+    return "\n".join(res)
+
+
 def to_github(text):
     """Plain-$ LaTeX notes -> GitHub-safe maths. Idempotent."""
-    return macro_pass(table_pass(verbatim_pass(unindent_fences(convert(text)))))
+    return render_pass(macro_pass(table_pass(verbatim_pass(unindent_fences(convert(quote_pass(text)))))))
 
 
 # ---- reverse, for consumers that want plain $ delimiters (Notion) ----
-MATH_FENCE = re.compile(r"^(\s*)```math\s*$")
+MATH_FENCE = re.compile(r"^([\s>]*)```math\s*$")
 # GitHub verbatim maths or a code span, leftmost first, so `$` in code is kept.
 TOKEN = re.compile(r"\$`(.*?)`\$|(`+).+?\2")
 DISP_VERB = re.compile(r"^(\s*(?:(?:[-*+]|\d+\.)\s+)?)\$`\\displaystyle (.*)`\$\s*$")
@@ -296,7 +345,7 @@ def from_github(text):
             ind = m.group(1)
             j = i + 1
             body = []
-            while j < len(lines) and lines[j].strip() != "```":
+            while j < len(lines) and lines[j].strip(" >\t") != "```":
                 body.append(lines[j])
                 j += 1
             res.append(ind + "$$")
