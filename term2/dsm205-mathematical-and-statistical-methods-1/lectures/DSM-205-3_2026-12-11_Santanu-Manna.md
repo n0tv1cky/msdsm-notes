@@ -7,7 +7,7 @@ faculty: Santanu Manna
 ---
 
 <!-- nav -->
-← [Session 2 (2026-12-09)](DSM-205-2_2026-12-09_Santanu-Manna.md) · [All lectures](./) · (latest lecture) →
+← [Session 2 (2026-12-09)](DSM-205-2_2026-12-09_Santanu-Manna.md) · [All lectures](./) · [Session 4 (2026-12-14)](DSM-205-4_2026-12-14_Parimal-Kar-Santanu-Manna.md) →
 <!-- /nav -->
 
 # DSM-205: Vector Spaces, Span, and Linear Independence
@@ -411,7 +411,7 @@ A^{-1} = \mathrm{adj}A = C^{T}
 
 The integer-lattice set $`\{(x, y, z) : x, y, z \in \mathbb{Z}\}`$ is the standard trap: it is not closed under real scalar multiplication.
 
-**Emphasised as important for data science:** span, linear combinations, and basis.
+**Emphasised as important for data science:** span.
 
 **Upcoming topics:**
 1. Basis of a vector space (formal treatment).
@@ -427,5 +427,5 @@ The 2-norm $`\|\cdot\|_2`$ and distance will also be defined after bases.
 - The sign of the third component of $`\mathbf{v}_2`$ in the linear-combination example, which determines whether the result is $`(9,7,2)^T`$ or $`(9,7,6)^T`$.
 
 <!-- nav -->
-← [Session 2 (2026-12-09)](DSM-205-2_2026-12-09_Santanu-Manna.md) · [All lectures](./) · (latest lecture) →
+← [Session 2 (2026-12-09)](DSM-205-2_2026-12-09_Santanu-Manna.md) · [All lectures](./) · [Session 4 (2026-12-14)](DSM-205-4_2026-12-14_Parimal-Kar-Santanu-Manna.md) →
 <!-- /nav -->

@@ -11,6 +11,7 @@ index.html, .nojekyll   GitHub Pages site root (must stay at the top level)
 README.md
 scripts/                note-generation tooling (Python, stdlib only)
   generate_notes.py       transcript -> study notes, via the Anthropic API
+  verify_notes.py         compares each note with its transcript and corrects what it does not support
   github_math.py          rewrites note maths into the form github.com renders ($`..`$, ```math)
   notion_body.py          Notion-safe page body + maths checks (undoes the GitHub form first)
   sessions.py             reads the canonical session list; naming + front matter
@@ -41,6 +42,10 @@ python3 scripts/generate_notes.py /path/to/subjects/<dsm-code>-<short-title>/tra
 It skips any `.txt` whose `<term>/<course-dir>/lectures/<name>.md` already exists here, so re-running the whole pipeline is always safe.
 
 **Weekly batch (Term 2):** `scripts/weekly_notes.py` finds new recordings, transcribes them locally, checks length and topic, and runs `generate_notes.py`. Notes that pass `scripts/publish.py` (maths, links, contact details, private names) are committed and pushed; others are held in `~/.msdsm-notes/held` until `--accept "<note stem>"`. Before publishing, `scripts/github_render.py` has GitHub itself render the note in headless Chrome and repairs or holds one that shows wrongly; after the push it opens each new note's page on github.com, and repairs, pushes and reopens one that looks wrong (`--live` opens every note). If the Anthropic API key is rejected or the account is out of credit, the run stops, says so on the hub page and in a Mac notification, and no lecture loses a try. The automation hub schedules it (Sundays, with the recaps after it); its limits and quiet hours are in `config.json` and editable from the hub. `--dry-run` shows what it would do.
+
+**Checked against the transcript:** before a note is published, `scripts/verify_notes.py` compares every figure and claim in it with the transcript, corrects what is not supported, and compares again (up to twice). A note that still fails is held. Passes are recorded in `~/.msdsm-notes/verified.json`, and recaps use only notes that have one.
+
+**Classes without a Zoom recording:** if another transcript exists (the December 2026 campus classes have Granola ones), the class is listed in `~/.msdsm-notes/extra-sessions.json` with its transcript in `subjects/`, and the note says where it came from. Campus classes nobody recorded have no note.
 
 **Note on filenames:** notes are named after the recording, e.g. `DSM-103-4_2026-08-29_Somnath-Dey.md`, and each starts with a front-matter block (course, date, start time, session, faculty). A lecture is identified by course + date + start time; its session N is a derived label: the Nth class of the course actually held, in date/time order, taken from the canonical session list the recording sync writes outside this repo. `generate_notes.py` refuses to write a note under a stale number, and `python3 scripts/sync_names.py --fix` renames notes and transcripts together whenever the list changes.
 

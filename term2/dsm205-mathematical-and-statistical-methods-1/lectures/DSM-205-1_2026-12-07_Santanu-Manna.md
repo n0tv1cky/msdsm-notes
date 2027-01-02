@@ -154,7 +154,7 @@ The diagonal entries themselves may or may not be zero. If all of them are also 
 AI = A, \qquad IA = A.
 ```
 
-**Triangular matrices.** These are needed later for factorisations such as LU. Let $`A=[a_{ij}]`$ be square.
+**Triangular matrices.** Diagonalisation was described as another important concept in data science, and upper and lower triangular matrices are the two shapes of matrix involved in it. Let $`A=[a_{ij}]`$ be square.
 - $`A`$ is **upper triangular** if $`a_{ij}=0`$ for $`i>j`$, i.e. all entries below the diagonal are zero. Examples are $`a_{21}, a_{31}, a_{32}`$ in the $`3\times3`$ case.
 - $`A`$ is **lower triangular** if $`a_{ij}=0`$ for $`i<j`$, i.e. all entries above the diagonal are zero.
 - The diagonal entries play no role in either definition.

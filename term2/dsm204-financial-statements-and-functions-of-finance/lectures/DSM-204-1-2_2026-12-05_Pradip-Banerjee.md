@@ -10,618 +10,465 @@ faculty: Pradip Banerjee
 ← (first lecture) · [All lectures](./) · [Session 3-4 (2026-12-17)](DSM-204-3-4_2026-12-17_Pradip-Banerjee.md) →
 <!-- /nav -->
 
-# DSM-204 — Session 1–2: The Accounting Equation, Financial Statements and Basic Accounting Concepts
+# DSM-204: Understanding Financial Statements and Functions of Finance
+## Session 1–2 Study Notes (Instructor: Prof. Pradip Banerjee, 05-12-2026)
 
-**Instructor:** Prof. Pradip Banerjee  
-**Session file:** DSM-204-1-2_2026-12-05  
-**Format:** Two back-to-back sessions with a lunch break between them. The instructor wrote everything by hand on a white sheet of paper. There were no slides or Excel files.
-
-> **Transcript-quality note:** One stretch of the recording, where students listed examples of assets, is corrupted ("plan, plan, plan…"). The asset examples reconstructed below rely on items the instructor refers back to later: "land, building, plant, machinery", inventory, and cash and bank balance. Every other inferred figure or term is flagged with ⚠️.
+> **Note on the source:** These notes come from an automatic transcript with many speech-to-text errors. The instructor worked on a white paper on screen, with no slides or Excel. Where a figure or word had to be inferred, it is marked **[inferred]** or "not clear in the recording."
 
 ---
 
 ## 1. Overview
 
-This opening session gives the "language" and the "grammar" (boundary conditions) of accounting. The instructor starts from the accounting equation, $`\text{Assets} = \text{Liabilities} + \text{Capital}`$. He then adds profit to it and rearranges it into the form that separates **balance-sheet items** (assets, liabilities, capital) from **profit-and-loss items** (income, expenses).
+This opening session introduced the "language and grammar" of accounting for students with no accounting background (mostly engineers). It began with the **accounting equation** (Assets = Liabilities + Capital). Profit was added to the equation and defined as Income − Expense, which led to the expanded equation $`A + E = L + C + I`$. From this the instructor separated **balance sheet items** (assets, liabilities, capital) from **profit and loss items** (income, expenses).
 
-Students supply examples, which are classified into:
+Students suggested examples of each item. These were classified into:
+- fixed vs current assets,
+- current vs long-term liabilities,
+- capital (share capital and reserves & surplus).
 
-- fixed assets and current assets;
-- current liabilities and long-term liabilities;
-- capital, made up of equity share capital and reserves and surplus;
-- incomes and expenses.
+A **recurring vs non-recurring test** was given for deciding whether a spend is an expense or an asset. The session then covered the basic accounting concepts ("boundary conditions"):
+- entity,
+- going concern,
+- accounting period,
+- consistency,
+- conservatism (which led to the expanded equation with gains and losses, and provisions for anticipated losses),
+- accrual vs cash basis.
 
-A rule of thumb separates spending that is an asset from spending that is an expense: non-recurring versus recurring. The session then covers six fundamental accounting concepts:
-
-1. Entity
-2. Going concern
-3. Accounting period
-4. Consistency
-5. Conservatism
-6. Accrual versus cash basis
-
-The accrual concept is worked through three numerical examples: a year-end credit sale, an outstanding electricity bill and a prepaid AMC. These show how outstanding expenses become liabilities and prepaid expenses become assets, so that the accounting equation keeps balancing.
+Accruals were illustrated with three worked examples: a credit sale, an outstanding electricity bill, and a prepaid AMC. These introduced **outstanding expenses (a liability)** and **prepaid expenses (an asset)**. The session closed with why employees are not accounting assets.
 
 ---
 
-## 2. Course logistics and assessment
+## 2. Topics and Concepts, in Order Taught
 
-**Assessment components:**
+### 2.1 The Accounting Equation
 
-- Quizzes (weightage not stated).
-- An in-term/mid-term exam (weightage not stated).
-- **Class participation: 20%.**
-
-**What counts as participation:**
-
-- **Your camera must be switched on.** The instructor stressed this twice. He teaches from a studio and can see the whole class on a screen.
-- Do the small in-class calculations when asked and reply with your answer. These involve only addition, subtraction, multiplication and division.
-- Ask questions and raise doubts during the lecture.
-
-No prior accounting or finance knowledge is expected, because the class is mainly engineers.
-
-An academic associate records class participation.
-
----
-
-## 3. Topics covered (in order taught)
-
-### 3.1 The accounting equation
-
-**Basic equation.** It holds for any business at any point in time:
+**Basic equation.** At any point in time, for any business:
 
 ```math
 \text{Assets} = \text{Liabilities} + \text{Capital}
 ```
 
-**Why profit enters the equation.** The objective of a business is to earn profit, so profit is added to the owners' side:
+**Adding profit.** The objective of a business is to earn profit. Profit belongs to the owners, so it is added to the right-hand side:
 
 ```math
-\text{Assets} = \text{Liabilities} + \text{Capital} + \text{Profit}
+A = L + C + \text{Profit}
 ```
 
-**Definition of profit.** Students suggested "revenue minus cost". The instructor refined this to:
+**Defining profit.** Students suggested "revenue − cost." The instructor refined this to:
 
 ```math
-\text{Profit} = \text{Income} - \text{Expenses}
+\text{Profit} = \text{Income} - \text{Expense}
 ```
 
-**Why "income" rather than "revenue":**
-
-- **Revenue** in accounting and finance usually means **sales revenue** only.
-- **Income** means sales revenue plus all other income.
+- **Why "income" and not "revenue"?**
+  - *Revenue* in accounting usually means **sales revenue**.
+  - *Income* = sales revenue + **other income**, for example:
+    - income from investments (interest on bank fixed deposits),
+    - dividends received from investing in other companies,
+    - rental income (e.g., renting out excess warehouse space for a short period),
+    - commission income (e.g., from selling other companies' goods).
 
 ```math
 \text{Income} = \text{Sales revenue} + \text{Other income}
 ```
 
-Examples of other income given in class:
+- **Why "expense" and not "cost"?**
+  - *Cost* covers items like raw material cost and transportation cost.
+  - Some items are expenses but not "costs" as such, e.g., **income tax**.
+  - "Expense" is therefore the broader term.
 
-- Interest on investments, such as a bank fixed deposit.
-- Dividend received from investing in shares of other companies or in mutual funds.
-- Rental income. For example, a company with excess warehouse capacity rents it out for a short period.
-- Commission income, earned by selling other companies' goods.
-
-**Why "expense" rather than "cost":**
-
-- Every cost is an expense.
-- Some expenses are not costs.
-  - **Costs** include raw material cost and transportation cost.
-  - **Income tax** is an expense but not, strictly, a cost.
-
-**Substituting profit into the equation:**
+**Substituting and rearranging:**
 
 ```math
-\text{Assets} = \text{Liabilities} + \text{Capital} + (\text{Income} - \text{Expenses})
+A = L + C + I - E
 ```
-
-**Rearranged form.** This is the version used throughout the session:
 
 ```math
-\text{Assets} + \text{Expenses} = \text{Liabilities} + \text{Capital} + \text{Income}
+A + E = L + C + I
 ```
 
-**Expanded form.** This was introduced later, in the conservatism discussion:
+(where $`A`$ = assets, $`E`$ = expenses, $`L`$ = liabilities, $`C`$ = capital, $`I`$ = income)
 
-```math
-\text{Assets} + \text{Expenses} + \text{Losses} = \text{Liabilities} + \text{Capital} + \text{Income} + \text{Gains}
-```
+**Which statement each item belongs to:**
 
-**Where each item goes:**
-
-| Item | Statement it belongs to |
-|---|---|
-| Assets, Liabilities, Capital | **Balance Sheet** |
-| Income (and gains), Expenses (and losses) | **Profit & Loss Account** |
-
----
-
-### 3.2 The two financial statements
-
-| | Balance Sheet | Profit & Loss Account |
+| Items | Statement | What it shows |
 |---|---|---|
-| What it shows | The asset, liability and capital position of the business | The profit (or loss) earned |
-| Time dimension | **As on a particular date** (a snapshot) | **For a period** (e.g., 1, 3 or 6 months, or 1 year) |
-| What it proves | $`\text{Assets} = \text{Liabilities} + \text{Capital}`$ | $`\text{Income} - \text{Expenses} = \text{Net profit (or loss)}`$ |
+| Assets, Liabilities, Capital | **Balance Sheet** | Position of the business **as on a particular date** |
+| Income, Expenses | **Profit & Loss Account** | Profit earned **during a period** (e.g., 1, 3 or 6 months, or 1 year) |
 
-The balance sheet is called a *balance* sheet because the total of the assets side always equals the total of the liabilities-plus-capital side.
-
----
-
-### 3.3 Balance sheet items (examples built up in class)
-
-Students were asked to think of a real company, such as Reliance Industries, Tata Steel or Infosys, and list items **from the company's viewpoint**.
-
-#### Skeleton balance sheet
-
-| **Liabilities + Capital** | **Assets** |
-|---|---|
-| **Capital** | **Fixed assets** |
-| – Equity share capital | – Land ⚠️, Building ⚠️ (e.g., an Infosys development centre) |
-| – Reserves & surplus (R&S) | – Plant & machinery ⚠️ |
-| **Long-term liabilities** | – Vehicles |
-| – Long-term loan (loan *taken*) | – Furniture & fixtures |
-| **Current liabilities** | – Software licences / digital tools |
-| – Accounts payable | – Intangibles: patent, copyright, goodwill |
-| – Short-term loan (e.g., 2–3 months) | **Investments** (e.g., bank FD, shares, mutual funds, government bonds, post office; also loans *given*) |
-| – Outstanding expenses (see 3.10) | **Current assets** |
-| | – Inventory (raw material, semi-finished goods, finished goods) |
-| | – Cash & bank balance |
-| | – Accounts receivable |
-| | – Prepaid expenses (see 3.10) |
-
-⚠️ Land, building and plant & machinery are reconstructed. They were dictated in the corrupted part of the recording and confirmed later when the instructor said "land, building, plant, machinery etc."
-
-#### Definitions
-
-- **Asset.** Something **owned** by the company. Ownership is the key test.
-- **Fixed assets.** Assets that do not change every day and remain more or less fixed over time. Examples: building, plant, furniture.
-- **Fixtures.** Items fitted into premises, such as air conditioners, light panels and false ceilings. The heading is "furniture *and* fixtures".
-- **Intangible assets.** Assets that cannot be touched. Examples: patent, copyright, goodwill.
-- **Current assets.** Assets that change every day.
-  - Inventory changes as raw material is bought, converted to semi-finished goods and sold as finished goods.
-  - Cash and bank balances change with every transaction.
-  - Receivables arise every day from credit sales.
-- **Accounts receivable.** Money that is supposed to be received but has not yet been received. It arises from credit sales, where the customer says "I will pay you later".
-- **Investments.** Surplus cash put into other avenues to earn a return.
-- **Loan given versus loan taken:**
-  - A loan **given** earns interest, so it is an **investment** (an asset).
-  - A loan **taken** is a **liability**.
-- **Liability.** Something the business is liable to pay.
-- **Accounts payable.** Money owed to others, such as suppliers.
-- **Short term versus long term.** This classification is used throughout accounting and finance.
-  - **Short term:** duration within one year (below 365 days). Short-term items go under current assets or current liabilities.
-  - **Long term:** duration beyond 365 days.
-- **Capital** has two parts:
-  - **Equity share capital.** Money introduced or given by the owners to the business.
-  - **Reserves & surplus (R&S).** The accumulation of **undistributed (retained) profit** (see 3.5).
-
-Fuller treatment of capital was promised for the next class.
+The balance sheet is so called because the total of assets always **balances** (equals) the total of liabilities + capital.
 
 ---
 
-### 3.4 Profit & Loss items (examples built up in class)
+### 2.2 Balance Sheet Items: Definitions and Classification
 
-#### Skeleton Profit & Loss Account (for a period)
+**Assets** are things **owned by the company** (from the company's viewpoint).
 
-| **Expenses (and losses)** | **Income (and gains)** |
+- **Fixed assets** change little from day to day and stay more or less fixed over time:
+  - land, building, plant and machinery, vehicles, software licences (digital tools)
+  - **furniture and fixtures** – *fixtures* are fitted items such as ACs, light panels and false ceilings
+  - **intangible assets** cannot be touched: patents, copyright, goodwill
+- **Investments** – a company invests its surplus cash in bank FDs, other companies' shares, mutual funds, post office schemes or government bonds. The instructor called these "paper investments."
+  - A **loan given** by the company also counts as an investment, since it earns interest.
+- **Current assets** change every day:
+  - **Inventory** – raw materials, semi-finished goods and finished (unsold) goods; levels change daily as the company buys, converts and sells.
+  - **Cash and bank balance.**
+  - **Accounts receivable** – money *supposed to be received but not yet received*. It arises from credit sales ("I will pay you later").
+
+**Liabilities** are amounts the company is *liable to pay*.
+
+- **Current liabilities:**
+  - **Accounts payable** – money owed to others.
+  - **Short-term loans** (e.g., 2–3 months).
+- **Long-term liabilities:** long-term loans taken.
+  - A loan *taken* is a liability; a loan *given* is an asset (investment).
+
+**Short term vs long term:**
+
+| Term | Duration |
 |---|---|
-| Raw material | Sales (cash + credit) |
-| Salary & wages (labour) | Interest income |
-| Rent **paid** | Dividend income |
-| Licence fees | Rental income (rent **received**) |
-| Maintenance | Commission income |
-| Transportation | |
-| Income tax | |
-| Utility bills (electricity, water) | |
-| Office supplies / stationery | |
-| Advertisement & marketing | |
-| Depreciation | |
-| Interest paid on loans | |
-| Commission paid | |
-| Provision for future losses (see 3.9) | |
-| **Total expenses** | **Total income** |
+| Short term | Within one year (below 365 days) |
+| Long term | Beyond 365 days |
 
-The bottom line is:
+**Capital:**
+
+- **Equity share capital** – money introduced by the owners into the business.
+- **Reserves & surplus (R&S)** – accumulated **undistributed (retained) profit**.
+- Full discussion of capital was deferred to the next class.
+
+---
+
+### 2.3 Profit & Loss Account Items
+
+**Income examples:**
+- sales (major source)
+- interest income
+- dividend income
+- rental income
+- commission income
+
+**Expense examples (as listed in class):**
+- raw material
+- salaries/wages (labour)
+- rent *paid* (not received)
+- licence fees
+- maintenance
+- transportation
+- utility bills (electricity, water)
+- advertising and marketing
+- office supplies/stationery
+- packaging
+- taxes (income tax)
+- depreciation
+- interest on loans
+
+**Points clarified in discussion:**
+- **Electricity** is not an asset; the **electricity bill** is an expense.
+- **Depreciation** – all fixed assets (plant, furniture, vehicles, software licences) have a limited life. Depreciation is the expense recognising this; use the dictionary meaning for now.
+- **Interest:** investment → interest *received* (income); loan taken → interest *paid* (expense).
+  - A student suggested loan repayment; the instructor pointed to **interest on the loan** as the expense item.
+- Many expenses can become **liabilities** under a particular condition (when unpaid). This was developed later under accruals (see 2.9).
+- Spoiled goods are a **loss**, handled as a separate item, not necessarily an expense. Details were deferred.
+
+**Net profit and appropriation:**
 
 ```math
-\text{Net profit (or loss)} = \text{Total income} - \text{Total expenses}
+\text{Net Profit (or Loss)} = \text{Total Income} - \text{Total Expenses}
 ```
 
-If total expenses exceed total income, the result is a **net loss**.
-
-#### Points clarified in class
-
-- **Electricity is not an asset.** The electricity bill, or its payment, is an **expense**.
-- **Depreciation.** Assets such as plant, furniture, vehicles and software licences have a **limited life**. The expense that recognises this wearing out is depreciation. For now, the plain dictionary meaning is enough.
-- **Interest.**
-  - Interest *received* on investments is **income**.
-  - Interest *paid* on loans taken is an **expense**.
-- **Software licence: asset or fee?** A software licence appears under assets, yet licence fees appear under expenses. The instructor said he would explain how both can appear later.
-- **Taxes and other expenses as liabilities.** A student asked whether tax could be a liability. It is an expense. Many expenses can *also* become liabilities **under a particular condition**, namely when they are unpaid. This is explained in 3.10.
-- **Spoiled goods.** These are a **loss**, recorded under a separate heading for losses. More on this later.
+If total expense exceeds total income, the result is a **net loss**. Net profit is then split:
+- **Dividend** – the part distributed to shareholders.
+- **Reserves & surplus** – the part retained in the business for expansion. This is carried to the balance sheet under capital.
 
 ---
 
-### 3.5 Distribution of profit
+### 2.4 Blank Formats Taught
 
-```math
-\text{Net profit} = \text{Dividend to shareholders (distributed)} + \text{Reserves \& surplus (retained)}
-```
+No figures were used for the statements in this session; only the structure was built. The full blank formats below use the items discussed.
 
-- Part of the profit is paid out as **dividend** to shareholders.
-- Part is kept in the business for expansion as **reserves & surplus**. This goes to the **balance sheet** under capital.
-- So R&S in the balance sheet is the **accumulation of undistributed profit**. This is how the P&L links to the balance sheet.
+**Balance Sheet of [Company] as on [date]: blank format**
 
----
-
-### 3.6 Asset or expense? The recurring versus non-recurring test
-
-**Worked example (Rs. 10 lakh):**
-
-| Transaction | Cash out | Classification | Where it goes |
+| Assets | ₹ | Liabilities + Capital | ₹ |
 |---|---|---|---|
-| Company pays Rs. 10,00,000 to buy a machine | Rs. 10,00,000 | **Asset** | Balance sheet |
-| Company pays Rs. 10,00,000 as salary | Rs. 10,00,000 | **Expense** | P&L account |
+| **Fixed assets** | | **Capital** | |
+| Land | – | Equity share capital | – |
+| Building | – | Reserves & surplus | – |
+| Plant & machinery | – | **Total capital** | – |
+| Furniture & fixtures | – | **Long-term liabilities** | |
+| Vehicles | – | Long-term loans | – |
+| Software licences | – | **Current liabilities** | |
+| Intangibles (patents, copyright, goodwill) | – | Accounts payable | – |
+| **Total fixed assets** | – | Short-term loans | – |
+| **Investments** (FDs, shares, mutual funds, bonds, loans given) | – | Outstanding expenses | – |
+| **Current assets** | | **Total current liabilities** | – |
+| Inventory (raw material, WIP, finished goods) | – | | |
+| Accounts receivable | – | | |
+| Cash & bank balance | – | | |
+| Prepaid expenses | – | | |
+| **Total current assets** | – | | |
+| **TOTAL ASSETS** | – | **TOTAL LIABILITIES + CAPITAL** | – |
 
-In both cases the same amount of money leaves the company. Even so, the two transactions are classified differently.
+Rule: **Total assets = Total liabilities + capital.** Outstanding expenses and prepaid expenses were introduced at the end of the session (section 2.9).
 
-**Effect on the accounting equation:**
+**Profit & Loss Account of [Company] for the period [from – to]: blank format**
 
-| Transaction | Assets | Expenses | Liabilities | Capital | Income |
-|---|---|---|---|---|---|
-| Buy machine | Machine +10,00,000; Cash −10,00,000 (net 0) | 0 | 0 | 0 | 0 |
-| Pay salary | Cash −10,00,000 | +10,00,000 | 0 | 0 | 0 |
+| Item | ₹ |
+|---|---|
+| **Income** | |
+| Sales revenue (cash + credit sales) | – |
+| Interest income | – |
+| Dividend income | – |
+| Rental income | – |
+| Commission income | – |
+| Realised gains | – |
+| **Total income** | – |
+| **Expenses** | |
+| Raw material | – |
+| Salaries & wages | – |
+| Rent paid | – |
+| Licence fees | – |
+| Maintenance (e.g., AMC charges) | – |
+| Transportation | – |
+| Utility bills (electricity, water) | – |
+| Advertising & marketing | – |
+| Office supplies/stationery | – |
+| Depreciation | – |
+| Interest on loans | – |
+| Provision for anticipated losses (e.g., doubtful debts) | – |
+| Losses (realised and anticipated) | – |
+| Income tax | – |
+| **Total expenses and losses** | – |
+| **Net profit / (loss) = Total income − Total expenses** | – |
+| Less: Dividend to shareholders | – |
+| **Transferred to reserves & surplus (balance sheet)** | – |
 
-Both rows balance under $`A + E = L + C + I`$.
-
-**Rule of thumb:**
-
-- If a spending is **recurring**, it is an **expense**.
-  - Recurring means it happens **at least once every year**. A tax paid only once at year-end is still recurring.
-- If a spending is **non-recurring**, it is an **asset**.
-  - Non-recurring means once in 2, 5, 10 or 20 years.
-
-**Why classification matters.** If you misclassify, the balance sheet will not balance, the profit figure will be wrong, and "the whole accounting will be a mess".
+**Statements not covered:**
+- No cash account or cash flow statement was taught.
+- No journal entries (debit/credit format) or ratios were taught.
+- Transaction effects on the equation are shown as tables below instead.
 
 ---
 
-### 3.7 Fundamental accounting concepts (the "grammar")
+### 2.5 Asset or Expense? The Recurring Test (Worked Example)
 
-#### (a) Entity concept
+**Example.** A company pays ₹10 lakh for a machine, and separately ₹10 lakh as salary. In both cases ₹10 lakh leaves the company, but they are treated differently. Misclassifying them would make the balance sheet fail to balance and the profit figure wrong.
 
-- **Definition.** The business and the owner of the business are **two separate legal entities** in the eyes of the law.
-- **Consequences:**
-  - A business can enter into **contracts** with other businesses, individuals and the government. For example:
-    - Your employment is a contract between you and the company.
-    - A bank loan is a contract between the company and the bank.
-  - A business can **sue**, and **be sued by**, other businesses, banks, employees, suppliers and the government.
-  - A company has no eyes or hands, so the **top management signs on its behalf**: the board of directors, the CEO or the CFO. The company has its own stamp, seal, logo and letterhead.
-- **Implication for accounting.** All assets, liabilities, capital, income and expenses are recorded **from the viewpoint of the business, not the owner**.
+**Rule:**
+- **Recurring** spend (happens **at least once every year**) → **expense** (P&L).
+- **Non-recurring** spend (once in 2, 5, 10 or 20 years) → **asset** (balance sheet).
+- Example: tax paid only once at year-end still happens at least once a year, so it is recurring → expense.
 
-**How the entity concept applies across business structures:**
+| Transaction | Asset effect | Expense effect | Liability/Capital/Income effect | Equation check ($`A + E = L + C + I`$) |
+|---|---|---|---|---|
+| Buy machine ₹10,00,000 cash | Machinery +₹10,00,000; Cash −₹10,00,000 | – | – | $`0 = 0`$ ✓ |
+| Pay salary ₹10,00,000 cash | Cash −₹10,00,000 | Salary +₹10,00,000 | – | $`-10{,}00{,}000 + 10{,}00{,}000 = 0`$ ✓ |
 
-| Structure | What happens if the business defaults on a loan |
+---
+
+### 2.6 Entity Concept
+
+**Definition.** The business and its owner are **two separate legal entities**.
+
+**Consequences:**
+- The business can **enter into contracts** with other businesses, individuals (employees, suppliers, customers), banks and government.
+- The business can **sue and be sued**.
+- Signing is done on its behalf by top management (board of directors, CEO, CFO). It has its own stamp, seal, logo and letterhead.
+- All assets, liabilities, capital, income and expenses are recorded **from the viewpoint of the business, not the owner**.
+
+**Illustration (continuum of business types):**
+
+| Business type | What happens on loan default |
 |---|---|
-| **Sole proprietorship** (e.g., the owner's "XYZ grocery store") | The line between owner and business is thin. The lender can come to the owner's house and seize personal goods (fridge, washing machine, etc.). |
+| **Sole proprietorship** (e.g., XYZ grocery store) | The owner–business distinction is thin. On repeated default, the lender can seize the owner's household goods (fridge, washing machine). |
 | **Partnership** | The lender can go to each partner's house in turn. |
-| **Limited Liability Partnership (LLP)** | The partners' liability is limited. Where the line is drawn depends on how the formation documents are drafted. ⚠️ The transcript says "LLT"; LLP is meant. |
-| **Company** (e.g., Reliance Industries borrowing from State Bank of India) | If the company defaults, the bank **cannot** seize the owner's personal assets. The business and the owner have separate assets and are separate entities. |
+| **Limited Liability Partnership (LLP)** | Partners' liability is limited by the legal drafting at formation. |
+| **Company** (e.g., Reliance Industries borrowing from SBI) | If the company defaults, the bank **cannot** seize the promoter's personal assets (Mukesh Ambani's necklace). The company is a separate legal entity with separate assets. |
 
-#### (b) Going concern concept
+---
 
-- This follows from the entity concept.
-- A person's life is finite, roughly 70–90 years.
-- A business is a separate entity, so its life is separate from its owner's. The business can pass to children or be sold.
-- **Definition.** The business is a **going concern**: its life is assumed to be (theoretically) **infinite**.
+### 2.7 Going Concern, Accounting Period and Consistency
 
-#### (c) Accounting period concept
+**Going concern concept.**
+- If the business is separate from its owner, its life is separate too.
+- The owner's life is finite (roughly 80–90 years). The business can pass to heirs or be sold.
+- Theoretically, therefore, the business's life is **infinite**: it is a "going concern."
 
-- Because the life of the business is infinite, the question becomes: when do we draw up the accounts?
-- **Definition.** The infinite life is **artificially divided into intervals**, such as 3 months or 1 year. After each interval, the P&L account and the balance sheet are prepared.
+**Accounting period concept.**
+- Since the business's life is infinite, it is artificially divided into fixed intervals (e.g., quarterly, annually). Books (P&L and balance sheet) are prepared at the end of each interval.
+- Periods by country:
+  - India: 1 April – 31 March
+  - US: mostly the calendar year (January – December)
+  - Europe: "January" and "July to June" were both mentioned; **not clear in the recording**
+- There is a global consensus on a **one-year (365-day)** period, though start months vary.
 
-**Accounting years mentioned:**
+**Consistency concept.**
+- Accounting must follow a consistent approach. Otherwise **comparability** between periods is lost. Without comparability, performance cannot be measured and decisions cannot be taken.
+- The instructor compared this to exams held randomly at 3, 7 and 15 months, which could not be compared.
+- Examples:
+  1. **Intervals:** you cannot use 3 months, then 8, then 15, then 6. Use a fixed interval.
+  2. **Depreciation method:** the method chosen in year 1 must continue. Switching methods changes the depreciation amount and hence profit.
+  3. **Inventory valuation method:** same rule; you cannot switch method each year.
+- The regulator does not permit such switching.
 
-| Region | Accounting year |
-|---|---|
-| India | 1 April – 31 March |
-| US (most businesses) | Calendar year, 1 January – 31 December |
-| Others | ⚠️ The transcript says "in Europe, it is January… in Europe, it is July to June". This is unclear, but the point is that the start month varies by country. |
+**Matching concept** was mentioned but **deferred to the next class**.
 
-There is now a global consensus that the accounting period is **one year (365 days)**, although the starting month varies.
+---
 
-**Dates are very important in accounting.**
+### 2.8 Conservatism (Prudence) Concept
 
-#### (d) Consistency concept
+**Definition to note down:**
 
-**Problem illustrated.** Suppose the accounting periods are chosen as 3 months, then 8 months, then 15 months, then 6 months. In that case:
+> "Anticipate no future profit, but provide for all future losses."
 
-1. Comparability between periods is lost.
-2. Performance cannot be measured.
-3. Decisions become difficult.
+**Expanded equation** (gains are grouped with income, losses with expenses):
 
-The instructor's analogy: taking exams after random gaps of 3, 7 and 15 months makes your results incomparable.
-
-**Definition.** Be **consistent** in your accounting approach over time.
-
-**Examples:**
-
-1. **Fixed interval.** Prepare accounts at the same fixed interval every time.
-2. **Depreciation method.** There are several methods. Using method 1 in year 1, method 2 in year 2 and method 3 in year 3 gives a different depreciation amount each year. Because depreciation is an expense, profit then swings and comparability is lost. Once a method is chosen, it must be followed throughout. The regulator does not allow arbitrary switching.
-3. **Inventory valuation method.** The same rule applies: choose one method at the start and keep using it.
-
-#### (e) Matching concept
-
-This was mentioned but **deferred to the next class**.
-
-#### (f) Conservatism concept
-
-**Definition (write this line down):**
-
-> **"Anticipate no future profit, but provide for all future losses."**
-
-Accounts should present a **more conservative** picture of the business.
+```math
+A + E + \text{Loss} = L + C + I + \text{Gain}
+```
 
 **Types of gains and losses:**
 
 | | Realised | Anticipated |
 |---|---|---|
-| **Gain** | **Record it** | **Do NOT record it** |
-| **Loss** | **Record it** | **Record it (provide for it)** |
+| Gain | **Record** | **Do NOT record** |
+| Loss | **Record** | **Record** (best estimate) |
 
-So the "Income + Gains" side of the equation means **income plus realised gains only**.
+**Worked example: shares**
+- A company buys shares of another company at ₹100 per share.
+- After one year the market price is ₹150. The company sells.
+  - Realised gain = ₹150 − ₹100 = **₹50** per share. The money is "in your pocket," so it is recorded.
+- Alternatively, the company does not sell, hoping the price reaches ₹300.
+  - The hoped-for ₹300 − ₹100 = **₹200** per share is an **anticipated gain**. It is not recorded.
 
-**Worked example — shares:**
+| Transaction (realised case, per share) | Asset effect | Income/Gain effect | Check |
+|---|---|---|---|
+| Sell share costing ₹100 for ₹150 | Cash +₹150; Investment −₹100 (net +₹50) | Gain +₹50 | $`+50 = +50`$ ✓ |
 
-| Step | Figure |
-|---|---|
-| Company buys shares of another company at | Rs. 100 per share |
-| After one year, the market price rises to | Rs. 150 per share |
-| **Case 1:** the company sells | Gain = Rs. 150 − Rs. 100 = **Rs. 50 per share**. This is a **realised gain**: the money is "in your pocket". **Record it.** |
-| **Case 2:** the company holds, hoping the price reaches Rs. 300 | The hoped-for gain = Rs. 300 − Rs. 100 = **Rs. 200 per share**. This is an **anticipated gain**. **Do not record it.** |
+**Why this rule?**
+- Recording anticipated gains raises total income and profit. This inflates the picture presented to the outside world on the basis of something that may never happen.
+- Recording anticipated losses raises expenses and lowers profit, giving a more **conservative** picture.
+- If an anticipated loss does not occur, future profit is simply higher. Users of the statements are happy with that, and nothing was over-stated.
+- Anticipated losses cannot be known with certainty. They are recorded at the **best logical estimate / rational judgment**, based on experience with customers and in the business.
 
-**Why the asymmetry:**
+**Worked example: provision for doubtful debts (anticipated loss)**
+- Goods are sold on two months' credit. A sale made this year may default next year.
+- The sale (cash + credit) is recorded this year, so the anticipated loss is provided this year. A **provision for future loss** is added to expenses: expense ↑ → profit ↓.
+- The provision is not made for every customer. It is based on past experience.
+  - The company deals with about **500 customers**.
+  - Roughly **5 default each year** (the recording says "three … four, five customers"; the figure of 5 is **[inferred]** from the stated 1%).
+  - Default rate = $`\frac{5}{500} = 1\%`$.
 
-- **Recording anticipated gains** would increase total income and therefore **inflate profit**. It would show a rosier picture to the outside world based on something that may never happen.
-- **Recording anticipated losses** increases total expenses and losses and therefore **lowers profit**. This gives a more conservative picture.
-  - If the loss does not happen later, future profit will be higher.
-  - Users of the financial statements will be pleasantly surprised rather than misled.
-- **Anticipated losses cannot be known with certainty.** They must be estimated using your **best logical estimate or rational judgment**, based on past experience with customers and in the business.
+```math
+\text{Provision} = 1\% \times \text{Total sales}
+```
 
-The accounting treatment of a provision that later turns out too high or too low is deferred to about **session 8 or 9**.
+- The recording gives no sales figure, so no amount can be computed.
+- How the provision is recorded, and what happens when actual losses are more or less than the provision, is deferred to about **sessions 8–9**.
 
 ---
 
-### 3.8 Accrual basis versus cash basis of accounting
+### 2.9 Accrual Basis vs Cash Basis of Accounting
 
-The instructor flagged this as a **"very, very important concept"**: "all accounting basically is standing on this."
+The instructor called this a **very important concept; all of accounting stands on it.**
 
-| Basis | Rule | Used? |
-|---|---|---|
-| **Cash basis** | Record a transaction only when cash is actually received or paid. | **Not followed** |
-| **Accrual basis** | Record cash received and cash paid, **plus** whatever is *supposed to be* received or paid in that period, even if not yet received or paid. Everything is recorded in the period to which it belongs. | **Followed** |
-
-**Thinking device.** Treat each accounting period (Year 1, Year 2, …) as a **separate person**. Each "person" must carry its own income and expenses.
-
-For all three examples below, the accounting period is **1 January to 31 December**.
-
-#### Example 1 — Credit sale near year-end
-
-| Fact | Detail |
+| Basis | What is recorded |
 |---|---|
-| Sale made | **28 December, Year 1**. A large credit sale. |
-| Credit period | 2 months |
-| Cash collected | **February, Year 2** |
-| Cash basis would record the sale in | Year 2 |
-| **Accrual basis records the sale in** | **Year 1** |
+| **Cash basis** | Only when cash is actually received or paid. |
+| **Accrual basis (followed in practice)** | Cash received/paid **plus** amounts *supposed to be* received/paid in the period, even if not yet received or paid. |
 
-**Why Year 1 is safe to use.** The sale is backed by a legal contract and supporting documents, so collection is reasonably assured. Legal action is possible if the customer does not pay.
+**Thinking device:** treat each accounting period as a separate **person**. Each period records what it received/paid plus what it was supposed to receive/pay.
 
-**Interaction with conservatism.** Not every credit sale is treated as a likely loss. Instead, a **provision** is made on the basis of experience:
+In all examples below, the accounting period is **1 January – 31 December**. Dates matter in accounting.
 
-- The company deals with **500 customers** in India.
-- Experience shows about **1%** of customers or sales default each year.
-- 1% of 500 = **5 customers**.
-- ⚠️ The transcript says "three customers… four, five customers", but the 1% figure confirms 5.
-- So a **provision of 1% of total sales** is created as an expense in Year 1.
+**Example 1: Credit sale near year-end**
+- Year 1 makes a large credit sale on **28 December**. The customer takes 2 months' credit and pays in **February of Year 2**.
+- **Accrual basis:** sales are recorded in **Year 1**. The legal contract and documents support collection, so the gain is effectively secured.
+- Cash basis would record it in Year 2.
+- The conservatism point still applies: only a small provision (the ~1% above) covers accidents such as liquidation or the promoter's death. Not every credit sale is treated as a likely loss.
 
-The provision exists to cover accidental events, such as the customer company being liquidated or its promoter dying.
+| Transaction | Asset effect | Income effect | Check |
+|---|---|---|---|
+| Credit sale (amount not given) | Accounts receivable + | Sales + | Both sides rise equally ✓ |
+
+**Example 2: Outstanding electricity bill**
+- The monthly bill is ₹100 (chosen for simplicity).
+- Year 1 paid only 8 months = **₹800** and left 4 months unpaid. The recording names the unpaid months as "October, November, December and January"; for a January–December year the 4 unpaid months would be the last four months of Year 1. **Month names not clear in the recording.**
+- After a disconnection notice, Year 2 paid the 4 old months plus its own 12 months = **₹1,600**.
+- **Cash basis:**
+  - Year 1 expense = ₹800
+  - Year 2 expense = ₹1,600
+  - Year 1 profit is overstated and Year 2 profit understated. This violates the accrual basis.
+- **Accrual basis (accrual adjustment):**
 
 ```math
-\text{Provision for future loss (bad debts)} = 1\% \times \text{Total sales}
+\text{Electricity expense (Year 1)} = ₹800 \text{ paid} + ₹400 \text{ outstanding} = ₹1{,}200
 ```
 
-**Effect of the provision.** An extra expense item is added, so total expenses rise and profit falls. This penalises the period in which the sale was recorded, rather than the next year.
+(The recording says "total three hundred" at one point; this is an error. The total is ₹1,200.)
 
-#### Example 2 — Outstanding electricity bill (an accrued expense)
+- **Outstanding expense** = supposed to be paid but not yet paid → a **liability**.
 
-**Facts:**
+| Item | Asset | Expense | Liability | Check ($`A + E = L + C + I`$) |
+|---|---|---|---|---|
+| Cash paid | −₹800 | | | |
+| Electricity expense recognised | | +₹1,200 | | |
+| Outstanding electricity bill | | | +₹400 | |
+| **Net effect** | **−₹800** | **+₹1,200** | **+₹400** | $`-800 + 1200 = 400 = 400`$ ✓ |
 
-- Monthly electricity bill = **Rs. 100** (round number for simplicity).
-- Year 1 paid only **8 months** of bills. It skipped October, November and December.
-  - ⚠️ The speaker said "October, November, December and January", but the arithmetic uses 4 unpaid months of Year 1. The fourth month is most likely September.
-- After a disconnection notice, Year 2 paid the 4 overdue months plus its own 12 months.
+Without the ₹400 liability the equation does not hold ($`400 \neq 0`$). This is why the outstanding bill must be recorded.
 
-**Cash basis versus accrual basis:**
+**Example 3: Prepaid AMC (water purifier)**
+- AMC for 3 years costs ₹800 per year, total **₹2,400**. Without an AMC, service costs ₹1,000 per year, so the AMC is a discount.
+- Year 1 pays ₹2,400 but receives only one year's service, worth **₹800**.
+- **Cash basis:** expense = ₹2,400.
+- **Accrual basis:** expense = ₹800 ("Maintenance of water purifier").
+- The extra ₹1,600 paid in advance is like a deposit (a "negative liability"), so it is an **asset** called **Prepaid AMC charges**. Other examples: prepaid rent (e.g., 3 months paid in advance), prepaid insurance premium.
 
-| | Year 1 | Year 2 |
+| Item | Asset | Expense | Check ($`A + E = L + C + I`$) |
+|---|---|---|---|
+| Cash paid | −₹2,400 | | |
+| AMC expense (Year 1 share) | | +₹800 | |
+| Prepaid AMC charges | +₹1,600 | | |
+| **Net effect** | **−₹800** | **+₹800** | $`-800 + 800 = 0`$ ✓ |
+
+**Summary of the two new items:**
+
+| Term | Meaning | Classification |
 |---|---|---|
-| Cash actually paid | 8 × 100 = **Rs. 800** | (4 + 12) × 100 = **Rs. 1,600** |
-| Expense under cash basis | Rs. 800 (profit overstated) | Rs. 1,600 (profit understated) |
-| **Expense under accrual basis** | 800 paid + 400 outstanding = **Rs. 1,200** | Rs. 1,200 |
+| **Outstanding expense** | Supposed to be paid, not yet paid | Liability (current) |
+| **Prepaid expense** | Paid in advance, not yet due | Asset (current) |
 
-**Year 1 P&L extract:**
-
-| Expense head | Rs. |
-|---|---|
-| Electricity bill paid | 800 |
-| Add: Outstanding electricity bill | 400 |
-| **Electricity expense** | **1,200** |
-
-**Effect on the equation** $`A + E = L + C + I`$ in Year 1:
-
-| Element | Change (Rs.) | Reason |
-|---|---|---|
-| Assets (cash) | −800 | Cash paid |
-| Expenses (electricity) | +1,200 | Full year's charge |
-| **Left side net** | **+400** | |
-| Liabilities (outstanding electricity bill) | +400 | Owed but unpaid |
-| Capital | 0 | |
-| Income | 0 | |
-| **Right side net** | **+400** | |
-
-Without the Rs. 400 liability, the left side would show +400 and the right side 0, so the equation would not hold. Adding the outstanding bill balances it.
-
-**Year 1 balance sheet extract:**
-
-| Liabilities | Rs. |
-|---|---|
-| Outstanding electricity bill (current liability) | 400 |
-
-**Key rule.** An **outstanding expense** is an expense that is supposed to be paid but has not yet been paid. It is:
-
-- added to the expense in the P&L; **and**
-- shown as a **liability** in the balance sheet.
-
-The process of making these entries is called an **accrual adjustment**.
-
-#### Example 3 — Prepaid AMC on a water purifier (a prepaid expense)
-
-**Background.** AMC means Annual Maintenance Contract.
-
-**Offer from the service company:**
-
-| Option | Cost |
-|---|---|
-| Without AMC | Rs. 1,000 per year |
-| AMC for 3 years | Rs. 800 per year, i.e. **Rs. 2,400** paid up front |
-
-**Facts:**
-
-- Year 1 takes the 3-year AMC and pays **Rs. 2,400**.
-- Year 1 receives only one year of service, worth **Rs. 800**.
-
-**Cash basis versus accrual basis:**
-
-| | Expense recorded in Year 1 |
-|---|---|
-| Cash basis | Rs. 2,400 |
-| **Accrual basis** | **Rs. 800** (only the amount belonging to Year 1) |
-
-**Effect on the equation** $`A + E = L + C + I`$ in Year 1:
-
-| Element | Change (Rs.) | Reason |
-|---|---|---|
-| Assets (cash) | −2,400 | Cash paid |
-| Expenses (AMC / maintenance of water purifier) | +800 | Year 1's share |
-| Assets (**Prepaid AMC charges**) | +1,600 | Paid in advance for Years 2–3 |
-| **Left side net** | −2,400 + 800 + 1,600 = **0** | |
-| Liabilities, Capital, Income | 0 | |
-| **Right side net** | **0** | |
-
-Without the Rs. 1,600 prepaid asset, the left side would show −1,600 against 0, and the equation would not hold.
-
-**Year 1 extracts:**
-
-| P&L — Expenses | Rs. |
-|---|---|
-| Maintenance of water purifier (AMC) | 800 |
-
-| Balance Sheet — Assets | Rs. |
-|---|---|
-| Prepaid AMC charges (current asset) | 1,600 |
-
-**Key rule.** A **prepaid expense** is an amount paid in advance, beyond what is due for the current period. A student described it as a "negative liability".
-
-- It is an **asset**.
-- It is similar in spirit to a deposit placed with a bank, but it is called **"prepaid"**, not "deposit".
-- Other examples:
-  - **prepaid rent** (e.g., 3 months' rent paid in advance);
-  - **prepaid insurance premium**.
-
-**Prepaid is not "surplus".** A student asked whether the prepaid amount could count as surplus under capital. It cannot.
-
-- Prepaid is an asset.
-- Reserves & surplus is capital.
-- **Assets and capital are different things.** Capital is money introduced by the owner into the business.
-
-#### Summary of accrual adjustments
-
-| Item | Meaning | Balance-sheet treatment |
-|---|---|---|
-| Outstanding expense | Supposed to be paid, not yet paid | **Liability** |
-| Prepaid expense | Paid in advance for a future period | **Asset** |
-| Accounts receivable from a credit sale | Supposed to be received, not yet received | **Asset** (the sale is income this year) |
+A prepaid expense is **not** "surplus" (reserves & surplus). That is capital, and asset ≠ capital. Capital is money introduced by the owner; it will be covered fully next class.
 
 ---
 
-### 3.9 Are employees (human resources) assets?
+### 2.10 Are Employees Assets?
 
-This question was raised before lunch and answered at the end of the second session.
-
-**Answer: no, not in accounting.**
-
-- An asset must be **owned** by the company, like land, buildings, plant and machinery.
-- A company cannot purchase a human being. It can only **hire a person's services**.
-- The "rent" paid for those services is **salary or wages**.
-- So human resources are **not** an asset. The salary paid to them is an **expense**.
+- In accounting, an asset must be **owned** by the company. A company cannot buy a human being.
+- It hires people and buys their **services**, paying "rent" for those services, called **salary/wages**.
+- So human resources are **not** an accounting asset. Salary paid is an **expense**.
 
 ---
 
-## 4. Formula sheet
+## 3. Assessment and Administrative Points
 
-```math
-\text{Assets} = \text{Liabilities} + \text{Capital}
-```
-
-```math
-\text{Profit} = \text{Income} - \text{Expenses}
-```
-
-```math
-\text{Income} = \text{Sales revenue} + \text{Other income}
-```
-
-```math
-\text{Assets} + \text{Expenses} = \text{Liabilities} + \text{Capital} + \text{Income}
-```
-
-```math
-\text{Assets} + \text{Expenses} + \text{Losses} = \text{Liabilities} + \text{Capital} + \text{Income} + \text{Gains}
-```
-
-```math
-\text{Net profit} = \text{Dividend} + \text{Retained profit (to Reserves \& Surplus)}
-```
-
-```math
-\text{Accrual expense for a period} = \text{Amount paid for the period} + \text{Outstanding} - \text{Prepaid portion relating to future periods}
-```
-
-**Note on the last formula.** It is a generalisation of the two worked examples, not stated verbatim in the lecture:
-
-- Electricity: $`800 + 400 = 1200`$
-- AMC: $`2400 - 1600 = 800`$
-
-**Accounting standards.** None was named in this session. For context only, not covered in the lecture: going concern, consistency and accrual are the "fundamental accounting assumptions" in Indian accounting standards.
-
----
-
-## 5. Flagged as important / coming up
-
-- **Class participation is 20%.** Cameras must be on. Answer the in-class calculations. An academic associate tracks this closely.
-- **Accrual basis of accounting** was called "very, very important"; all of accounting stands on it. Be able to work the outstanding-expense and prepaid-expense adjustments and show that the equation still balances.
-- **Know the conservatism rule verbatim:** "Anticipate no future profit, but provide for all future losses."
-- **Recurring versus non-recurring** is the test for expense versus asset. Recurring means at least once a year.
-
-**Deferred to later sessions:**
-
-- Matching concept (next class).
-- Full treatment of capital (next class).
-- Accounting treatment of provisions and anticipated losses when the actual loss differs from the provision (around session 8 or 9).
-- Losses such as spoiled goods.
-- Why a software licence can be an asset while licence fees are an expense.
-- When expenses such as tax become liabilities.
+- **Assessment components:**
+  - quizzes (weight not stated)
+  - in-term exam (weight not stated)
+  - **class participation: 20%**
+- **What participation means:**
+  1. **Camera on** throughout. The instructor stressed this repeatedly; he can see the whole class from the studio.
+  2. When a **small calculation** (addition, subtraction, multiplication, division only) is posed, **work it and reply**.
+  3. Ask questions and intervene when in doubt.
+- An academic associate records participation. The instructor says he is very diligent.
+- No prior accounting knowledge is expected.
+- **Flagged as very important:** the accrual basis of accounting ("all accounting basically is standing on this").
+- **Coming up:**
+  - the **matching concept** and the full treatment of **capital** (next class)
+  - accounting treatment of **provisions / anticipated losses**, including over- and under-provision (about sessions 8–9)
+  - depreciation and inventory valuation methods (later)
+  - how licence/patent spending appears in the P&L vs balance sheet (later)
+- No accounting standard was named in this session.
 
 <!-- nav -->
 ← (first lecture) · [All lectures](./) · [Session 3-4 (2026-12-17)](DSM-204-3-4_2026-12-17_Pradip-Banerjee.md) →

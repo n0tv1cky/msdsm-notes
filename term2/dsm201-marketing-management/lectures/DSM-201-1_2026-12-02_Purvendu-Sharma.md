@@ -71,7 +71,8 @@ The session ended with an introduction to the first case, **Netflix in India**. 
 2. The micro and macro elements of marketing: environmental (macro) scanning and the marketing mix.
 3. Consumer behaviour.
 4. Market research.
-5. Then the **4Ps**: Product, Price, Place, Promotion.
+
+*Immediately after the first ten sessions:* the **4Ps** (Product, Price, Place, Promotion).
 
 *Marketing Management II:* taught after the midterm by another professor (name unclear in the transcript; "Prof. B. Masha").
 
@@ -286,17 +287,11 @@ The gap opens when a firm doesn't understand what the customer wants.
 
 | Platform | Base plan | With ads? | Cost to go ad-free |
 |---|---|---|---|
-| Netflix (mobile plan) | ₹149 | No ads | Already ad-free: **₹149** |
+| Netflix | ₹149 | No ads | Already ad-free: **₹149** |
 | JioHotstar | ₹79 | Yes (frequent) | Students said roughly ₹299 for ad-free *(numbers unclear)* |
 | Amazon Prime Video | Base plan | Yes | Students said **+₹129 extra** for ad-free. Figures of ₹229 and ₹299 were also mentioned. ₹299 includes **Amazon e-commerce Prime benefits**. |
 
-One stated calculation for Prime Video ad-free was:
-
-```math
-\text{₹}79 + \text{₹}129 = \text{₹}208 \text{ per month}
-```
-
-This was not confirmed in class.
+One student's figure added ₹79 (the JioHotstar base price) to ₹129 (Prime Video's ad-free add-on), which mixes two platforms. No Prime Video base price was given in class, so the total monthly cost of ad-free Prime Video is not clear in the recording.
 
 **Conclusion of the comparison:** once you compare **ad-free** tiers, competitors appear **costlier than Netflix**. The initial "Netflix is too expensive" argument therefore weakens. The instructor deliberately set price aside for now. The lesson is that value must be compared on like-for-like offerings, and bundles (e.g. Prime with e-commerce) complicate comparisons.
 
@@ -319,7 +314,7 @@ This was not confirmed in class.
 - ✅ **Read the Netflix case in full** before the next session. It is a long case, and discussion continues over about 1.5 sessions. Be ready to "convince" the instructor to subscribe, or argue against it.
 - ✅ **Form project groups** and cc the teaching assistant on the email.
 - ✅ **Class participation is graded.** Come prepared with each session's case, contribute relevant points, and stay aligned with the session's learning objective.
-- ✅ **Midterm after session 10**, covering Marketing Management I: marketing basics, environment, consumer behaviour, market research, and the 4Ps.
+- ✅ **Midterm after session 10**, covering Marketing Management I: marketing basics, environment, consumer behaviour and market research.
 - ⭐ Concepts flagged as recurring throughout the course:
   - **Value**: functional, emotional, economic and perceived. It is not purely quantifiable.
   - **Customer centricity**.

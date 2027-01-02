@@ -7,7 +7,7 @@ faculty: Nishit Kumar sinha
 ---
 
 <!-- nav -->
-← (first lecture) · [All lectures](./) · (latest lecture) →
+← (first lecture) · [All lectures](./) · [Session 2 (2026-12-23)](DSM-202-2_2026-12-23_Nishit-Kumar-Sinha.md) →
 <!-- /nav -->
 
 # DSM-202 Organisational Behaviour: Session 1 Study Notes
@@ -279,7 +279,7 @@ Points raised by students:
   - **Cells:** list which of the department's activities fall into each category in each time frame.
 - **Instructor's HR example:**
   - coaching and mentoring are purely human today;
-  - resume shortlisting is AI-assisted, moving towards purely AI;
+  - resume shortlisting is AI-assisted (the instructor then appeared to move it to another column, but where is not clear in the recording);
   - hiring decisions were also placed in the table.
 - **Key question:** which activities will remain purely human even three years from now?
 - Groups will discuss their tables in the next session.
@@ -289,5 +289,5 @@ Points raised by students:
 - Cameras must be on during sessions. The class representatives are responsible for this.
 
 <!-- nav -->
-← (first lecture) · [All lectures](./) · (latest lecture) →
+← (first lecture) · [All lectures](./) · [Session 2 (2026-12-23)](DSM-202-2_2026-12-23_Nishit-Kumar-Sinha.md) →
 <!-- /nav -->

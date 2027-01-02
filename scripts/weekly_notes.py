@@ -33,6 +33,7 @@ from pathlib import Path
 import generate_notes as gen
 import github_render
 import publish as pub
+import verify_notes
 from github_math import github_issues, to_github
 from nav_links import update_lectures_dir
 from notion_body import check as check_math
@@ -286,6 +287,20 @@ def fix_rendering(note, spend, found=None):
     return ["does not render right on GitHub: " + found[0]] + [f"(+{len(found) - 1} more)"] * (len(found) > 1)
 
 
+def check_note(code, note, tr, spend):
+    """Everything a note must pass before it is published, correcting it on the way:
+    true to its transcript, then private, then right on github.com."""
+    text, g = verify_notes.settle(code, note.read_text(encoding="utf-8"), tr.read_text(encoding="utf-8"), spend, log)
+    note.write_text(text, encoding="utf-8")
+    if g["verdict"] != "pass":
+        return ["too much of it is not supported by the transcript"]
+    log(f"    compared with the transcript: {len(g['do_not_use'])} claim(s) still doubtful")
+    issues = pub.check(note, spend) or fix_rendering(note, spend)
+    if not issues:
+        verify_notes.record(note.stem, note.read_text(encoding="utf-8"), g)
+    return issues
+
+
 def process(code, entry, tr, rec, spend):
     """One lecture, start to finish. Returns a line for the summary."""
     tdir = SUBJECTS / FOLDERS[code] / "transcripts"
@@ -323,9 +338,11 @@ def process(code, entry, tr, rec, spend):
     if not note.exists():
         raise RuntimeError("note was not written (see log)")
     try:
-        issues = ["maths check failed"] if r.returncode else pub.check(note, spend) or fix_rendering(note, spend)
-    except Exception as e:
-        issues = [f"publication check did not run ({type(e).__name__})"]
+        issues = ["maths check failed"] if r.returncode else check_note(code, note, tr, spend)
+    except Exception as e:  # e.g. the network dropped: not the note's fault, so the next run tries again
+        note.unlink()
+        update_lectures_dir(note.parent)
+        raise RuntimeError(f"its checks did not finish ({type(e).__name__}), so it was not kept") from None
     rec["checked"] = True
     if issues:
         # Out of the repo, so nothing published links to it.

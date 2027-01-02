@@ -16,6 +16,9 @@ import re
 from pathlib import Path
 
 SESSIONS_JSON = Path.home() / ".zoom-recordings-sync" / "sessions.json"
+# Classes with no Zoom recording but another transcript (e.g. Granola): same fields plus
+# "source". Dropped once the recordings list has the same class.
+EXTRA_JSON = Path.home() / ".msdsm-notes" / "extra-sessions.json"
 
 # "DSM-101-12_2026-09-19-a_Arshad", "DSM-102-12-13_2026-10-10_Abhirup-Datta"
 STEM_RE = re.compile(r"^DSM-(\d+)-[\d-]+?_(\d{4}-\d{2}-\d{2})(?:-([a-z]))?_", re.I)
@@ -34,7 +37,10 @@ def load():
     """{course_code: [session dicts sorted by date, start]}"""
     data = json.loads(SESSIONS_JSON.read_text())
     by_course = {}
-    for s in data["sessions"]:
+    extra = json.loads(EXTRA_JSON.read_text())["sessions"] if EXTRA_JSON.exists() else []
+    slot = lambda s: (s["course"], s["date"], _start_minutes(s["start"]))
+    have = {slot(s) for s in data["sessions"]}
+    for s in data["sessions"] + [s for s in extra if slot(s) not in have]:
         code = re.search(r"\d+", s["course"]).group(0)
         by_course.setdefault(code, []).append(s)
     for lst in by_course.values():
@@ -90,6 +96,7 @@ def front_matter(entry):
         f"start: {entry['start']}\n"
         f"session: \"{entry['session']}\"\n"
         f"faculty: {entry['faculty'].strip()}\n"
+        + (f"source: {entry['source']}\n" if entry.get("source") else "") +
         "---\n\n"
     )
 

@@ -169,7 +169,7 @@ def call_stream(api_key, system_blocks, user_text):
             "anthropic-beta": "server-side-fallback-2026-07-01",
         })
     text, usage, stop, served = [], {}, None, MODEL
-    with open_api(req, 1800) as resp:
+    with open_api(req, 120) as resp:  # the stream pings every few seconds, so silence is a dead connection
         for raw in resp:
             line = raw.decode("utf-8").rstrip("\n")
             if not line.startswith("data: "):

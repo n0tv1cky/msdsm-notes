@@ -10,313 +10,461 @@ faculty: Pradip Banerjee
 ← [Session 3-4 (2026-12-17)](DSM-204-3-4_2026-12-17_Pradip-Banerjee.md) · [All lectures](./) · [Session 7-8 (2026-12-22)](DSM-204-7-8_2026-12-22_Pradip-Banerjee.md) →
 <!-- /nav -->
 
-# DSM-204 — Session 5–6: Opening Balance Sheet and the Cash Account (Frank Knight Franchise Case)
+# DSM-204: Understanding Financial Statements and Functions of Finance
+## Session 5–6 (18 Dec 2026), Instructor: Pradip Banerjee
+### Study notes: retained profit as capital, and the franchise lube-centre case (cash basis vs accrual basis)
 
-**Instructor:** Pradip Banerjee | **Session file:** DSM-204-5-6_2026-12-18
-
-> **About the transcript.** Large parts of the recording are inaudible or garbled, including the whole final section. Figures marked ⚠️ were inferred or reconstructed and should be checked against the case handout.
+> **About the source.** These notes come from a phone-app transcript of two back-to-back on-campus classes and a poor-quality Zoom recording of the same classes.
 >
-> **Currency.** The case comes from a US textbook. Figures are treated as dollars (\$) unless the lecturer used Indian units (lakh).
+> - The start of the first class is missing. The notes pick up partway through a discussion on reserves and surplus.
+> - The second phone transcript starts partway into the income statement. The Zoom audio becomes inaudible after the cash account, so the move from the cash account to the income statement is not recorded.
+> - Figures that were garbled in the speech are flagged ⚠. Figures that could not be heard at all are marked *not clear in the recording*.
+> - The case is in US dollars. It comes from a US textbook and the instructor kept its original wording.
 
 ---
 
 ## 1. Overview
 
-The session opens with a recap of why profit kept in the business (retained earnings, also called reserves and surplus) is added to the owner's capital. It is the owner's money left inside the business, so it is not a debt owed to an outsider. The lecturer then explains that the owner's capital is a special "loan" that is never repaid while the business runs.
+The session first finished the argument for why **profit kept in the business** (reserves and surplus, retained earnings) is treated as **part of the owner's capital**. It also covered why capital is a "loan" from the owner that the business never repays while it is running.
 
-The main part of the class is a franchise case taken unchanged from a popular US textbook. Mr. Frank Knight runs a franchise of "National". Two things are built from it:
+Most of the time went on a worked case. A franchise car-lubrication business ("Walter / Walther / Waltham" lube centre; the spelling varies in the recording) is run by proprietor **Frank Knight** under a franchise from **National**. The class built the following from the case:
 
-1. an **opening balance sheet as on 1 May**, after the gestation period;
-2. a **cash account for 1 May – 31 July**, which shows how cash-basis accounting works.
+1. An **opening balance sheet on 1 May**.
+2. A **cash account (cash basis)** for 1 May – 31 July.
+3. An **income statement on the accrual basis** for the same three months. This applies the matching concept, COGS, depreciation, prepaid items and outstanding items.
+4. A **closing balance sheet on 31 July**. This shows how profit flows into capital and how accrual adjustments appear in both statements.
 
-The cash account is the stepping stone towards accrual-basis accounts. The recording cuts off before the accrual-basis profit and loss statement is prepared.
+The instructor stressed that the course aims to teach managers to **analyse** financial statements, not to keep books. Managers still need to understand how each figure is generated.
 
 ---
 
-## 2. Topics covered (in teaching order)
+## 2. Topics and concepts, in the order taught
 
-### 2.1 Recap: why profit / retained earnings is added to capital
+### 2.1 Retained profit (reserves and surplus) is part of capital
 
-**Accounting equation**
+This continues from the previous class, where the equation was capital plus profit (C + P).
 
-The lecturer referred to "C plus P…" (garbled). The standard form is:
+**Cheque analogy (from the Zoom recording):**
+- **Event 1.** The business earns a profit. The manager writes a cheque for it, hands it to the owner, and the owner hands it straight back for expansion.
+- **Event 2.** The manager asks, "May I keep this profit in the business for expansion?" The owner agrees, so no cheque changes hands.
+- There is **no material difference** between the two events. Retained (undistributed) profit is the owner's money left in the business.
+- Giving money to the business **directly** means bringing in cash. Giving it **indirectly** means not withdrawing the profit (not "taking the rent back").
+- So **reserves and surplus (undistributed profit) are treated as part of capital**.
 
-```math
-\text{Assets} = \text{Liabilities} + \text{Owner's Equity}
-```
+**Grocery-store example (capital is never "repaid"):**
+- The owner invests \₹5,00,000 (5 lakh).
+- Each year the store earns \₹50,000 and pays all of it to the owner, so there are no retained earnings and no reserves.
+- After 10 years the owner has received 5,00,000. After 11 years the owner has received 5,50,000.
+- The business **still cannot claim it has repaid the owner's capital**. Even after 20 years and 10 lakh paid, the 5 lakh is still with the business.
+- The yearly \₹50,000 is a kind of **"rent" on the owner's capital**, not a repayment.
+- **Capital is a special type of loan from the owner to the business that is never repaid while the business runs.** It is returned only when the business shuts down. Other loans are repaid over time.
 
-```math
-\text{Owner's Equity} = \text{Capital} + \text{Reserves \& Surplus (Retained Earnings)}
-```
+*(The currency was not stated for this example; the lakh notation suggests rupees.)*
 
-**Definitions**
+**Side question (partnership).** If one partner leaves, the remaining partners can pay that partner's capital out in proportion. The instructor said partnership was only an illustration. The course focuses on **public limited companies** such as Tata Steel and Reliance Industries.
 
-- **Retained earnings / reserves and surplus.** Profit earned by the business that has not been distributed to the owner.
-- **Owner's capital.** Money contributed by the owner. The lecturer calls it a special type of loan from the owner to the business, which is not repaid while the business continues. It is returned only when the business is closed or wound up.
+### 2.2 The case set-up: franchise business and its gestation period
 
-**The cheque illustration**
+**Key terms:**
+- **Franchise.** National is the **franchisor**. The lube centre is the **franchisee**. Frank Knight is the **proprietor**, the sole owner.
+- **Gestation period.** A business cannot start overnight. Resources (land, building, plant, machinery, furniture) must be gathered first. This can take about 1–3 months for a small business and 3–4 years for something like a refinery.
+  - Here, everything done in **April** is treated as if it happened on **1 May**, the opening day.
+- **Dates are very important** for accrual accounting. The instructor repeated this from the last class.
 
-An owner invests 5 lakh initially. After one year the business earns a profit (₹25,000 was mentioned ⚠️). Compare two scenarios:
+**Facts of the case as read in class:**
 
-1. **Retained directly.** The manager asks the owner whether the profit can stay in the business for expansion. The owner agrees.
-2. **Paid and re-invested.** The manager writes a cheque for the profit and hands it to the owner. The owner holds it, then agrees to leave the money in the business, and the cheque is taken back.
-
-There is **no material difference** between the two. The second is effectively a re-capitalisation by the owner. So:
-
-- Undistributed profit is the owner's money kept within the business.
-- It is an **indirect contribution** of capital by the owner.
-  - The direct way is giving cash.
-  - The indirect way is not withdrawing profit that belongs to you.
-- It is therefore part of **owner's equity, not debt**.
-
-**Grocery store illustration** ⚠️ (figures unclear in the recording)
-
-- A store earns a fixed amount each year (\$15,000 / 5,000 were mentioned) and pays it out to the owner.
-- Even after 10, 11 or 20 years of such payments (e.g. 50,000 in total), the business cannot claim it has repaid the owner's capital.
-- Annual payouts are a **return ("rent") on the owner's capital**, not repayment of it.
-- The original 5 lakh still remains in the business. Ordinary loans are repaid over time; capital is not.
-
-**Partnership aside**
-
-- If one partner leaves a partnership, the remaining partners pay that partner's capital back to him, in proportion to his share.
-- The lecturer said this was only an illustration and not the focus of the session.
-
-### 2.2 The Frank Knight franchise case: background
-
-**Parties**
-
-| Party | Role |
+| Item | Detail |
 |---|---|
-| National | Franchisor |
-| Frank Knight | Franchisee and sole proprietor |
+| 1 April | Knight starts the business with \$40,000 of his savings. |
+| Deposit with National | The whole \$40,000 is deposited with National as evidence of good faith and to cover pre-operative costs. |
+| Lease / franchise fee | From 1 May, a flat \$1,500 is payable at the **start** of each month, plus \$10 per car serviced. |
+| Other costs borne by National | Local taxes and nationwide advertising. |
+| Furniture | Office furniture costing \$6,000 is ordered for delivery on 30 April. Useful life is 10 years. |
+| Additional capital | Knight puts a further \$10,000 into the business bank account. From it he pays for the furniture (\$6,000) and insurance (\$1,200). |
+| Business opens | 1 May. |
+| National deducts from the deposit | \$35,650 for oil and grease inventory, uniforms and the equipment down payment. It also deducts \$1,500 for May's lease payment. |
+| Equipment | Grease and oil guns, hydraulic jack and other equipment bought from National for \$75,000. The down payment is \$25,200 and the balance of \$49,800 is payable over 60 months at \$830 per month, **interest-free**. Expected life is 5 years. |
+| Supply restriction | The franchisee must buy oil, grease and equipment from National, not on the open market. |
 
-**Key terms**
+**Working: what happened to the \$40,000 deposit**
 
-- **Franchise.** An arrangement in which a franchisee operates a business under the franchisor's brand and system in exchange for fees.
-- **Gestation period.** The pre-operating period in which resources are gathered (land, building, machines, furniture) before the business opens.
-  - For a small business it may last 1–3 months.
-  - For a large project such as a refinery it may take 3–4 years.
-
-**Date convention used in this case**
-
-- Everything that happened during April (the gestation period) is treated as **having happened on 1 May**, the opening date.
-- The lecturer stressed again that **dates are very important** when reading a case.
-
-**Facts from the case (as audible)**
-
-1. **Capital.** On 1 April Knight started the business with **\$40,000 of his savings**.
-2. **Deposit.** Under the agreement he deposited the **entire \$40,000 with National**. The deposit served two purposes:
-   - as evidence of good faith;
-   - to pay certain **pre-operative costs** incurred by National on his behalf.
-3. **Lease / franchise fee.** Knight pays a monthly fee of **\$1,500 plus a per-unit charge** ⚠️.
-   - The lecturer said "10 dollar per car"; the exact unit and rate are unclear.
-   - The lecturer described this as a kind of franchisee fee.
-   - National also takes care of certain expenses.
-4. **Equipment.** During April, Knight ordered equipment with a stated useful life, for delivery on the 30th, **bought on credit**.
-   - The useful life is needed later for depreciation.
-   - The loan or balance payable is **\$49,000** ⚠️. It is to be paid over **16 months** ⚠️ ("49,000, 800 to be paid over 16 months").
-   - "75,000", "20,000" and "25,000" were also mentioned in connection with the equipment; their role is unclear ⚠️.
-5. **Additional capital.** Because the original \$40,000 had all gone to National, Knight brought in an **additional \$10,000**. From it he:
-   - bought **furniture for \$6,000**;
-   - paid an **insurance premium of \$1,200**.
-
-**Advice on the case language**
-
-The case text is reproduced exactly as in the textbook, so as not to violate copyright. If the language is confusing, "leave the language aside" and focus on the transactions.
-
-### 2.3 How the \$40,000 deposit was used
-
-Pre-operative costs paid by National out of the deposit (from the case's third paragraph):
-
-| Item | Amount (\$) |
+| Use of deposit | \$ |
 |---|---|
-| Item 1 (possibly uniforms) ⚠️ | 4,130 |
-| Item 2 ⚠️ | 25,200 |
-| Item 3 (inferred as the residual) ⚠️ | 6,320 |
-| **Total pre-operative costs** | **35,650** |
-| Add: first month's lease fee, deducted from the deposit | 1,500 |
-| **Total used from the deposit** | **37,150** |
-| **Deposit still held by National** | **2,850** |
+| Oil and grease inventory | 6,320 ⚠ (heard as "six thousand six three two zero" / "six thousand three twenty") |
+| Uniforms (operating supplies) | 4,130 |
+| Equipment down payment | 25,200 |
+| **Subtotal deducted on 1 May** | **35,650** |
+| May lease payment (flat fee) | 1,500 |
+| **Total deducted** | **37,150** |
+| **Left as deposit with National** | **2,850** |
+| **Total** | **40,000** |
 
-The remaining deposit is worked out as:
-
-```math
-40{,}000 - (35{,}650 + 1{,}500) = 40{,}000 - 37{,}150 = 2{,}850
-```
-
-**Important point:** the first month's \$1,500 lease fee was **not paid in cash**. It was adjusted against (deducted from) the \$40,000 deposit. This matters later when the cash account is prepared.
-
-### 2.4 Effect of each opening transaction on the accounting equation
-
-| # | Transaction | Assets | Liabilities | Equity |
-|---|---|---|---|---|
-| 1 | Owner invests \$40,000 | Cash +40,000 | — | Capital +40,000 |
-| 2 | \$40,000 deposited with National | Cash −40,000; Deposit with National +40,000 | — | — |
-| 3 | National spends \$35,650 on pre-operative items | Deposit −35,650; pre-operative assets/items +35,650 | — | — |
-| 4 | First month's lease (\$1,500) adjusted against deposit | Deposit −1,500; Prepaid lease +1,500 ⚠️ | — | — |
-| 5 | Additional capital of \$10,000 | Cash +10,000 | — | Capital +10,000 |
-| 6 | Furniture bought for cash | Cash −6,000; Furniture +6,000 | — | — |
-| 7 | Insurance premium paid in advance | Cash −1,200; Prepaid insurance +1,200 | — | — |
-| 8 | Equipment bought on credit ⚠️ | Equipment +49,000 | Loan / equipment payable +49,000 | — |
-
-**Prepaid insurance**
-
-- The premium has been paid, but no insurance service has been received yet.
-- It is therefore an **asset (prepaid expense)**, classified under current assets.
-
-**Operating supplies inventory**
-
-- This is inventory at the beginning and is classified as a current asset.
-- A figure of **600** was mentioned ⚠️. It is probably part of the \$35,650 pre-operative items.
-
-**Cash on 1 May**
+The instructor checked the arithmetic aloud:
 
 ```math
-\text{Cash} = 50{,}000 - 47{,}200 = 2{,}800
+6{,}320 + 4{,}130 + 25{,}200 = 35{,}650
 ```
-
-Here \$50,000 is the total capital brought in, and \$47,200 is the total paid out:
 
 ```math
-40{,}000 + 6{,}000 + 1{,}200 = 47{,}200
+40{,}000 - (35{,}650 + 1{,}500) = 2{,}850
 ```
 
-### 2.5 Opening balance sheet as on 1 May
+**Working: equipment loan**
 
-The lecturer asked the class to picture opening the shutter at 10:00 a.m. on 1 May and preparing the balance sheet at that moment.
+```math
+\text{Loan} = 75{,}000 - 25{,}200 = \$49{,}800
+```
 
-The reconstruction below is ⚠️ inferred. The lecturer's total sounded like "99,0…", and the figures below balance at \$99,000.
+```math
+\$830 \times 60 \text{ months} = \$49{,}800
+```
 
-| Liabilities & Owner's Equity | \$ | Assets | \$ |
+### 2.3 Opening balance sheet of the lube centre as at 1 May
+
+Picture it as drawn up at 10 a.m. on the first day, when the shutter opens.
+
+**Classification points from class:**
+- Fixed assets are written first, then current assets.
+- **Prepaid insurance premium** (\$1,200) is an **asset**, because it is paid in advance and no service has been used yet. The instructor compared it to a prepaid phone recharge: the money leaves your pocket at once, but the service is still to come.
+- **Prepaid lease rent** (\$1,500) is an asset. May's rent was paid on 1 May by deduction from the deposit.
+- The **deposit** with National is an asset, as in the Smoky Valley Café case from the previous class.
+- The **down payment does not appear separately**. It is already netted into the loan figure.
+- The first attempt at the total was \$2,800 short. The missing item was **cash**:
+
+```math
+\$10{,}000 - \$6{,}000 - \$1{,}200 = \$2{,}800 \text{ cash in hand}
+```
+
+- Cash in hand and cash at bank are treated as the same thing in this course. With debit cards they are effectively synonymous.
+
+**Opening balance sheet as at 1 May (\$)**
+
+| Liabilities and capital | \$ | Assets | \$ |
 |---|---|---|---|
-| Capital: initial | 40,000 | Equipment (on credit) ⚠️ | 49,000 |
-| Capital: additional | 10,000 | Furniture | 6,000 |
-| Loan / equipment payable ⚠️ | 49,000 | Pre-operative items paid via National (incl. supplies inventory) ⚠️ | 35,650 |
-| | | Prepaid lease (first month) ⚠️ | 1,500 |
-| | | Deposit remaining with National | 2,850 |
-| | | Prepaid insurance | 1,200 |
-| | | Cash | 2,800 |
-| **Total** | **99,000** | **Total** | **99,000** |
+| Capital: initial | 40,000 | **Fixed assets** | |
+| Capital: additional | 10,000 | Equipment | 75,000 |
+| **Total capital** | **50,000** | Furniture | 6,000 |
+| Equipment loan (75,000 − 25,200) | 49,800 | **Total fixed assets** | **81,000** |
+| | | **Current assets** | |
+| | | Inventory: oil and grease | 6,320 ⚠ |
+| | | Inventory: uniforms (operating supplies) | 4,130 |
+| | | Prepaid lease rent | 1,500 |
+| | | Prepaid insurance premium | 1,200 |
+| | | Deposit with National | 2,850 |
+| | | Cash in hand / at bank | 2,800 |
+| | | **Total current assets** | **18,800** |
+| **Total** | **99,800** | **Total** | **99,800** |
 
-**Common mistake raised in class.** A student's total came out short. Remember that the \$10,000 additional capital was used only for:
+Both sides agree at \$99,800. The class heard the total as "99" thousand.
 
-- \$6,000 furniture;
-- \$1,200 insurance;
+### 2.4 Three months of operations: data from page 2 of the case
 
-which leaves **\$2,800 cash**. That cash must still appear on the balance sheet.
+**Operations:**
+- Equipment life is 5 years, which is used for annual depreciation.
+- May–July: **2,340 cars serviced**.
+- Knight also rents out spare space as **overnight parking**, which is a second revenue source.
+- On 31 July, Knight wants to assess how well he has done.
 
-### 2.6 Second part of the case: operations, 1 May – 31 July
+**Four information points in the case:**
+- **Point 1: bank receipts.** \$108,600 in total. Of this, \$3,300 is parking and \$105,300 is service revenue.
+- **Point 2: bank payments.** The cash expenses.
+- **Point 3: accrual adjustments.**
+  - Items **supposed to be paid but not paid** are called **outstanding** or payable.
+  - Items **supposed to be received but not received** are called receivable or due.
+- **Point 4 and last paragraph.** Closing inventory and other details.
 
-Knight wants to know how well he has done over the first three months, so a profit and loss statement is needed. The case gives:
+### 2.5 Cash basis of accounting: the cash account (1 May – 31 July)
 
-1. **Bank records of receipts.** Total operating receipts, of which **\$3,300** was from **parking** and the rest from **service**.
-2. **Bank records of expenses paid.** Cash and bank are treated as the same thing.
-3. **Adjustments for the accrual basis.** Amounts due but not yet paid, and amounts earned but not yet received.
-4. **Inventory values** and other details in the final paragraphs.
+**The "lalaji's cash box" idea:**
+- A shopkeeper puts money into the box when he receives it and takes money out when he pays.
+- He does **not care which period** the money relates to (past, current or next).
+- The cash account is simply **inflows (receipts) on the left and outflows (payments) on the right**.
 
-### 2.7 Cash basis of accounting: the cash box analogy
+**Points made while building it:**
+- **Start-up capital goes through the cash box.** The \$40,000 came in and went straight out to National. Cash is needed before any sale, because you must buy before you can sell.
+- **Cash position on 1 May** (if you stop there): \$50,000 − \$47,200 = \$2,800, matching the opening balance sheet.
+- **Lease payments: \$26,400.**
+  - Per-car fee: 2,340 × \$10 = \$23,400.
+  - Flat fee: \$1,500 × **2** months (June and July) = \$3,000.
+  - May's \$1,500 was **not paid from the cash box**. It was deducted from the deposit.
+- **Equipment loan instalments: \$2,490** (830 × 3).
+  - Paid at the end of each month: 31 May, 30 June and 31 July.
+  - ⚠ Heard as "2496"; 830 × 3 = 2,490.
+- **Drawings: \$4,500.** The owner has a family to run, so he withdraws cash.
+- **\$400 cheque in the office desk.** This is parking fees for August, received in advance. It counts as cash because "a cheque is as good as cash" (bouncing a cheque is a criminal offence).
+- **Point 3 is ignored in the cash account.** Accrual adjustments do not affect the cash box.
+- **Inventory is not in the cash box.** It sits in the warehouse.
+- **"Can we spend more than we have?" No.** Even a loan is money coming in first.
+  - So the **receipts side must always be heavier** than the payments side.
+  - The difference is the **balancing figure, the closing cash in hand**. You only know this figure once you prepare the account.
 
-**Cash basis**
-
-Revenue and expenses are recorded only when cash is actually received or paid. The question of which period the cash relates to is ignored.
-
-**Cash box analogy**
-
-- A shopkeeper sits at the counter with a cash box.
-- Money received goes in, and money paid comes out.
-- He does not care which period the money relates to.
-- This is purely a record of **cash inflows and outflows**.
-
-**Format of the cash account (for a particular period)**
-
-| Side | Contents |
-|---|---|
-| Left (receipts / debit) | All inflows |
-| Right (payments / credit) | All outflows |
-
-**Rules stressed in class**
-
-- **You cannot spend more than you have.** The receipts side must always be at least as large as the payments side.
-  - A loan does not break this rule, because a loan is itself an inflow.
-  - A post-dated cheque is not cash now.
-- **Balancing figure.** The difference between the two sides is entered on the payments side as **"Cash in hand c/d"** (closing balance).
-
-```math
-\text{Closing cash} = \text{Total receipts} - \text{Total payments}
-```
-
-- **Why balance the account at all?** Without preparing and balancing it, you do not know how much cash should be in the box on 31 July.
-
-**What is excluded from the cash account**
-
-- **Accrual adjustments** (case point 3), such as amounts due but not paid. These are not cash flows.
-- **A \$400 cheque** received for parking rent but **not yet deposited** in the bank.
-  - It is not certain to be realised, since a cheque may bounce. (A bounced cheque can even land the issuer in jail.)
-  - So it is not treated as cash yet.
-- **About \$200 in Knight's personal possession** (at his house). This is not in the business cash box.
-  - This follows the **business entity concept**: the business is treated as separate from its owner.
-
-### 2.8 Cash account of Frank Knight, 1 May – 31 July
-
-Many individual figures were garbled. The lecturer's **stated totals** are the receipts total of **\$159,000** and the closing cash of **\$27,320**.
+**Cash account for the period 1 May to 31 July (\$)**
 
 | Receipts | \$ | Payments | \$ |
 |---|---|---|---|
 | Initial capital | 40,000 | Deposit to National | 40,000 |
-| Additional capital | 10,000 | Furniture purchased | 6,000 |
-| Service revenue ⚠️ | 105,700 | Insurance premium paid | 1,200 |
-| Parking revenue | 3,300 | Oil & grease purchases ⚠️ | 8,230 |
-| | | Employee payments ⚠️ ("five-sixteen…") | unclear |
-| | | Utilities | 1,300 |
-| | | Miscellaneous / maintenance expenses ⚠️ | 6,600 |
-| | | Lease payments (2 months × \$1,500 + per-unit charge ⚠️ 2,340) | ⚠️ 5,340 |
-| | | Equipment loan instalments ⚠️ (paid at month-ends) | ⚠️ "2,490"-related |
-| | | Drawings by owner | 4,500 |
-| | | **Cash in hand c/d, 31 July (balancing figure)** | **27,320** |
+| Additional capital | 10,000 | Purchase of furniture | 6,000 |
+| Service revenue (cash) | 105,300 | Insurance premium paid | 1,200 |
+| Parking revenue (cash) | 3,300 | Purchase of oil and grease | 8,230 |
+| Parking fee received in advance for August (cheque) | 400 | Payroll | 34,560 |
+| | | Utilities | 1,700 ⚠ |
+| | | Miscellaneous expenses | 6,600 |
+| | | Lease payment (23,400 + 3,000) | 26,400 |
+| | | Equipment loan instalments (830 × 3) | 2,490 ⚠ |
+| | | Drawings (cash) | 4,500 |
+| | | **Total payments** | **131,680** |
+| | | Cash in hand, 31 July (balancing figure) | 27,320 |
 | **Total** | **159,000** | **Total** | **159,000** |
 
-**Notes on the cash account**
+**Notes on the figures:**
+- The receipts total of \$159,000 ("159 triple zero") and closing cash of \$27,320 were both stated in class, and the table adds up.
+- ⚠ Utilities paid was heard as "seventy hundred" on the phone and "1,300" on Zoom. \$1,700 is used because the instructor later said the utilities expense was "1700 plus" the outstanding amount. See the note after the closing balance sheet.
+- Opening cash is nil, because the account starts when the business is formed.
 
-- **Operating receipts.** The lecturer said "108,000", but a \$159,000 total implies \$109,000. The \$105,700 / \$3,300 split is ⚠️ inferred.
-- **Total payments** are implied as:
+*Cash-flow-statement format (operating / investing / financing sections) was not taught in this session, so it is not reproduced here.*
+
+### 2.6 Accrual basis: the income statement for May–July
+
+The part of the lecture between the cash account and the start of revenue is missing. The notes resume with revenue.
+
+**Revenue points:**
+- **Receivables.** \$730 is **due from a local market customer** for services, and \$340 is **due from overnight parking**.
+- **Services to the owner's family and friends (\$450 retail value).** The business and the owner are **separate entities**.
+  - Grocery example: if the owner takes a packet of detergent home, the business treats it as a sale to a customer.
+  - So the \$450 is **service revenue**. It is also a **withdrawal in kind** (see 2.8).
+
+**Expense points:**
+- **Oil and grease: use COGS, not purchases.** Writing the purchases figure as the expense would **violate the matching concept**.
 
 ```math
-159{,}000 - 27{,}320 = 131{,}680
+\text{COGS} = \text{Opening stock} + \text{Purchases} - \text{Closing stock}
 ```
 
-- **Lease payments.** Only **two** monthly \$1,500 payments appear in cash. The first month's \$1,500 was taken from the \$40,000 deposit.
-- **Drawings** are cash taken out by the owner for personal or family needs. They reduce owner's equity and are **not a business expense**.
-- **Equipment instalments.** The lecturer linked the payment dates to 31 May, 30 June and 31 July (paid at the end of each month).
+```math
+6{,}320 + 8{,}230 - 5{,}290 = \$9{,}260
+```
 
-**Interpretation.** If you opened the cash box on 31 July, you should find **\$27,320**.
+  - ⚠ Closing stock of \$5,290 and COGS of \$9,260 were heard as "five two nine zero … nine two six zero" and "5 to 90".
+  - A student asked why the \$6,320 taken from the deposit is included. It is **opening inventory**, bought before the period and used during it.
+  - The instructor also told a humorous "island" anecdote about people who always say "I knew it", as a reminder that COGS was taught the day before.
+- **Lease expense versus lease paid.** Expense is what relates to these 3 months, not what was paid in cash:
 
-### 2.9 Where the session was heading (recording cut off)
+```math
+23{,}400 + 1{,}500 \times 3 = \$27{,}900
+```
 
-- The cash basis is prepared first to show its limitations.
-- Next step: an **accrual-basis profit and loss statement** for May–July, using:
-  - the adjustments in point 3;
-  - depreciation on equipment and furniture, using the useful life;
-  - expiry of the prepaid insurance;
-  - closing inventory.
-- After that, a closing balance sheet.
+  This is the \$26,400 paid in cash plus the \$1,500 deducted from the deposit.
+- **Loan instalment (EMI) is not an expense.** It is a **reduction of liability**.
+  - Normally an EMI has two parts. The **interest** part is an expense. The **principal** part reduces the liability.
+  - This loan is interest-free, so the whole \$830 reduces the liability.
+  - Taking a loan creates a liability, not income. The instructor joked that only "exceptional people" call a loan income.
+- **Drawings are not an expense.** They are a **reduction of capital** (the reverse of introducing capital).
+- **Depreciation (straight line), charged for 3 months under the matching concept:**
+
+```math
+\text{Depreciation for the period} = \frac{\text{Cost}}{\text{Useful life (years)}} \times \frac{\text{months used}}{12}
+```
+
+```math
+\text{Furniture: } \frac{6{,}000}{10} \times \frac{3}{12} = 600 \times \frac{3}{12} = \$150
+```
+
+```math
+\text{Equipment: } \frac{75{,}000}{5} \times \frac{3}{12} = 15{,}000 \times \frac{3}{12} = \$3{,}750
+```
+
+- **Insurance expense.** \$300 of the \$1,200 prepaid is used, since 3 months of cover have been consumed. This implies a 12-month policy.
+- **Uniforms (operating supplies).** The case says nothing about them, so the class **assumed they were fully used up**:
+
+```math
+\text{Uniforms used} = 4{,}130 + 0 - 0 = \$4{,}130
+```
+
+**Income statement (accrual basis) for the period 1 May to 31 July (\$)**
+
+| Particulars | \$ | \$ |
+|---|---|---|
+| **Revenue** | | |
+| Service revenue received in cash | 105,300 | |
+| Service revenue due from local market customer | 730 | |
+| Services to owner's family and friends | 450 | |
+| **Total service revenue** | | **106,480** |
+| Parking revenue received in cash | 3,300 | |
+| Parking revenue due | 340 | |
+| **Total parking revenue** | | **3,640** |
+| **Total revenue** | | **110,120** |
+| **Expenses** | | |
+| Oil and grease used (6,320 + 8,230 − 5,290) | 9,260 ⚠ | |
+| Payroll (34,560 paid + 2,100 outstanding) | 36,660 | |
+| Utilities (1,700 paid + 350 outstanding) | 2,050 | |
+| Miscellaneous | 6,600 | |
+| Lease (23,400 + 1,500 × 3) | 27,900 | |
+| Depreciation on furniture | 150 | |
+| Depreciation on equipment | 3,750 | |
+| Insurance | 300 | |
+| Uniforms / operating supplies used | 4,130 | |
+| **Total expenses** | | **90,800** |
+| **Net profit** | | **19,320** |
+
+**Checks:**
+- The expenses add to \$90,800 and the profit to \$19,320. Both match what was said in class ("9800" was a garble of 90,800; profit was "19,320").
+- The utilities expense of \$2,050 was stated directly. It is \$1,700 paid plus \$350 outstanding.
+
+### 2.7 A perishables question: losses
+
+A student asked how waste or expired stock in a grocery store is handled.
+
+- Expired or perished stock (for example, rats eating 10% of the warehouse stock) is a **loss**.
+- Losses go in the income statement under **expenses plus losses**. This applies even to extraordinary or unanticipated losses.
+- On the last day, inventory is **physically counted**. Perished items are eliminated, so closing inventory is automatically lower. **Do not** deduct the loss again from inventory separately.
+
+### 2.8 Closing balance sheet as at 31 July
+
+**How each item was worked out:**
+- **Furniture and equipment** are shown at cost less depreciation for the period.
+- **Prepaid insurance.** \$300 of the \$1,200 has become an expense, leaving \$900 as an asset.
+- **Uniforms = 0**, following the "fully used" assumption.
+- **Prepaid lease = 0 on 31 July.** The rent paid at the start of July became an expense by month-end.
+  - Had the balance sheet been drawn up on **1 August**, August's rent would appear as prepaid. This is why **dates matter**.
+- **Deposit with National.** The case is silent, so it is assumed unchanged at \$2,850.
+- **Cash.** \$27,320, taken from the cash account.
+- **Capital.** Profit is added to capital (C + P). Drawings are deducted.
+  - Cash drawings: \$4,500.
+  - **Drawings in kind**: the \$450 of services to family and friends.
+  - An owner can withdraw **in cash or in kind** (goods or services). Either way it reduces capital. Likewise, bringing in furniture from home would be capital introduced in kind.
+- **Loan.** The three instalments of \$2,490 reduce the loan.
+- **Outstanding items** (payroll, utilities) are liabilities of this period. **Receivables** are assets.
+- **The \$400 received for August** is a liability called **pre-received** (received in advance), because it is next period's money being held now.
+
+**Capital working:**
+
+```math
+50{,}000 + 19{,}320 = 69{,}320
+```
+
+```math
+69{,}320 - 4{,}500 - 450 = \$64{,}370
+```
+
+The class figures for capital were garbled ("648 … 647"). The working above is the arithmetic of the stated figures.
+
+**Loan working:**
+
+```math
+49{,}800 - 830 \times 3 = 49{,}800 - 2{,}490 = \$47{,}310
+```
+
+**Closing balance sheet as at 31 July (\$)**
+
+| Liabilities and capital | \$ | \$ | Assets | \$ | \$ |
+|---|---|---|---|---|---|
+| Capital (40,000 + 10,000) | 50,000 | | **Fixed assets** | | |
+| Add: net profit | 19,320 | | Furniture | 6,000 | |
+| | 69,320 | | Less: depreciation | 150 | 5,850 |
+| Less: cash drawings | 4,500 | | Equipment | 75,000 | |
+| Less: services withdrawn (in kind) | 450 | | Less: depreciation | 3,750 | 71,250 |
+| **Closing capital** | | **64,370** | **Current assets** | | |
+| Equipment loan | 49,800 | | Prepaid insurance (1,200 − 300) | | 900 |
+| Less: repayments (830 × 3) | 2,490 | 47,310 | Inventory: oil and grease | | 5,290 ⚠ |
+| Payroll payable (outstanding) | | 2,100 | Inventory: uniforms | | 0 |
+| Utilities payable (outstanding) | | 350 | Prepaid lease | | 0 |
+| Parking fees pre-received (August) | | 400 | Deposit with National | | 2,850 |
+| | | | Cash in hand | | 27,320 |
+| | | | Receivable: service revenue (local market) | | 730 |
+| | | | Receivable: parking revenue | | 340 |
+| **Total** | | **114,530** | **Total** | | **114,530** |
+
+**Does it add up?**
+- The **assets side adds to \$114,530**, the total stated in class ("one one four five three zero … both sides").
+- The **liabilities and capital side, including utilities payable of \$350, also adds to \$114,530**, so both sides agree. Utilities payable is the \$2,050 expense less the \$1,700 paid.
+- ⚠ Utilities paid (\$1,700), utilities payable (\$350) and the closing oil-and-grease stock (\$5,290) were heard unclearly. These are the values with which all the totals agree.
+
+**Alternative uniform assumption (shown in class).** The class checked what happens if only \$2,130 of uniforms were used, leaving \$2,000 in stock:
+- Uniform expense becomes \$2,130 and **profit rises by \$2,000** to \$21,320.
+- Uniform inventory of \$2,000 appears on the assets side, and capital rises by \$2,000 through profit.
+- **Both sides rise by \$2,000 and still balance.** Any reasonable assumption works as long as it is posted consistently.
+
+### 2.9 Transaction effects on the accounting equation
+
+No formal journal entries were written in class. The table below shows how each transaction discussed affects **assets (A)**, **liabilities (L)** and **equity / capital (E)**. Figures are in \$.
+
+| # | Transaction | Assets | Liabilities | Equity |
+|---|---|---|---|---|
+| 1 | Owner brings initial capital | Cash +40,000 | – | Capital +40,000 |
+| 2 | Deposit paid to National | Cash −40,000; Deposit +40,000 | – | – |
+| 3 | Additional capital | Cash +10,000 | – | Capital +10,000 |
+| 4 | Furniture bought | Furniture +6,000; Cash −6,000 | – | – |
+| 5 | Insurance paid in advance | Prepaid insurance +1,200; Cash −1,200 | – | – |
+| 6 | Equipment bought; down payment taken from deposit | Equipment +75,000; Deposit −25,200 | Loan +49,800 | – |
+| 7 | Oil and grease and uniforms taken from deposit | Inventory +10,450; Deposit −10,450 | – | – |
+| 8 | May lease taken from deposit | Prepaid lease +1,500; Deposit −1,500 | – | – |
+| 9 | Cash service revenue | Cash +105,300 | – | +105,300 (revenue) |
+| 10 | Service revenue due | Receivable +730 | – | +730 (revenue) |
+| 11 | Services to owner's family | – | – | +450 revenue, −450 drawings (net 0) |
+| 12 | Parking revenue received / due | Cash +3,300; Receivable +340 | – | +3,640 (revenue) |
+| 13 | August parking received in advance | Cash +400 | Pre-received +400 | – |
+| 14 | Oil and grease purchased | Inventory +8,230; Cash −8,230 | – | – |
+| 15 | Oil and grease used | Inventory −9,260 | – | −9,260 (expense) |
+| 16 | Payroll paid / outstanding | Cash −34,560 | Payroll payable +2,100 | −36,660 (expense) |
+| 17 | Utilities paid / outstanding | Cash −1,700 ⚠ | Utilities payable +350 | −2,050 (expense) |
+| 18 | Miscellaneous expenses paid | Cash −6,600 | – | −6,600 |
+| 19 | Lease paid (June, July flat fee plus per-car fee) | Cash −26,400 | – | −26,400 (expense) |
+| 20 | May prepaid lease used up | Prepaid lease −1,500 | – | −1,500 (expense) |
+| 21 | Loan instalments | Cash −2,490 | Loan −2,490 | – |
+| 22 | Cash drawings | Cash −4,500 | – | −4,500 |
+| 23 | Depreciation | Furniture −150; Equipment −3,750 | – | −3,900 (expense) |
+| 24 | Insurance used | Prepaid insurance −300 | – | −300 (expense) |
+| 25 | Uniforms used | Inventory −4,130 | – | −4,130 (expense) |
+
+**Ratios:** none were taught in this session.
+
+### 2.10 Linking the two statements
+
+- **Profit from the income statement flows into capital** on the balance sheet.
+- **Accrual adjustments have a double effect.** Prepaid, outstanding and pre-received items appear **both** in the income statement and on the balance sheet.
+- Every other item appears in **only one** statement:
+  - assets, liabilities and capital go on the balance sheet;
+  - income and expenses go in the income statement.
 
 ---
 
-## 3. Points flagged as important
+## 3. Definitions used in the session
 
-- **Dates matter.** Repeated from the previous class. Treat gestation-period (April) transactions as occurring on the opening date (1 May).
-- **Retained earnings belong in owner's equity, not debt.** Know the cheque illustration that justifies this.
-- **Owner's capital is never repaid** while the business runs. Payouts are a return on capital, not repayment of it.
-- **Lease adjustment trap.** The first month's lease was adjusted against the deposit, so only two lease payments appear in cash.
-- **Balancing figure.** Cash in hand is the balancing figure, and receipts must always be at least payments.
-- **Exclusions from the cash account:**
-  - non-cash adjustments (accruals);
-  - undeposited or uncertain cheques;
-  - the owner's personal cash.
-- **Prepaid insurance** is a current asset, not an expense, until the service is used.
-- **Case language.** Don't get stuck on the textbook wording; focus on the transactions.
+| Term | Meaning as used in class |
+|---|---|
+| **Capital** | Money or assets the owner puts into the business. It is a loan from the owner that is never repaid while the business runs. |
+| **Reserves and surplus / retained earnings** | Undistributed profit kept in the business. It is treated as part of capital, as the owner's money given indirectly. |
+| **Drawings (withdrawal)** | Money or goods/services the owner takes out of the business, in cash or in kind. It reduces capital. |
+| **Cash basis** | Records only cash (and cheque) inflows and outflows, whatever period they relate to. |
+| **Accrual basis** | Records income and expenses in the period they relate to, whether or not cash has moved. |
+| **Matching concept** | Expenses are charged in the same period as the benefit or revenue they produce. Examples are 3 months' depreciation and COGS instead of purchases. |
+| **Outstanding (payable)** | An expense of this period that was due but not yet paid. It is a liability. |
+| **Receivable (due)** | Income of this period that was due but not yet received. It is an asset. |
+| **Prepaid** | Paid in advance for a service not yet received. It is an asset. |
+| **Pre-received (received in advance)** | Money received now for a future period's service. It is a liability. |
+| **COGS** | Cost of goods used or sold: opening stock + purchases − closing stock. |
+| **Depreciation** | Cost of a fixed asset spread over its useful life. It is charged straight-line here. |
+| **EMI** | Equated monthly instalment. The interest part is an expense; the principal part reduces the liability. |
+| **Gestation period** | The set-up time before a business opens, used to assemble its resources. |
+| **Franchisor / franchisee** | The brand owner (National) and the operator who pays fees to use the brand (Knight's lube centre). |
 
-No specific exam or assignment instructions were audible in this recording.
+**Accounting standards:** none were named in this session.
+
+---
+
+## 4. Points flagged as important
+
+- No exam or assignment was explicitly mentioned in the recoverable parts of the recording.
+- Points the instructor stressed:
+  - **Dates are very important.** For example, prepaid lease is nil on 31 July but would be \$1,500 on 1 August.
+  - **Use the expense for the period, not the cash paid.** The clearest examples are the lease (\$27,900 versus \$26,400) and oil and grease (COGS versus purchases).
+  - **Loan repayments and drawings are never expenses.**
+  - **Accrual adjustments appear in both statements.**
+  - **State your assumptions.** For example, uniforms fully used and deposit unchanged. Any consistent assumption still balances.
+  - **The course objective is analysis.** A manager does not prepare the books but must understand where each figure comes from.
+- **Gaps to fill from the case handout or a classmate's notes:**
+  - the start of the first class;
+  - the move from the cash account to the income statement.
 
 <!-- nav -->
 ← [Session 3-4 (2026-12-17)](DSM-204-3-4_2026-12-17_Pradip-Banerjee.md) · [All lectures](./) · [Session 7-8 (2026-12-22)](DSM-204-7-8_2026-12-22_Pradip-Banerjee.md) →

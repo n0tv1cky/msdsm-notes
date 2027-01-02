@@ -190,13 +190,13 @@ Decisions are made at several levels:
 
 ### 2.10 Worked Example: Anomalies in a Single Combined Table
 
-The design under discussion stores instructor **and** department information in one table. In the textbook this table is called `in_dep`. ⚠️ Only Kim's row and the department/building/budget values mentioned in class are certain; Kim's salary of 80000 is taken from the standard textbook table.
+The design under discussion stores instructor **and** department information in one table. In the textbook this table is called `in_dep`. ⚠️ Only Kim's row and the department/building values mentioned in class are certain. Kim's salary of 80000 is taken from the standard textbook table. The Elec. Eng. budget was stated only as "85"; the full figure is not clear in the recording.
 
 **InstDept**(<u>ID</u>, Name, Salary, DeptName, Building, Budget), with primary key **ID**.
 
 | ID | Name | Salary | DeptName | Building | Budget |
 |---|---|---|---|---|---|
-| 98345 | Kim | 80000 ⚠️ | Elec. Eng. | Taylor | 85000 |
+| 98345 | Kim | 80000 ⚠️ | Elec. Eng. | Taylor | 85 ⚠️ |
 | … | … | … | Comp. Sci. | Taylor | … |
 | … | … | … | Comp. Sci. | Taylor | … |
 
@@ -206,7 +206,7 @@ The design under discussion stores instructor **and** department information in 
 
 **1. Deletion anomaly**
 - Kim (ID 98345) leaves the organisation. Because ID is the primary key, Kim's whole row must be deleted.
-- This **also deletes the Electrical Engineering department's building (Taylor) and budget (85000)**, even though the department still exists and new staff may join it later.
+- This **also deletes the Electrical Engineering department's building (Taylor) and budget (stated as "85" ⚠️; full figure not clear in the recording)**, even though the department still exists and new staff may join it later.
 - A side question was whether Kim's record should be kept for history. The answer was that historical records can be moved to a separate **log/historical database** (see OLAP below). The operational table should stay small for fast day-to-day queries.
 
 **2. Insertion anomaly**
@@ -356,7 +356,7 @@ so as $`n`$ grows (from 100 to millions or billions), search time **increases**.
 | Orientation | **Subject-oriented** (e.g. loan default prediction) | **Application-oriented** (e.g. deposit, withdraw, fetch balance) |
 | Purpose | Decision making and analysis | Day-to-day operations (insert, delete, update) |
 | Size | Huge (TB to PB) | Relatively small |
-| Users | Managing directors, managers, analysts | Clerks, bank staff, customers |
+| Users | Managing directors, managers | Bank managers, clerks |
 | Access | Mostly **read** | **Read and write** |
 
 **Classification exercises from class:**
@@ -370,7 +370,7 @@ so as $`n`$ grows (from 100 to millions or billions), search time **increases**.
 |---|---|
 | 1950s–1960s | **Magnetic tapes**: data accessed **sequentially** (like cassettes, where you fast-forward through songs 1→10) |
 | Late 1960s | **Hard disks**: **direct access** to data |
-| ~1970 | **E. F. Codd** (the "father of (relational) databases", **Turing Award** winner) proposes the **relational model**. IBM later builds commercial systems on it (System R, leading to **SQL**). |
+| ~1970 | **E. F. Codd** (the "father of (relational) databases", **Turing Award** winner) proposes the **relational model**. IBM later designed commercial systems based on this concept. |
 | 1980s ⚠️ | **SQL becomes the industry standard**. The transcript says "1960s", which is a likely ASR or slip error. |
 | 1990s | **Data mining**, large decision-support systems, and the Web ⚠️ |
 | 2000s | **Database automation**; later, giant-scale/big-data stores at **Google, Facebook, Microsoft** (NoSQL ⚠️) |

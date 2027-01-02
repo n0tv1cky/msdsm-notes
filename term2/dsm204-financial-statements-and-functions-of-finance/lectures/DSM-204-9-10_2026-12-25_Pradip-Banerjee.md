@@ -10,61 +10,72 @@ faculty: Pradip Banerjee
 ← [Session 7-8 (2026-12-22)](DSM-204-7-8_2026-12-22_Pradip-Banerjee.md) · [All lectures](./) · (latest lecture) →
 <!-- /nav -->
 
-# DSM-204 — Session 9–10: Inventory Valuation, Corporate Actions on Equity, and an Introduction to the Cash Flow Statement
+# DSM-204 — Session 9–10: Inventory Valuation, Equity-Section Corporate Actions, and an Introduction to the Cash Flow Statement
 
-**Instructor:** Pradip Banerjee
+**Instructor:** Pradip Banerjee  
 **Course:** DSM-204, Understanding Financial Statements and Functions of Finance
 
-> **Notes on the transcript.** The audio contained many speech-to-text errors and some Hindi/Hinglish passages. Every figure that had to be reconstructed is marked **⚠ inferred**. The amounts are Indian rupees (₹), usually in crore. Where the transcript shows "\$", it is a transcription error for ₹.
+> **Reading notes:** All amounts are in Indian rupees (₹). "Crore" means $`10^{7}`$ and "lakh" means $`10^{5}`$. The recording has many speech-to-text errors and some Hindi/Hinglish speech. Wherever a figure had to be worked out from garbled audio, it is marked **⚠ inferred**.
 
 ---
 
 ## 1. Overview
 
-This session finished the module on **accounting policy choices that let managers inflate or deflate reported profit**. The fourth and last policy issue was **inventory valuation**, comparing FIFO, LIFO and weighted average using a numerical example. The session also covered how the choice of method affects COGS, profit and tax, and why LIFO is prohibited in India.
+This session finished the module on **accounting policy choices that let managers inflate or deflate reported profit**. The last of the four policy issues was **inventory valuation** (FIFO, LIFO and weighted average). A numerical example showed how the choice changes the value of closing stock, then COGS, then profit, and finally tax. The instructor explained why LIFO is prohibited in India but allowed in the US.
 
-The class then moved to **managerial or corporate actions and their effect on the equity section of the balance sheet**. This part started with the agency problem. It then followed one company through:
+The session then moved to **management (corporate) actions and their effect on the equity section of the balance sheet**. It began with the agency problem and the idea of authorised versus issued capital. A running example then traced the equity section through:
 
-- authorised capital
-- an IPO at a premium
-- retained earnings
-- a 1:1 bonus issue
-- a share buyback
-- a stock split
-- a 1:1 rights issue
+- an initial share issue at a premium,
+- accumulation of retained earnings,
+- a 1:1 bonus issue,
+- a share buyback,
+- a 1:10 stock split, and
+- a 1:1 rights issue.
 
-The instructor explained why companies take each action and which actions are only "cosmetic".
+Along the way it covered why firms do buybacks, splits and bonuses, the concept of "cosmetic events", and market capitalisation.
 
-The session ended with an **introduction to the Cash Flow Statement**. This covered its three sections (operating, investing and financing), examples of each, and the four adjustments used in the indirect method. These adjustments will be explained and practised numerically next class.
+Finally, the instructor introduced the **cash flow statement**:
 
----
+- its three sections (operating, investing, financing), with examples of each, and
+- the four adjustments used under the **indirect method** to turn net profit into cash flow from operations.
 
-## 2. Topics Covered (in teaching order)
-
-### 2.0 Recap: the four policy issues that change reported profit
-
-The previous classes covered three management policy choices. Each one involves subjective judgement and can raise or lower reported profit.
-
-1. **Depreciation.** A higher or lower depreciation charge lowers or raises profit.
-2. **Revenue recognition.** The decision on when and how much revenue to recognise directly affects profit.
-3. **Provision for bad and doubtful debts.** The provision is a subjective estimate. For example, providing 5% versus 0.2% of debtors changes profit.
-4. **Inventory valuation.** This was today's topic. It works through Cost of Goods Sold (COGS).
+Full worked numericals on cash flow statements are promised for the next class.
 
 ---
 
-### 2.1 Inventory valuation
+## 2. Topics Covered, in Order
 
-**Tumbler analogy.** Picture inventory poured into a tumbler.
-- Taking units from the **top**, which are the most recent, is **LIFO**: *Last In, First Out*.
-- Taking units from the **bottom outlet**, which are the oldest, is **FIFO**: *First In, First Out*.
+### 2.1 Recap: the four "policy issues" (managerial accounting choices)
 
-**Key point: this is about valuation, not physical movement.** The topic is what value is placed on the closing stock. How goods actually move in the warehouse belongs to inventory management, which is a different subject.
+Each of these is a subjective choice that can inflate or deflate reported profit:
 
-**Methods permitted in India:** FIFO and weighted average. LIFO is not permitted (see 2.1.4).
+1. **Depreciation.** Higher depreciation gives lower profit, and vice versa.
+2. **Revenue recognition.** When and how much revenue is recognised directly affects profit.
+3. **Provision for bad and doubtful debts.** (The ASR writes "bed and down full day"; this is what was meant.) The example from last class was a provision of 5% versus 0.2%: a different provision rate gives a different profit.
+4. **Inventory valuation.** This is today's topic.
 
-#### 2.1.1 Worked example: inflationary economy
+### 2.2 Inventory valuation: FIFO, LIFO and weighted average
 
-Prices rise each quarter. The firm buys 100 units every quarter.
+**The tumbler analogy.** Think of inventory poured into a tumbler.
+
+- **LIFO (Last In, First Out):** take inventory out from the top, so the latest purchases leave first.
+- **FIFO (First In, First Out):** take inventory out from the bottom outlet, so the earliest purchases leave first.
+
+**Key point stressed by the instructor:** the concern is **valuation**, not the physical movement of goods. Physical movement belongs to inventory management. Here the question is only what value is assigned to closing stock.
+
+**Definitions**
+
+| Term | Meaning |
+|---|---|
+| **FIFO** | Goods bought first are assumed sold first. Closing stock is therefore valued at the **most recent** purchase prices. |
+| **LIFO** | Goods bought last are assumed sold first. Closing stock is therefore valued at the **oldest** purchase prices. |
+| **Weighted average** | Closing stock is valued at the average cost per unit of all purchases. |
+| **Closing stock (closing inventory)** | Units physically found in the warehouse at year end, valued by one of the methods above. |
+| **COGS (cost of goods sold)** | Cost of the goods actually sold during the period. |
+
+#### Worked example: an inflationary economy
+
+In an inflationary economy prices rise every quarter. The firm buys **100 units every quarter**.
 
 | Quarter | Units purchased | Price per unit (₹) | Purchase value (₹) |
 |---|---|---|---|
@@ -72,463 +83,555 @@ Prices rise each quarter. The firm buys 100 units every quarter.
 | Q2 | 100 | 105 | 10,500 |
 | Q3 | 100 | 110 | 11,000 |
 | Q4 | 100 | 115 | 11,500 |
-| **Total** | **400** | — | **43,000** |
+| **Total** | **400** | | **43,000** |
 
-A physical count at year end finds **closing stock of 50 units**. (The transcript once says "500 units"; the instructor clearly meant 50.)
+*Check:* $`10{,}000 + 10{,}500 + 11{,}000 + 11{,}500 = 43{,}000`$ ✔
 
-**Valuation of the 50 units of closing stock**
+**Closing stock found at year end: 50 units.** At one point the ASR says "500 units", but the instructor clearly uses 50.
 
-| Method | Which units are assumed left over | Calculation | Closing stock (₹) |
-|---|---|---|---|
-| FIFO | The latest purchases (Q4 @ ₹115) | $`50 \times 115`$ | **5,750** ⚠ inferred (audio garbled as "575.5…", price heard as "150") |
-| LIFO | The earliest purchases (Q1 @ ₹100) | $`50 \times 100`$ | **5,000** (confirmed by a student) |
-| Weighted average | The average cost of all units | $`50 \times 107.50`$ | **5,375** |
+**Closing stock under each method**
 
-**Weighted average cost per unit:**
+FIFO values the remaining 50 units at the latest price, ₹115:
 
 ```math
-\text{Weighted average cost} = \frac{\text{Total cost of purchases}}{\text{Total units purchased}} = \frac{43{,}000}{400} = 107.50 \text{ (₹ per unit)}
+\text{Closing stock}_{\text{FIFO}} = 50 \times 115 = \text{₹}5{,}750
 ```
 
-The **weighted average result always lies between FIFO and LIFO**. FIFO and LIFO are the two extremes.
+⚠ The audio at this point is garbled ("150, 150 … 575.5.5.7.7…"). The Q4 price of ₹115 was stated clearly earlier, and "575…" matches 5,750.
 
-#### 2.1.2 Why the choice matters: the link to COGS and profit
+LIFO values the remaining 50 units at the oldest price, ₹100:
 
-For a pure trading business (for example, buying and selling garments with no other costs):
+```math
+\text{Closing stock}_{\text{LIFO}} = 50 \times 100 = \text{₹}5{,}000
+```
+
+The ASR says "I am a thousand" here. A student later confirms "we got 5,000".
+
+Weighted average first finds the average cost per unit:
+
+```math
+\text{Weighted average price} = \frac{\text{Total purchase value}}{\text{Total units}} = \frac{43{,}000}{400} = \text{₹}107.50 \text{ per unit}
+```
+
+```math
+\text{Closing stock}_{\text{WA}} = 50 \times 107.50 = \text{₹}5{,}375
+```
+
+**Summary of the three methods**
+
+| Method | Units | Rate (₹) | Closing stock (₹) |
+|---|---|---|---|
+| FIFO | 50 | 115.00 | 5,750 ⚠ inferred (see above) |
+| Weighted average | 50 | 107.50 | 5,375 |
+| LIFO | 50 | 100.00 | 5,000 |
+
+- In inflation, FIFO and LIFO sit at the **two extremes**.
+- Weighted average always lies **somewhere in between**.
+
+#### Why the choice matters: the link to profit and tax
+
+A student supplied the COGS formula:
 
 ```math
 \text{COGS} = \text{Opening stock} + \text{Purchases} - \text{Closing stock}
 ```
 
+For a **pure trading business** (for example, buying and selling garments with no other costs):
+
 ```math
 \text{Profit} = \text{Sales} - \text{COGS}
 ```
 
-Opening stock and purchases stay the same whichever method is used. Only closing stock changes. The chain of effects in a period of rising prices is:
+With opening stock and purchases held constant, the chain of effects in an inflationary economy is:
 
-| Method | Closing stock | COGS | Reported profit | Tax |
-|---|---|---|---|---|
-| LIFO | Lower (₹5,000) | Higher, because a smaller amount is deducted | Lower | Lower |
-| FIFO | Higher (₹5,750) | Lower | Higher | Higher |
-| Weighted average | In between (₹5,375) | In between | In between | Slightly lower than FIFO, but not by much |
-
-**Illustration (my extension; not calculated in class).** Assume opening stock is zero.
-
-| Method | COGS calculation | COGS (₹) |
+| | LIFO | FIFO |
 |---|---|---|
-| FIFO | $`43{,}000 - 5{,}750`$ | 37,250 |
-| Weighted average | $`43{,}000 - 5{,}375`$ | 37,625 |
-| LIFO | $`43{,}000 - 5{,}000`$ | 38,000 |
+| Closing stock | Lower (₹5,000) | Higher (₹5,750) |
+| COGS (a smaller or larger amount is deducted) | **Higher** | **Lower** |
+| Reported profit | **Lower** | **Higher** |
+| Income tax (based on profit) | **Lower** | **Higher** |
 
-With the same sales figure, profit under LIFO is ₹750 lower than under FIFO.
+The framework taught is:
 
-#### 2.1.3 The tax question raised by a student
+> inventory valuation → COGS → reported profit → reported tax
 
-A student asked whether a company using LIFO pays less tax over the years. The instructor answered **yes**. Under LIFO, estimated profit is lower, so estimated tax is lower. Over time, the government collects less tax.
+**Student question.** Does a company on LIFO pay less tax over the years?
 
-#### 2.1.4 Regulatory position
+**Answer.** Yes. Over time a LIFO company pays lower tax to the government.
 
-- **India:** LIFO is **prohibited** under the applicable accounting standard. Companies must use **FIFO or weighted average**.
-  - The instructor did not name the standard. It is **AS 2 / Ind AS 2, "Valuation of Inventories"**, which follows IAS 2 under IFRS. These standards say inventory is measured at the lower of cost and net realisable value, and they allow only FIFO or weighted-average cost formulas (or specific identification for items that are not interchangeable).
-  - The reason given in class was the **lower reported profit and lower taxable income** that LIFO produces.
-- **Most Indian companies use weighted average.**
-- **USA:** LIFO **is allowed** under US GAAP.
+#### Regulatory position (accounting standard)
 
-**Summary of the framework:** inventory valuation method → closing stock → COGS → reported profit → reported tax.
+- **In India, LIFO is prohibited** as a method of inventory valuation. The instructor said "as per our accounting standard" without giving the number.
+  - The relevant standards are **AS 2 / Ind AS 2, "Valuation of Inventories"**. These are the Indian accounting standards that prescribe how inventory is measured and which cost formulas may be used.
+  - Only **FIFO or weighted average** are allowed.
+  - IFRS (IAS 2) also prohibits LIFO.
+- **In the US, LIFO is allowed** (under US GAAP).
+- The instructor's stated reason for the prohibition was that LIFO gives lower reported profit and lower taxable income.
+- In India:
+  - FIFO gives higher reported profit and higher tax.
+  - Weighted average reduces profit and tax slightly compared with FIFO, but not to a significant extent.
+- **Most Indian companies use the weighted average method.**
 
 ---
 
-### 2.2 Corporate or managerial actions and the equity section
+### 2.3 Management actions and the equity section: background
 
-The focus now moves from *policy choices* to *management actions* that change the **capital (equity) section** of the balance sheet:
+#### Structure of a public limited company
+
+- Examples given: Reliance Industries, Tata Steel, Infosys.
+- These companies have thousands of shareholders spread "from Kashmir to Kanyakumari".
+- Anyone holding even one share is an **owner**.
+
+There are two problems:
+
+1. Owners are **geographically dispersed**. For example, the head office may be in Mumbai while owners live all over the country.
+2. Owners work in **different professions** and lack the skills to run the business.
+
+So the owners hire professional **top management**, paid by salary, to run the company on their behalf.
+
+#### Agency problem
+
+| Term | Meaning |
+|---|---|
+| **Principal** | The owners, i.e. the shareholders. |
+| **Agent** | The managers hired to run the company on the owners' behalf. |
+| **Agency problem / agency conflict** | The conflict between shareholders (principal) and managers (agent). Owners cannot monitor managers day to day, so managers may pursue their **own** wealth instead of the owners' wealth, taking actions that are not in the company's best interest. |
+
+- The manager's *expected* objective is to maximise profit, expand the company and create wealth for shareholders, who are the rightful owners of the profit.
+- The agency problem is described as the **heart of finance**. It will be covered in depth in the next course, *Financial Management*, taught by another professor.
+
+#### The balance sheet equation and the equity section
 
 ```math
 \text{Assets} = \text{Liabilities} + \text{Capital}
 ```
 
+In these notes:
+
 ```math
-\text{Total equity} = \text{Equity share capital} + \text{Reserves and surplus}
+\text{Capital (total equity)} = \text{Equity share capital} + \text{Reserves and surplus}
 ```
 
-#### 2.2.1 Background: how a public limited company works and the agency problem
+#### Authorised share capital
 
-- Large listed companies such as Reliance Industries, Tata Steel and Infosys have **thousands of shareholders spread across the country** ("from Kashmir to Kanyakumari"). They work in different professions.
-- Anyone holding even one share is an **owner**.
-- Two problems follow:
-  1. Owners are geographically scattered.
-  2. Owners usually lack the skills needed to run the business.
-- Owners therefore hire **professional top management** on salary to run the company for them.
+- **Authorised share capital** is the maximum number of shares the company is permitted to issue in future. In the example it is **30 crore equity shares**.
+- It is stated in the **Memorandum of Association / Articles of Association**, the company's constitutional documents.
+- It is **not shown in the balance sheet**. It is "just a number in the background".
+- Any **fresh issue** of shares (a new issue or a rights issue) comes out of the unused authorised capital, up to the 30-crore limit. A student asked this and the instructor confirmed it.
 
-**Definitions**
+---
 
-- **Principal:** the owners (shareholders).
-- **Agent:** the managers hired to act for the principals.
-- **Agency problem / agency conflict:** the conflict of interest between shareholders (principal) and managers (agent).
-  - Owners expect managers to maximise profit, expand the company and create shareholder wealth.
-  - Owners cannot monitor managers day to day. Managers may therefore act to maximise **their own** wealth instead of the owners'.
+### 2.4 Running example: the equity section through successive corporate actions
 
-The agency problem is "the heart of finance". It will be covered in detail in the next course, **Financial Management**.
+> **Note:** In class the instructor drew **only the equity (capital) side** of the balance sheet for this example. No asset side or liabilities were given. The tables below therefore show the equity section in full. Asset-side effects, mainly cash, are described in the journal-entry tables that follow each stage.
 
-#### 2.2.2 Authorised share capital
+#### Definitions for this section
 
-- **Definition:** the maximum number of shares a company is legally allowed to issue. It is set out in the **Memorandum of Association / Articles of Association**.
-- **Example:** authorised capital = **30 crore equity shares**.
-- The instructor said this does not appear on the face of the balance sheet; it sits "in the background". (In Indian practice, Schedule III of the Companies Act, 2013 requires authorised capital to be disclosed in the **notes** on share capital.)
-- **Any fresh issue of shares, including a rights issue, must stay within the authorised limit.** In this example that limit is 30 crore shares.
+| Term | Meaning |
+|---|---|
+| **Face value (par value)** | The nominal value per share printed on it. Here it is ₹10; older issues were usually ₹10, newer ones may be ₹5, ₹2 or ₹1. |
+| **Issue price** | The price at which the company actually sells new shares. In an IPO the company announces a **price band**, investors bid, and a final **cut-off price** is fixed. |
+| **Share premium** | Issue price minus face value. It is credited to reserves and surplus. |
+| **Reserves and surplus** | Contains share premium **and** undistributed profits (retained earnings). |
+| **Retained earnings** | Profit not distributed as dividend and kept in the business. |
 
-#### 2.2.3 Initial issue of shares (IPO) at a premium
+#### Stage A: initial issue (IPO)
 
-**Data**
-- Shares issued: **1 crore**
-- Face value (par value): **₹10 per share**. Older issues were mostly at ₹10; today, face values of ₹5, ₹2 and ₹1 are also common.
-- Issue price: **₹200 per share**. In an IPO, the company announces a **price band**, investors bid, and the company sets the final **issue price** (also called the **cut-off price**).
-
-**Definitions**
-- **Face value:** the nominal value written on the share.
-- **Issue price:** the price at which the company actually sells the share.
-- **Share premium (securities premium):**
+- Issued **1 crore shares**.
+- Face value **₹10**.
+- Issue price **₹200**.
 
 ```math
-\text{Share premium per share} = \text{Issue price} - \text{Face value} = 200 - 10 = 190 \text{ (₹)}
-```
-
-**Calculations**
-
-```math
-\text{Share capital} = 1 \text{ crore} \times 10 = 10 \text{ (₹ crore)}
+\text{Share premium per share} = 200 - 10 = \text{₹}190
 ```
 
 ```math
-\text{Securities premium} = 1 \text{ crore} \times 190 = 190 \text{ (₹ crore)}
+\text{Share capital} = 1 \text{ crore} \times 10 = \text{₹}10 \text{ crore}, \qquad \text{Share premium} = 1 \text{ crore} \times 190 = \text{₹}190 \text{ crore}
 ```
 
-```math
-\text{Cash raised} = 1 \text{ crore} \times 200 = 200 \text{ (₹ crore)}
-```
+The company receives ₹200 crore. It uses this to buy land, buildings, plant, machinery, furniture and raw materials, and the business "kicks off".
 
-**Journal entry**
+#### Stage B: after several years of retaining profit
 
-| Account | Dr (₹ crore) | Cr (₹ crore) |
-|---|---|---|
-| Bank / Cash | 200 | |
-| Equity share capital (1 crore × ₹10) | | 10 |
-| Securities premium (in reserves and surplus) | | 190 |
+- Over roughly 5–10 years the company pays a little dividend and retains most of its profit.
+- Retained earnings reach **₹900 crore**.
 
-**Effect on the accounting equation**
-
-| Assets | Liabilities | Equity |
-|---|---|---|
-| Cash +200 | No change | Share capital +10; reserves and surplus (premium) +190 |
-
-The ₹200 crore is used to buy land, buildings, plant, machinery, furniture and raw materials, and business begins.
-
-**Reserves and surplus** contains both:
-- **securities premium**, and
-- **undistributed profits**, also called **retained earnings**.
-
-#### 2.2.4 Retained earnings build up over the years
-
-- The company earns profits, pays a modest dividend each year, and keeps most of the profit in the business. Over about 5–10 years, retained earnings reach **₹900 crore**.
-
-**Equity section after the IPO plus retained earnings**
+**Equity section after Stage B (₹ crore)**
 
 | Item | ₹ crore |
 |---|---|
 | Equity share capital (1 crore shares × ₹10) | 10 |
-| Reserves and surplus: securities premium | 190 |
+| Reserves and surplus: share premium | 190 |
 | Reserves and surplus: retained earnings | 900 |
-| **Reserves and surplus, total** | **1,090** |
+| **Total reserves and surplus** | **1,090** |
 | **Total equity** | **1,100** |
 
-**Dividends** can be paid from **current-year profit** or from **past profits held in reserves and surplus**. Paying from past profits reduces reserves and surplus.
+*Check:* $`10 + 190 + 900 = 1{,}100`$ ✔
 
-**Student question: how retained earnings carry forward.** Take a fiscal year such as April 2026 to March 2027.
+**Dividends.** A dividend can be paid out of **current profit or past profit** (retained earnings). Either way it reduces reserves and surplus.
 
-| Item | ₹ crore |
-|---|---|
-| Opening retained earnings (last year) | 900 |
-| Add: profit for this year | 150 |
-| Less: dividend paid | (25) |
-| **Closing retained earnings** | **1,025** |
+**Student question.** Do past years' profits keep accumulating in reserves and surplus?
+
+**Answer.** Yes. The instructor gave this illustration:
+
+- Last year's retained earnings were ₹900 crore.
+- This year's profit is ₹150 crore.
+- Dividend paid is ₹25 crore.
+- The retained amount is $`150 - 25 = \text{₹}125`$ crore.
 
 ```math
-900 + (150 - 25) = 1{,}025 \text{ (₹ crore)}
+900 + 125 = \text{₹}1{,}025 \text{ crore}
 ```
 
-(⚠ The transcript reads "\$500 become \$1,025"; the opening figure is 900.)
+⚠ The ASR reads "this \$500 become \$1,025". The opening figure of 900 was stated just before, and the arithmetic matches.
 
-| Assets | Liabilities | Equity |
+- This accumulation is specific to reserves and surplus. Other items behave differently; for example, a building's value goes **down** each year through depreciation.
+- Uses of accumulated profit include:
+  - expanding current operations (new land, new factory),
+  - starting a new business, and
+  - **acquiring** another company.
+
+Accumulated profit is an alternative to taking a loan for expansion.
+
+#### Stage C: bonus issue, 1:1
+
+**Definition.** A **bonus issue** is a free issue of extra shares to existing shareholders, paid for out of reserves. In a 1:1 bonus, a holder of one share receives one more share **free of cost**.
+
+- Shares go from 1 crore to **2 crore** at ₹10 each. Share capital is therefore **₹20 crore**.
+- The extra ₹10 crore is not paid by shareholders. It is transferred from reserves and surplus.
+- Reserves and surplus fall to $`1{,}090 - 10 = 1{,}080`$.
+
+**Equity section: before and after the bonus issue (₹ crore)**
+
+| Item | Before bonus | After bonus |
 |---|---|---|
-| Net assets / cash +125 (profit 150, less cash dividend 25) | No change | Retained earnings +125 |
-
-- Reserves and surplus **accumulates** over the years. Other balance-sheet items do not behave the same way; a building, for example, **depreciates** over time.
-- **Uses of accumulated profit:**
-  - expand current operations (new land or a new factory)
-  - start a new business
-  - **acquire** another company
-  - fund expansion instead of borrowing
-
-#### 2.2.5 How share prices move (background for the next actions)
-
-- Price is set by **demand and supply**. News, wars, elections and general sentiment shift **demand**.
-- In a commodity market (potatoes, wheat), supply keeps changing. For a company's shares, **supply is fixed**: it equals the number of shares issued. Only demand changes.
-  - Demand up → price up.
-  - Demand down → price down.
-- **Market price changes after listing do not affect the company's books.**
-  - Only the **original issue price** (₹200 here) enters the balance sheet, through share capital and premium.
-  - Example: you buy a share at ₹200 and the price rises to ₹250. The gain is yours as the shareholder. It is not the company's profit and does not appear in its profit and loss account or balance sheet.
-
-#### 2.2.6 Bonus issue (1:1)
-
-- **Definition:** free extra shares given to existing shareholders, paid for out of reserves. A **1:1** bonus means one free share for every share held.
-- **Shares after the bonus:** 2 crore × ₹10 = ₹20 crore.
-- The extra ₹10 crore of share capital is **transferred from reserves and surplus**. No cash comes in.
-
-**Journal entry**
-
-| Account | Dr (₹ crore) | Cr (₹ crore) |
-|---|---|---|
-| Reserves and surplus | 10 | |
-| Equity share capital (bonus shares, 1 crore × ₹10) | | 10 |
-
-**Equity section: before and after the bonus**
-
-| Item | Before (₹ crore) | After (₹ crore) |
-|---|---|---|
-| Number of shares | 1 crore | 2 crore |
-| Equity share capital | 10 | 20 |
+| Equity share capital | 10 (1 crore × ₹10) | 20 (2 crore × ₹10) |
 | Reserves and surplus | 1,090 | 1,080 |
 | **Total equity** | **1,100** | **1,100** |
 
-| Assets | Liabilities | Equity |
-|---|---|---|
-| No change | No change | Share capital +10, reserves and surplus −10; **total unchanged** |
+*Check:* $`20 + 1{,}080 = 1{,}100`$ ✔. **Total equity is unchanged.**
 
-**Market price effect.** Before the bonus the market price is ₹500. Supply of shares doubles overnight while demand is unchanged, so the price theoretically halves:
-
-```math
-\text{Theoretical post-bonus price} = \frac{500}{2} = 250 \text{ (₹)}
-```
-
-- **Shareholder wealth:** one share at ₹500 becomes two shares at ₹250 each. Wealth is unchanged.
-- **Why companies issue bonuses:** the instructor said it is a very common, regular practice and that the reasons would be discussed later.
-
-#### 2.2.7 Share buyback
-
-**Scenario.** A few years after the bonus:
-- The market price has risen from ₹250 to **₹400**.
-- The company buys back **1 crore shares at ₹400**. This used the current market price; in practice the buyback price is usually set **above** market price so that shareholders want to sell.
-- **In India, bought-back shares must be extinguished** (cancelled).
-
-**Cash paid:**
-
-```math
-1 \text{ crore} \times 400 = 400 \text{ (₹ crore)}
-```
-
-**Accounting.** Of the ₹400 paid per share:
-- ₹10 per share (face value) reduces share capital.
-- The remaining ₹390 per share reduces reserves and surplus.
-
-There was some confusion in class about whether to deduct 400 or 390 from reserves. The correct treatment is a ₹10 crore reduction in share capital and a ₹390 crore reduction in reserves and surplus. **Total equity falls by the full ₹400 crore.**
-
-**Journal entry**
+**Journal entry for the bonus issue** (standard entry for the transaction shown; not dictated in class):
 
 | Account | Dr (₹ crore) | Cr (₹ crore) |
 |---|---|---|
-| Equity share capital (1 crore × ₹10) | 10 | |
-| Reserves and surplus (premium paid, 1 crore × ₹390) | 390 | |
-| Bank / Cash | | 400 |
+| Reserves and surplus (share premium / retained earnings) | 10 | |
+| To Equity share capital | | 10 |
 
-**Equity section: before and after the buyback**
+| Effect on | Change |
+|---|---|
+| Assets | No change (no cash moves) |
+| Liabilities | No change |
+| Equity | Share capital +10, reserves −10, so **net 0** |
 
-The "before" figures assume reserves are unchanged since the bonus, i.e. no profits in between.
+**Market price effect**
 
-| Item | Before (₹ crore) | After (₹ crore) |
+- Price before the bonus is ₹500.
+- Overnight nothing real changes, but the supply of shares doubles while demand stays the same.
+- The price theoretically halves:
+
+```math
+\text{Theoretical price after bonus} = \frac{500}{2} = \text{₹}250
+```
+
+**Important side point.** Once shares are listed, **market price movements have no impact on the company's books**.
+
+- Only the issue price, i.e. the initial money raised, enters the balance sheet.
+- *Student question example:* you buy a share at ₹200 and it later rises to ₹250 (the ASR also mentions ₹350). The gain or loss belongs to the **shareholder**. It has nothing to do with the company's profit and loss account or its balance sheet.
+
+**Why do companies issue bonus shares?** A student asked. The instructor said it is a very common, regular practice and that the reasons would be discussed later (see the "cosmetic events" discussion in §2.4 Stage E).
+
+#### Stage D: share buyback
+
+**Definition.** A **share buyback** is a company repurchasing its own shares from shareholders.
+
+- In India, shares bought back must be **extinguished** (cancelled).
+- The buyback price is generally **above** the market price, to give shareholders an incentive to sell.
+
+**Facts of the example**
+
+- The buyback happens a few years after the bonus.
+- The market price had fallen to ₹250 after the bonus, then risen to **₹400** at the time of the buyback.
+- The company buys back **1 crore shares at ₹400**. Face value is still ₹10.
+
+```math
+\text{Cash paid} = 1 \text{ crore} \times 400 = \text{₹}400 \text{ crore}
+```
+
+The ₹400 per share is split into:
+
+- face value of ₹10, which reduces share capital by ₹10 crore, and
+- the excess of ₹390, which reduces reserves and surplus by ₹390 crore.
+
+The instructor posed the question "minus 400 or minus 390 from reserves?" The answer: ₹390 crore comes from reserves and ₹10 crore from share capital, so the total reduction in equity is ₹400 crore.
+
+**Equity section: before and after the buyback (₹ crore)**
+
+| Item | Before buyback (after bonus) | After buyback |
 |---|---|---|
-| Number of shares | 2 crore | 1 crore |
-| Equity share capital | 20 | 10 |
-| Reserves and surplus | 1,080 | 690 ⚠ inferred |
+| Equity share capital | 20 (2 crore × ₹10) | 10 (1 crore × ₹10) |
+| Reserves and surplus | 1,080 | 690 ⚠ |
 | **Total equity** | **1,100** | **700** |
 
-```math
-\text{Reserves and surplus after buyback} = 1{,}080 - 390 = 690 \text{ (₹ crore)}
-```
+⚠ The audio here is heavily garbled. The instructor stated "1080 … subtract 390", and "1,100 minus 400" for total equity. The figure of 690 is simply $`1{,}080 - 390`$. *Check:* $`10 + 690 = 700 = 1{,}100 - 400`$ ✔
 
-```math
-\text{Total equity after buyback} = 1{,}100 - 400 = 700 \text{ (₹ crore)}
-```
-
-⚠ The class verbally reached "1,100 − 400". The ₹690 crore split was reconstructed from that result.
-
-(Practical note, not covered in class: under the Companies Act, 2013, s.69, when shares are bought back out of free reserves, an amount equal to their nominal value, here ₹10 crore, is moved to a **Capital Redemption Reserve**. This is an internal transfer within reserves and does not change total equity.)
-
-| Assets | Liabilities | Equity |
-|---|---|---|
-| Cash −400 | No change | Share capital −10, reserves and surplus −390 (total −400) |
-
-**Why companies buy back shares** (prompted by a student's question about why a company would shrink its equity):
-
-1. **It returns cash to shareholders.** A buyback is an **alternative to dividends** for distributing profit.
-2. **It avoids the stickiness of dividends.** Once a company pays a regular dividend, cutting or stopping it sends a **negative signal** to the market. A buyback is a **one-off event** (perhaps once every 3, 5 or 10 years) and creates no ongoing commitment. Over the last 2–3 decades, companies have paid less in dividends and used buybacks more.
-3. **It supports the price.** This point was raised by a student and accepted: fewer shares in supply tends to push the market price up.
-4. **It reduces the threat of a takeover.**
-   - A rival gains control by quietly buying **51%** of shares on the market.
-   - A buyback shrinks the **free float**, which makes this harder.
-   - Example: promoters hold 60% and 40% is held by the public in the market (⚠ figures partly garbled). Reducing the shares available in the market makes a hostile takeover harder.
-
-#### 2.2.8 Stock split
-
-- **Definition:** the face value of each share is reduced and the number of shares rises in the same proportion. Example: **₹10 face value split into 10 shares of ₹1**, a 1:10 split.
-
-**Illustrative example**
-
-| Item | Before split | After split |
-|---|---|---|
-| Face value | ₹10 | ₹1 |
-| Number of shares | 1 crore | 10 crore |
-| Market price per share | ₹5,000 | ₹500 (theoretical) |
-| Market capitalisation | ₹5,000 crore | ₹5,000 crore |
-
-**Market capitalisation:**
-
-```math
-\text{Market capitalisation} = \text{Number of shares issued} \times \text{Current market price per share}
-```
-
-```math
-1 \text{ crore} \times 5{,}000 = 5{,}000 \text{ (₹ crore)} \quad\text{and}\quad 10 \text{ crore} \times 500 = 5{,}000 \text{ (₹ crore)}
-```
-
-**Balance-sheet effect** (applied to the class's balance sheet):
-- Share capital stays at ₹10 crore: 1 crore × ₹10 becomes 10 crore × ₹1.
-- Reserves and surplus is unchanged.
-- **No journal entry for any amount is needed.** Only the number of shares and the face value change.
-
-| Assets | Liabilities | Equity |
-|---|---|---|
-| No change | No change | No change in amounts; more shares at a lower face value |
-
-**Shareholder's position.** One share worth ₹5,000 becomes 10 shares worth ₹500 each, which is still ₹5,000. Each holder's proportion of ownership is unchanged.
-- A student asked whether a split makes an acquisition more likely. The answer was **no**, because proportions are unchanged.
-
-**Why companies split their shares**
-- Small retail investors may not afford a single high-priced share. Example: an investor with ₹4,000 cannot buy one share at ₹5,000 but can buy shares at ₹500.
-- This **unmet demand** is released after the split. As demand rises, the price often settles **above** the theoretical ₹500. Figures such as ₹535, ₹545 or ₹550 were mentioned (⚠ heard as "5354550").
-
-**Why some companies never split their shares**
-- **MRF** has a share price of roughly **₹1,30,000** (⚠ heard as "one like 30,000"; MRF trades above ₹1 lakh).
-- **Berkshire Hathaway** is another example.
-- Management may not want small retail investors. A very high share price can also signal **prestige**. Whether to split is a **management decision**.
-
-**Cosmetic events.** **A bonus issue and a stock split are both "cosmetic events".** They change how the shares look (their number and face value) but have **no real economic effect**: total equity and shareholder wealth are unchanged. The instructor's analogy was that cosmetics change appearance but the person underneath stays the same.
-
-#### 2.2.9 Rights issue (1:1)
-
-- **Definition:** an offer made **only to existing shareholders** to buy new shares in proportion to their holdings, at a **discount to the market price**. A **1:1** right means one new share may be bought for each share held.
-- It works like a fresh issue. Instead of going straight to the public, the company **first gives existing shareholders the opportunity**. The new shares must come from the authorised capital limit (30 crore).
-
-**Data**
-- Market price: ₹300.
-- Rights price: ₹270 ⚠ inferred from the stated premium of ₹260 plus face value of ₹10, which is a 10% discount.
-- 1 crore new shares at a face value of ₹10.
-
-```math
-\text{Premium per share} = 270 - 10 = 260 \text{ (₹)}
-```
-
-**Journal entry**
+**Journal entry for the buyback** (standard entry; not dictated in class):
 
 | Account | Dr (₹ crore) | Cr (₹ crore) |
 |---|---|---|
-| Bank / Cash | 270 | |
-| Equity share capital (1 crore × ₹10) | | 10 |
-| Securities premium (in reserves and surplus) (1 crore × ₹260) | | 260 |
+| Equity share capital | 10 | |
+| Reserves and surplus | 390 | |
+| To Bank / Cash | | 400 |
 
-**Effect on the equity section** (shares: 1 crore → 2 crore; share capital: ₹10 crore → ₹20 crore)
-
-| Item | Change (₹ crore) |
+| Effect on | Change |
 |---|---|
-| Equity share capital | +10, giving 20 |
-| Reserves and surplus (securities premium) | +260 |
-| **Total equity** | **+270** |
+| Assets | Cash **−400** |
+| Liabilities | No change |
+| Equity | **−400** (share capital −10, reserves −390) |
 
-If this is applied to the post-buyback figures (my illustration; not computed in class): reserves and surplus = 690 + 260 = 950, and total equity = 20 + 950 = 970.
+*Beyond class:* under the Indian Companies Act, 2013 (s. 69), when a buyback is funded from free reserves, an amount equal to the nominal value (here ₹10 crore) is transferred to a **Capital Redemption Reserve**. This is a movement *within* reserves, so the totals above do not change.
 
-| Assets | Liabilities | Equity |
+**Student question.** Total equity falls, so why buy back?
+
+The instructor gave three reasons:
+
+1. **A way of returning money to shareholders.** It is an alternative to dividends. The company offers above the market price, otherwise shareholders would not sell.
+2. **Advantage over dividends: dividends are "sticky".**
+   - Once a company pays a dividend regularly, it is expected to keep paying the same amount or percentage.
+   - Cutting or stopping the dividend sends a **negative signal** to the market.
+   - A buyback is a **one-time event** (once in 3, 4, 5 or 10 years), so it creates no continuing commitment and no negative signal.
+   - Over the last 2–3 decades, companies have paid less dividend and relied more on buybacks to distribute profit.
+3. **Anti-takeover defence.**
+   - An acquirer needs a **controlling stake of 51%**.
+   - If many shares float in the market, a rival can slowly buy over 51% and take control.
+   - A buyback reduces the floating supply and so reduces the takeover threat.
+   - The example was garbled: promoters hold about 60% (something like 60 lakh shares held, 40 lakh in the market).
+   - A student asked whether a particular takeover case was an example. The instructor described it as a takeover *attempt* and said a buyback reduces such threats.
+
+A student suggested that reduced supply raises the market price. The instructor accepted this but pointed to the takeover defence as the more important reason.
+
+#### Stage E: stock split, 1:10
+
+**Definition.** A **stock split** divides each existing share into several shares of smaller face value. In a 1:10 split, face value falls from ₹10 to ₹1 and the number of shares is multiplied by 10.
+
+**Market capitalisation**
+
+| Item | Formula |
+|---|---|
+| Market capitalisation (market valuation of the company) | $`\text{Market capitalisation} = \text{Number of issued shares} \times \text{Current market price per share}`$ |
+
+**Illustration with separate numbers**
+
+- Face value ₹10, market price ₹5,000, 1 crore shares issued.
+
+| | Before split | After 1:10 split |
 |---|---|---|
-| Cash +270 | No change | Share capital +10, premium +260 |
+| Face value (₹) | 10 | 1 |
+| Number of shares | 1 crore | 10 crore |
+| Market price (₹), theoretical | 5,000 | 500 |
+| Market capitalisation (₹ crore) | $`1 \times 5{,}000 = 5{,}000`$ | $`10 \times 500 = 5{,}000`$ |
+| An investor holding 1 share: value of holding (₹) | 5,000 | 10 shares × 500 = 5,000 |
 
-#### 2.2.10 Summary: corporate actions and their effects
+Supply rises ten times while demand stays the same, so the price theoretically falls to one-tenth. Market capitalisation and each investor's wealth are unchanged. Proportionate holdings also stay the same, so a split does **not** make acquisition easier (a student asked this).
 
-| Action | Cash | Share capital | Reserves and surplus | Total equity | Economic substance |
-|---|---|---|---|---|---|
-| IPO at a premium | ↑ | ↑ (by face value) | ↑ (by premium) | ↑ | Real |
-| Retained profit | ↑ (net assets) | — | ↑ | ↑ | Real |
-| Dividend | ↓ | — | ↓ | ↓ | Real |
-| Bonus issue | — | ↑ | ↓ (same amount) | No change | Cosmetic |
-| Buyback | ↓ | ↓ | ↓ | ↓ | Real |
-| Stock split | — | No change in amount | — | No change | Cosmetic |
-| Rights issue | ↑ | ↑ | ↑ (premium) | ↑ | Real |
+**Balance sheet effect**
 
----
+The instructor applied the split to the running example, where 1 crore shares of ₹10 were outstanding after the buyback.
 
-### 2.3 Introduction to the Cash Flow Statement
+| Item (₹ crore) | Before split | After 1:10 split |
+|---|---|---|
+| Equity share capital | 10 (1 crore × ₹10) | 10 (10 crore × ₹1) |
+| Reserves and surplus | Unchanged; figure not clear in the recording | Unchanged; figure not clear in the recording |
+| **Total equity** | Not clear in the recording | Not clear in the recording (same as before split) |
 
-The cash flow statement is related to the cash account prepared earlier in the course, which recorded inflows and outflows. It is regulated by **AS 3 / Ind AS 7, "Statement of Cash Flows"** (not named in class).
+- Only the number of shares and the face value change. There is **no journal entry amount** and no effect on assets, liabilities or equity.
+- If the example continues from Stage D, reserves would be 690 and total equity 700 on both sides. This is ⚠ inferred, not stated.
 
-The statement has **three sections**, which map onto the balance sheet:
+**Cosmetic events**
 
-| Section | Balance-sheet area | Inflow examples | Outflow examples |
-|---|---|---|---|
-| **Cash flow from operations (CFO)** | Day-to-day business; current assets and liabilities | Cash from sales | Purchase of materials, transport, utilities, advertising, salaries, wages, rent, taxes |
-| **Cash flow from investing (CFI)** | Fixed assets: land, buildings, plant, machinery, furniture; investments of surplus cash (mutual funds, government securities) | Sale of an old machine; sale of surplus land | Purchase of land or machinery; construction of a building; purchase of furniture |
-| **Cash flow from financing (CFF)** | Equity share capital; loans | Issue of equity shares; taking a loan from a bank | Share buyback; payment of dividends; repayment of loans |
+- Both **bonus issues and stock splits are "cosmetic events"**. They change appearance but have **no real economic implication**.
+- Neither the shareholder's wealth nor the company's valuation changes.
+- The instructor's analogy: cosmetics change how a face looks, but the person behind them is the same.
 
-**Points clarified in class**
-- **Tax payments belong in CFO**, because tax arises from operations.
-- **Rent paid is operating.**
-- **A bonus issue is NOT a cash flow.** It is cosmetic and involves no cash. A student suggested it as a financing outflow, and the instructor corrected this.
-- A student mentioned "interest on loan" under financing, but this was not discussed. Under Ind AS 7, interest paid by non-financial companies is usually classified as financing.
+**Why split anyway?**
 
-#### 2.3.1 CFO by the indirect method: the four adjustments
+- Small, wealth-constrained individual investors are priced out. *Example:* an investor with ₹4,000 cannot buy a single share at ₹5,000.
+- After the split they can buy at ₹500.
+- This **unfulfilled demand** is now met. Demand rises, so the actual price tends to settle **above** the theoretical ₹500 (the instructor suggested perhaps ₹530–550).
+- Institutional investors (mutual funds, insurance companies) invest in crores, so a high price does not bother them. Individuals are the ones constrained.
 
-The indirect method **reconciles net profit with cash** by starting from net profit and making four adjustments. The instructor asked students to **write down these four points now**. The reasons for each will be explained next class.
+**Counter-examples: companies that never split**
 
-1. **Add** non-cash expenses (for example, depreciation).
-2. **Add** loss on sale of an asset, **or deduct** gain on sale of an asset.
-3. **Add** a decrease in current assets, **or deduct** an increase in current assets.
-4. **Add** an increase in current liabilities, **or deduct** a decrease in current liabilities.
+- **MRF.** Its share price is very high; the ASR says "30,000", which is unclear. Even one share is unaffordable for many investors. It is an "ideal candidate" for a split but has not done one.
+- **Berkshire Hathaway** is similar.
 
-Points 3 and 4 are mirror images of each other.
+**Student question.** Why wouldn't such a company split?
+
+**Answer.** It is purely a management decision. Management may not want small investors as clients, and a high price signals prestige or "glamour". These companies are outliers.
+
+#### Stage F: rights issue, 1:1
+
+**Definition.** A **rights issue** is an offer of new shares to **existing shareholders only**, in proportion to their holdings, at a **discount to the market price**.
+
+- In a 1:1 rights issue, each share held gives the right to buy one more.
+- The company could instead sell the shares in the open market. It gives existing shareholders first opportunity, at a lower price, as a benefit to them.
+- Otherwise it is "just like a fresh issue of shares", drawn from authorised capital.
+
+**Example**
+
+- Market price ₹300.
+- 1 crore new shares issued at face value ₹10.
+- **Premium of ₹260 crore** added to reserves and surplus (₹260 per share).
+
+This implies:
 
 ```math
-\text{CFO} = \text{Net profit} + \text{Non-cash expenses} + \text{Loss on sale of assets} - \text{Gain on sale of assets} - \Delta\text{Current assets} + \Delta\text{Current liabilities}
+\text{Rights issue price} = 10 + 260 = \text{₹}270 \text{ per share}
 ```
 
-Here $`\Delta`$ means the closing balance minus the opening balance. An increase in current assets is deducted; an increase in current liabilities is added.
+That is a ₹30 discount to the ₹300 market price. ⚠ The ₹270 issue price is derived from the stated premium and face value; it was not clearly spoken.
+
+**Equity section: before and after the rights issue (₹ crore)**
+
+| Item | Before rights issue | After rights issue |
+|---|---|---|
+| Equity share capital | 10 (1 crore × ₹10) | 20 (2 crore × ₹10) |
+| Reserves and surplus | Not clear in the recording | Previous figure + 260 |
+| **Total equity** | Not clear in the recording | Previous figure + 270 |
+
+If the example continues from Stage D, reserves would go from 690 to 950 and total equity from 700 to 970. This is ⚠ inferred, not stated.
+
+**Journal entry for the rights issue** (standard entry; not dictated in class):
+
+| Account | Dr (₹ crore) | Cr (₹ crore) |
+|---|---|---|
+| Bank / Cash (1 crore × ₹270) | 270 | |
+| To Equity share capital (1 crore × ₹10) | | 10 |
+| To Share premium / reserves and surplus (1 crore × ₹260) | | 260 |
+
+| Effect on | Change |
+|---|---|
+| Assets | Cash **+270** |
+| Liabilities | No change |
+| Equity | **+270** (share capital +10, reserves +260) |
+
+For completeness, **the initial IPO (Stage A)** has the same form of entry:
+
+| Account | Dr (₹ crore) | Cr (₹ crore) |
+|---|---|---|
+| Bank / Cash | 200 | |
+| To Equity share capital | | 10 |
+| To Share premium | | 190 |
+
+Effect: assets +200, equity +200.
+
+#### Summary of corporate actions
+
+| Action | Number of shares | Share capital | Reserves and surplus | Total equity | Cash |
+|---|---|---|---|---|---|
+| Bonus 1:1 | Doubles | ↑ | ↓ by the same amount | No change | No change |
+| Buyback | ↓ (shares extinguished) | ↓ by face value | ↓ by the excess over face value | ↓ by the total paid | ↓ |
+| Stock split 1:10 | × 10 | No change (face value ÷ 10) | No change | No change | No change |
+| Rights issue 1:1 | Doubles | ↑ | ↑ by the premium | ↑ by the money raised | ↑ |
 
 ---
 
-## 3. Exam and assignment pointers
+### 2.5 Introduction to the cash flow statement
 
-No explicit exam or assignment announcement was made in this session. The following were emphasised and are likely to be tested:
+This links back to the **cash account** prepared earlier in the course (the instructor referred to a cash account solved in the first days on campus). That account recorded **inflows and outflows** of cash.
 
-- **Calculating FIFO, LIFO and weighted-average closing stock**, and explaining the chain **closing stock → COGS → profit → tax**, especially in an inflationary economy.
-- **The LIFO prohibition in India** (AS 2 / Ind AS 2), compared with the USA where LIFO is allowed, and the tax reasoning behind it.
-- **The four profit-manipulation policy areas:** depreciation, revenue recognition, provision for bad and doubtful debts, and inventory valuation.
-- **Writing up the equity section after each corporate action:** IPO at a premium, bonus, buyback, split and rights issue. In particular:
-  - how a buyback splits between share capital and reserves (₹10 and ₹390 per share);
-  - why total equity does not change under a bonus issue or stock split ("cosmetic events").
-- **Reasons for buybacks:** dividend stickiness, signalling, and the anti-takeover effect.
-- **Reasons for and against stock splits** (affordability for retail investors; MRF and Berkshire Hathaway as counter-examples).
-- **Classifying cash flows** into CFO, CFI and CFF.
-- **The four indirect-method adjustments:** memorise them now.
+**Blank format of a cash account** (as used earlier in the course):
 
-**Next class:**
-- why each of the four CFO adjustments works;
-- the format of the cash flow statement;
-- **numerical problems on preparing a cash flow statement.**
+| Receipts (inflows) | ₹ | Payments (outflows) | ₹ |
+|---|---|---|---|
+| Opening balance | | *(each payment)* | |
+| *(each receipt)* | | Closing balance | |
+| **Total** | | **Total** | |
+
+The two totals must agree.
+
+#### Balance sheet layout used to explain the three sections (blank format)
+
+| Liabilities and capital | ₹ | Assets | ₹ |
+|---|---|---|---|
+| Equity share capital | | Fixed assets: land, building, plant and machinery | |
+| Reserves and surplus | | Investments (surplus cash placed in mutual funds, government securities, etc.) | |
+| Term loan | | Current assets: inventory | |
+| Current liabilities: accounts payable / trade payables | | Current assets: accounts receivable | |
+| | | Current assets: cash and bank | |
+| **Total liabilities and capital** | | **Total assets** | |
+
+The two totals must agree.
+
+#### The three sections, mapped to the balance sheet
+
+| Section | Balance sheet area | Inflow examples (from class) | Outflow examples (from class) |
+|---|---|---|---|
+| **Cash flow from financing (CFF)**: where the money comes from | Equity share capital, reserves, loans | Issue of equity shares; taking a loan from a bank | Buyback of shares; payment of dividend; repayment of loan |
+| **Cash flow from investment (CFI)**: where the money is invested | Fixed assets, investments | Sale of an old machine; sale of surplus land | Purchase of land, machinery or furniture; construction of a building |
+| **Cash flow from operations (CFO)**: everything else, i.e. day-to-day business | Remaining items (current assets and current liabilities) | Sales (cash received from customers) | Purchase of materials, transportation, utilities, advertising, **taxes**, salaries, **rent**, wages |
+
+Clarifications from class discussion:
+
+- A **bonus issue is not a cash flow**. It is a cosmetic event with no cash effect. A student wrongly suggested "bonus payment" and was corrected to *buyback*.
+- **Rent** is an operating outflow.
+- **Tax** is an operating outflow, because it arises from operations.
+
+#### Blank format of a cash flow statement
+
+Only the format was taught; numericals come next class.
+
+| Particulars | ₹ |
+|---|---|
+| **A. Cash flow from operating activities (indirect method)** | |
+| Net profit | |
+| Add: non-cash expenses (e.g. depreciation) | |
+| Add: loss on sale of assets / Less: gain on sale of assets | |
+| Add: decrease in current assets / Less: increase in current assets | |
+| Add: increase in current liabilities / Less: decrease in current liabilities | |
+| **Net cash from operating activities (A)** | |
+| **B. Cash flow from investing activities** | |
+| Sale of fixed assets (e.g. old machine, surplus land) | |
+| Less: purchase of fixed assets (land, machinery, furniture, building construction) | |
+| **Net cash from investing activities (B)** | |
+| **C. Cash flow from financing activities** | |
+| Issue of equity shares | |
+| Loans taken | |
+| Less: buyback of shares | |
+| Less: dividend paid | |
+| Less: repayment of loans | |
+| **Net cash from financing activities (C)** | |
+| **Net increase / (decrease) in cash (A + B + C)** | |
+| Add: opening cash and bank balance | |
+| **Closing cash and bank balance** (must equal cash and bank in the closing balance sheet) | |
+
+#### CFO under the indirect method: the four adjustments to net profit
+
+Under the indirect method, CFO is found by **reconciling profit with cash**, i.e. adjusting net profit. The instructor asked the class to **write down these four points**. The reasons behind them will be explained next class.
+
+1. **Add** all non-cash expenses (e.g. depreciation).
+2. **Add** loss on sale of assets, **or deduct** gain on sale of assets.
+3. **Add** decrease in current assets, **or deduct** increase in current assets.
+4. **Add** increase in current liabilities, **or deduct** decrease in current liabilities. This is the "mirror image" of point 3.
+
+In equation form:
+
+```math
+\text{CFO} = \text{Net profit} + \text{Non-cash expenses} + \text{Loss on sale} - \text{Gain on sale} - \Delta\text{Current assets} + \Delta\text{Current liabilities}
+```
+
+Here $`\Delta`$ means the increase over the year, which is negative if the item decreased.
+
+---
+
+## 3. Flagged as Important / Coming Up
+
+- **Write down the four indirect-method adjustments** (§2.5). The instructor explicitly asked students to note them. Their rationale and **full cash-flow-statement numericals will be solved in the next class**.
+- **Know the inventory chain:** valuation method → closing stock → COGS → profit → tax. Be able to compute FIFO, LIFO and weighted average closing stock as in the 4-quarter example.
+- **Regulatory point:** LIFO is prohibited in India (only FIFO or weighted average; most firms use weighted average) but allowed in the US.
+- **Equity-section effects of corporate actions:** be able to redraw the equity section after a bonus issue, buyback, split and rights issue. Know which actions change total equity (buyback, rights issue) and which are cosmetic (bonus issue, split).
+- **Market price movements after listing do not affect the company's books.**
+- **The agency problem** will be covered in depth in the next course, *Financial Management*.
 
 <!-- nav -->
 ← [Session 7-8 (2026-12-22)](DSM-204-7-8_2026-12-22_Pradip-Banerjee.md) · [All lectures](./) · (latest lecture) →

@@ -169,12 +169,11 @@ class Course:
             h = pub.note_hash(text)
             if stem in CONF["skipNotes"]:
                 self.held.append(f"{stem}: {CONF['skipNotes'][stem]}")
+            elif (v := verified.get(stem, {})).get("verdict") == "pass" and v.get("hash") == h:
+                self.notes[stem] = text  # compared with its transcript by the notes job
+                self.state["gate"][stem] = {"hash": h, "verdict": "pass", "do_not_use": v.get("do_not_use", [])}
             elif self.code not in CONF["pilots"]:
-                v = verified.get(stem, {})
-                if v.get("verdict") == "pass" and v.get("hash") == h:
-                    self.notes[stem] = text
-                else:
-                    self.held.append(f"{stem}: not passed by the weekly check yet")
+                self.held.append(f"{stem}: not yet compared with its transcript")
             else:
                 g = self.state["gate"].get(stem)
                 if not g or g["hash"] != h:

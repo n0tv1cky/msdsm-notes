@@ -217,7 +217,7 @@ After $`k`$ steps the remaining size is $`n / 2^{k}`$. This reaches $`1`$ when $
 - The iterative version uses $`O(1)`$ extra space.
 - The recursive version uses $`O(\log n)`$ stack space, or $`O(1)`$ with tail-call elimination.
 
-**Why not $`n \log n`$ like merge sort?** A student asked this, and the instructor confirmed the answer. Merge sort also halves the problem, but it must solve **both** halves and **merge** them, which costs $`n`$ per level. Peak finding throws one half away entirely and does constant work per level.
+**Why not $`n \log n`$ like merge sort?** The instructor asked this, and a student answered that sorting must combine the halves again, which takes another $`n`$ iterations. Merge sort also halves the problem, but it must solve **both** halves and **merge** them, which costs $`n`$ per level. Peak finding throws one half away entirely and does constant work per level.
 
 #### Trace on the lecture example (my own trace, not done live in class)
 

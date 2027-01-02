@@ -94,7 +94,7 @@ The session closed with a question on how a brand should make trade-offs when tr
 | Sales team time spent on **new customers** | 10% |
 | Share of shops that stock Aqualisa | only 40% |
 | Typical guarantee or replacement cycle mentioned | about 10 years |
-| Installation of competing customised products | about a two-day job |
+| Installation time mentioned in class (which product is not clear in the recording) | about a two-day job |
 
 The instructor linked Quartz to American Well. Both are innovations, so Quartz's market acceptance should be read through the **innovation diffusion** lens.
 
@@ -162,6 +162,8 @@ Plumbers act as the collaborator in the 5C framework. The instructor's two guidi
 - (a) Do plumbers get any value from Quartz?
 - (b) If so, what value?
 
+**Case fact raised just before this discussion:** Aqualisa had already tried reaching out to its existing plumber network to promote Quartz, but the response was poor.
+
 **Why plumbers matter**
 - **Expert opinion.** For a technical product, the plumber is the customer's first-hand expert.
 - **First-hand market information.** Plumbers work across areas, so they know local water pressure and water conditions.
@@ -191,7 +193,7 @@ Plumbers act as the collaborator in the 5C framework. The instructor's two guidi
 - **Habit.** They have installed the same products for years and know the procedures.
 - **History.** In the 1980s, manufacturers introduced electronic push-button temperature controls that were poorly designed and failed. Plumbers have distrusted electronic innovations ever since, unless an innovation is easy to install and use.
 - **Unknown problems.** An unfamiliar product carries unknown performance problems.
-- **Hard to sell.** The cost of customised products and the two-day installation of competing products make them hard to sell to customers.
+- **Hard to sell.** An installation time of about a two-day job, together with the cost of customised products, makes it tough for plumbers to convince customers to buy.
 
 **Suggestions from the class to win plumbers over**
 - **Commissions or incentives**, so plumbers are motivated to learn the new skill and promote the product.

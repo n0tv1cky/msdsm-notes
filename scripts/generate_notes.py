@@ -24,9 +24,11 @@ sessions.py): a transcript whose name doesn't match its canonical session
 name is skipped, not generated under a stale number. Run scripts/sync_names.py --fix
 first after any Drive rename.
 """
+import http.client
 import json
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -218,6 +220,16 @@ PRIVACY = (
 )
 
 
+# Classes written from another transcript than our Zoom recording (sessions.py, "source").
+OTHER_SOURCE = (
+    "This was an on-campus class, transcribed by a phone app in a noisy room. Hindi and "
+    "mixed Hindi-English speech is often garbled, and the start of the class may be missing. "
+    "Write in English. Leave out travel, hostel, food, room and attendance talk, feedback "
+    "sessions, students introducing themselves, and talk before and after the class. If part "
+    "of the lesson can't be recovered, say so there instead of guessing.\n\n"
+)
+
+
 def infer_code(course_name):
     return re.search(r"\d+", course_name).group(0)
 
@@ -241,21 +253,32 @@ NO_CREDIT = "ANTHROPIC ACCOUNT OUT OF CREDIT"
 
 
 def open_api(req, timeout):
-    """urlopen for api.anthropic.com that tells a dead key or account from other errors."""
-    try:
-        return urllib.request.urlopen(req, timeout=timeout)
-    except urllib.error.HTTPError as e:
-        detail = e.read().decode("utf-8", "replace")
-        if e.code == 401:
-            raise KeyProblem(f"{KEY_REJECTED}: it was revoked, deleted or mistyped. Make a new one at "
-                             "console.anthropic.com and put it in masters/.env as ANTHROPIC_API_KEY") from None
-        if e.code == 402 or "credit balance" in detail:
-            raise KeyProblem(f"{NO_CREDIT}: add credit at console.anthropic.com") from None
+    """urlopen for api.anthropic.com that tells a dead key or account from other errors.
+    A dropped connection or a busy server gets two more tries."""
+    for wait in (15, 60, None):
         try:
-            detail = json.loads(detail)["error"]["message"]
-        except (ValueError, KeyError, TypeError):
-            pass
-        raise RuntimeError(f"API error {e.code}: {detail[:160]}") from None
+            return urllib.request.urlopen(req, timeout=timeout)
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503, 529) or wait is None:
+                _api_error(e)
+        except OSError:
+            if wait is None:
+                raise
+        time.sleep(wait)
+
+
+def _api_error(e):
+    detail = e.read().decode("utf-8", "replace")
+    if e.code == 401:
+        raise KeyProblem(f"{KEY_REJECTED}: it was revoked, deleted or mistyped. Make a new one at "
+                         "console.anthropic.com and put it in masters/.env as ANTHROPIC_API_KEY") from None
+    if e.code == 402 or "credit balance" in detail:
+        raise KeyProblem(f"{NO_CREDIT}: add credit at console.anthropic.com") from None
+    try:
+        detail = json.loads(detail)["error"]["message"]
+    except (ValueError, KeyError, TypeError):
+        pass
+    raise RuntimeError(f"API error {e.code}: {detail[:160]}") from None
 
 
 def check_key():
@@ -276,7 +299,7 @@ def load_api_key():
     raise KeyProblem("ANTHROPIC API KEY MISSING: add ANTHROPIC_API_KEY=... to masters/.env")
 
 
-def build_prompt(course_name, guidance, name, transcript):
+def build_prompt(course_name, guidance, name, transcript, source=None):
     return (
         f"This is an ASR transcript of a {course_name} graduate lecture, "
         f"session file '{name}'. Speech-to-text errors, filler words, and "
@@ -304,6 +327,7 @@ def build_prompt(course_name, guidance, name, transcript):
         "```math / $`...`$ syntax, so write ordinary LaTeX delimiters.)\n\n"
         f"{guidance}\n\n"
         f"{PRIVACY if term_of(infer_code(course_name)) != 'term1' else ''}"
+        f"{OTHER_SOURCE if source else ''}"
         f"Transcript:\n{transcript}"
     )
 
@@ -324,8 +348,13 @@ def call_api(api_key, prompt):
         },
         method="POST",
     )
-    with open_api(req, 900) as resp:
-        return json.loads(resp.read())
+    for last in (False, True):
+        try:
+            with open_api(req, 900) as resp:
+                return json.loads(resp.read())
+        except (ConnectionError, http.client.IncompleteRead):  # cut off mid-answer
+            if last:
+                raise
 
 
 def main():
@@ -364,7 +393,7 @@ def main():
             continue
         print(f"Generating notes: {p.name} ({word_count} words, course {course_code})")
         try:
-            data = call_api(api_key, build_prompt(course_name, guidance, p.stem, transcript))
+            data = call_api(api_key, build_prompt(course_name, guidance, p.stem, transcript, entry.get("source")))
         except Exception as e:
             print("  ERROR (API call):", e)
             continue
@@ -383,6 +412,9 @@ def main():
         # Then rewrite the maths into the only form github.com renders
         # reliably (```math fences, $`...`$ inline; see github_math.py).
         text = to_github(text)
+        if entry.get("source"):
+            about = f"> Written from a {entry['source']}, not a Zoom recording, so parts may be missing."
+            text = re.sub(r"\A(# .*\n|)", lambda m: m.group(0) + ("\n" if m.group(0) else "") + about + "\n\n", text, count=1)
         issues += github_issues(text)
         out_path.write_text(with_front_matter(text, entry), encoding="utf-8")
         print(f"  saved {out_path.name} ({len(text.split())} words, stop_reason={stop_reason})")

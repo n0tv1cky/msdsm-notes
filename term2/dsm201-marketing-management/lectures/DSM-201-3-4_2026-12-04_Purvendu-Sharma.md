@@ -106,7 +106,7 @@ After the break, the class produced a long list of recommendations for Netflix i
 | **T – Technological** | India is **mobile-first**. Few people hold international cards. **Mobile subscriptions and UPI payments** are the easiest payment routes, which also ties back to the Economic factor. |
 
 **Example: Indian telecom industry (price parity)**
-- There are about 3–4 players (Jio, Airtel, Vodafone Idea, plus BSNL), and monthly plan prices are almost the same.
+- There are about 3–4 players (such as Jio, Vodafone and probably Airtel), and monthly plan prices are almost the same.
 - With price parity, customers choose based on **bundled add-ons** (including OTT bundles), offers, benefits, quality and value.
 - **Lesson:** When prices converge, competition moves to value and benefits.
 - OTT prices differ only marginally, so choice depends mainly on **content**.
@@ -214,7 +214,7 @@ The instructor noted that PEST and the other frameworks will be reused for upcom
 **Q: How can Netflix compete in an "unfair" market against a giant like Jio (Disney, HBO partnerships, deep funding)?**
 - The instructor said it is **not an unfair market**; outcomes depend on customer choice and preferences.
 - If a customer really wants content available only on Netflix, **preference outweighs price**. Create the sentiment that "by not watching this, you're missing out," and customers will pay more.
-- The instructor shared his own experience: he renewed Netflix monthly for 3–4 months but would take yearly plans on cheaper platforms. That is why he recommends a yearly option for Netflix.
+- The instructor shared his own experience: he described himself as a long-time loyal Jio customer. He is very particular about taking subscriptions. For the last three or four months he has been renewing a subscription; which one is not clear in the recording. On other platforms with more budget-friendly prices, he would take a yearly plan. That is why he recommends a yearly option for Netflix.
 - Competitors such as Jio and ZEE5 also have weaknesses when analysed through the same frameworks.
 - **OTT loyalty is low:** the market is volatile and customers are swayed by offers. Brands such as **Apple and Adidas** have a "cult" following that no OTT platform has.
 - Netflix's journey in India has improved, and continued alignment with customer preferences may turn things around.

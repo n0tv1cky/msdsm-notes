@@ -145,9 +145,8 @@ The instructor then introduced the **diffusion of innovation** adopter categorie
 - Member revenue: **\$3.36 per member per month**. The audio said "per year" but multiplied by 12, so it is treated as monthly.
 - Non-member visit: **\$45 co-pay**, split as:
   - \$25 to the physician;
-  - \$5 to American Well (recurring revenue);
-  - the remainder, \$15, to the HIC.
-- Assumption, chosen conservatively: each patient visits a doctor **twice a year**.
+  - \$5 to American Well (recurring revenue).
+- Assumption, chosen conservatively and stated for AW's figure: each patient visits a doctor **twice a year**.
 
 **HIC revenue from members:**
 
@@ -155,18 +154,12 @@ The instructor then introduced the **diffusion of innovation** adopter categorie
 750{,}000 \times \$3.36 \times 12 \approx \$30.2 \text{ million}
 ```
 
-**HIC revenue from non-members:**
-
-```math
-550{,}000 \times 2 \times (\$45 - \$25 - \$5) = 550{,}000 \times 2 \times \$15 = \$16.5 \text{ million}
-```
-
-The instructor quoted "about \$16 million".
+**HIC revenue from non-members:** about \$16 million. How this figure was derived is not clear in the recording.
 
 **HIC total:**
 
 ```math
-\$30.2\text{M} + \$16.5\text{M} \approx \$46 \text{ million}
+\$30.2\text{M} + \$16\text{M} \approx \$46 \text{ million}
 ```
 
 **American Well revenue:**

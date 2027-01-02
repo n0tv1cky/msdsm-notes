@@ -7,7 +7,7 @@ faculty: Ranveer Singh
 ---
 
 <!-- nav -->
-← [Session 2 (2026-12-05)](DSM-207-2_2026-12-05_Bodhisatwa-Mazumdar.md) · [All lectures](./) · (latest lecture) →
+← [Session 2 (2026-12-05)](DSM-207-2_2026-12-05_Bodhisatwa-Mazumdar.md) · [All lectures](./) · [Session 4 (2026-12-14)](DSM-207-4_2026-12-14_Bodhisatwa-Mazumdar-Ranveer-Singh.md) →
 <!-- /nav -->
 
 # DSM-207 Algorithms: Session Notes
@@ -168,7 +168,7 @@ MERGE-AND-COUNT(L[0..p-1], R[0..q-1]):      // L and R each sorted
 9.  return (count, M)
 ```
 
-> **Note on the formula in line 6:** in class a student described the amount added as "mid minus $`i`$", and the instructor agreed ("mid minus $`i`$, not $`n`$ minus $`i`$"). The exact expression depends on indexing **[inferred]**:
+> **Note on the formula in line 6:** in class a student described the amount added as "$`n`$ minus $`i`$", and the instructor corrected it ("mid minus $`i`$, not $`n`$ minus $`i`$"). The exact expression depends on indexing **[inferred]**:
 > - With the left half stored separately as $`L[0..p-1]`$, the amount is $`p - i`$.
 > - With $`L`$ stored as $`A[lo..mid]`$ inside the original array (inclusive), the amount is $`mid - i + 1`$.
 > - With the left half stored as $`A[lo..mid-1]`$, the amount is $`mid - i`$.
@@ -332,5 +332,5 @@ No explicit exam announcement was made. The instructor did stress the following 
 - **Practise by hand.** "This course is very different from other courses. Unless you make your hands dirty, you will not be able to understand." Work small examples yourself. Re-deriving the 14 inversions of $`[7,3,5,1,6,2,8,4]`$ is a good exercise.
 
 <!-- nav -->
-← [Session 2 (2026-12-05)](DSM-207-2_2026-12-05_Bodhisatwa-Mazumdar.md) · [All lectures](./) · (latest lecture) →
+← [Session 2 (2026-12-05)](DSM-207-2_2026-12-05_Bodhisatwa-Mazumdar.md) · [All lectures](./) · [Session 4 (2026-12-14)](DSM-207-4_2026-12-14_Bodhisatwa-Mazumdar-Ranveer-Singh.md) →
 <!-- /nav -->

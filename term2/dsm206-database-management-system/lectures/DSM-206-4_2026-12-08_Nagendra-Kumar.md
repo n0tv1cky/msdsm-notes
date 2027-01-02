@@ -67,7 +67,7 @@ So the foreign-key values $`\{5, 4\} \subseteq \{2, 3, 5, 4, 6\}`$, and the cons
 | Operation | Effect | Reasoning / example |
 |---|---|---|
 | **Insert** | **Will not** cause a violation | If $`A \subseteq B`$ then $`A \subseteq B \cup X`$. Adding students 7, 8, 9 keeps $`\{5,4\} \subseteq \{2,3,5,4,6,7,8,9\}`$. |
-| **Delete** | **May** cause a violation | Deleting student 2 is fine. Deleting student 4 is a problem: 4 is still in the child table "studying C4 – C Programming" but is no longer a student of the university. |
+| **Delete** | **May** cause a violation | Deleting a row that no child row references is fine (which student was used is not clear in the recording). Deleting student 4 is a problem: 4 is still in the child table "studying C4 – C Programming" but is no longer a student of the university. |
 | **Update** | **May** cause a violation | Same logic as delete: changing a parent key that a child references orphans the child. |
 
 The class was split between "yes" and "no" on deletion. The instructor's answer was "**may** create a problem": it depends on whether the deleted row is referenced.
@@ -176,7 +176,7 @@ An alternative textbook style lists attributes inside the entity rectangle. It w
    - Student has attributes **ID** (PK), name, tot_cred (ASR "total can be tough"; *inferred* to be total credits).
 3. **Relationship with its own attribute.** A relationship set can have attributes.
    - Example: a "since/date" attribute on the instructor–student supervision relationship.
-   - The slide shows textbook-style sample data: instructors such as Crick and Katz supervising students such as Tanaka, Shankar and Zhang, each with a start date. The exact dates were garbled in the audio (they sounded like May 2008, June 2007, June 2006) *(inferred)*.
+   - The slide shows textbook-style sample data: instructors such as Crick and Katz supervising students such as Tanaka, Shankar and Zhang, each with a start date. The exact dates were garbled in the audio (they sounded like May 2008, 10 June 2007, 12 June 2016) *(inferred)*.
 
 ### 2.5 Degree of a relationship
 

@@ -10,473 +10,380 @@ faculty: Pradip Banerjee
 ← [Session 5-6 (2026-12-18)](DSM-204-5-6_2026-12-18_Pradip-Banerjee.md) · [All lectures](./) · [Session 9-10 (2026-12-25)](DSM-204-9-10_2026-12-25_Pradip-Banerjee.md) →
 <!-- /nav -->
 
-# DSM-204: Accounting Mechanics and Accounting Policy Issues
-
-**Session:** DSM-204-7-8 · 22 Dec 2026 · Instructor: Prof. Pradip Banerjee
-
-> **Transcription notes:** The audio was noisy and partly code-switched (Hindi/Bengali). Some figures had to be reconstructed. Each one is marked **⚠ inferred**. All amounts are in Indian rupees (₹), even where the transcript shows "\$".
+# DSM-204: Understanding Financial Statements and Functions of Finance
+**Sessions 7–8 · 22 December 2026 · Instructor: Prof. Pradip Banerjee**
 
 ---
 
 ## 1. Overview
 
-This session moved from *using* financial statements to the *mechanics* behind them. In earlier sessions, the case stories (Waltham, QED Electronics) supplied ready-made numbers. Here, the instructor showed how each business transaction moves items in the **extended accounting equation**, and how the equation always stays balanced. He then sorted transactions into balance-sheet (one-time) and profit-and-loss (recurring) items, and explained how recurring items are totalled at year-end, including why **Cost of Goods Sold** replaces "purchases".
+In earlier sessions, books of account were prepared from case "stories" (the Waltham and QED Electronics cases). This session explains the **mechanics** behind those books. The instructor walked through the life of a business one transaction at a time: introducing capital, buying fixed assets, buying raw material, paying other expenses, borrowing, and making cash and credit sales. For each, he showed how the expanded accounting equation stays balanced.
 
-The second half introduced **accounting policy issues**. These are areas where managerial judgment can legitimately change reported profit:
+He then revisited the three accrual examples from earlier classes (outstanding electricity bill, credit sale near year-end, prepaid AMC charges) and added a fourth (advance received from a customer). He explained which items are one-time balance-sheet items and which are recurring profit-and-loss items, and why purchases become **cost of goods sold** in the income statement.
 
-1. **Revenue recognition** (when, and how much), including the criteria, timing cases, and FOB shipping vs. FOB destination.
-2. **Provision for bad and doubtful debts** (how it is estimated and how subjective it is).
-3. **Depreciation** (subjective useful-life and salvage estimates).
+The second half introduced **accounting policy issues**. These are areas where managerial judgement creates room to raise or lower reported profit:
+1. **Revenue recognition:** when and how much revenue to record. This covers the three recognition criteria, timing (at production, at sale, on collection) and FOB shipping vs FOB destination.
+2. **Provision for bad and doubtful debts:** how it is estimated, and the consistency concept.
+3. **Depreciation:** estimated life and salvage value.
 
-A fourth policy issue, **inventory valuation**, is deferred to the next class.
+The fourth issue, **inventory valuation**, is deferred to the next class.
 
 ---
 
-## 2. Topics Covered (in teaching order)
+## 2. Topics and concepts, in the order taught
 
-### 2.1 The extended accounting equation
+### 2.1 The expanded accounting equation
 
-The equation is:
+The equation from earlier classes:
 
 ```math
 \text{Assets} + \text{Expenses} + \text{Losses} = \text{Liabilities} + \text{Capital} + \text{Income} + \text{Gains}
 ```
 
 - The equation must **always balance** after every transaction.
-- **How it differs from science equations:** a transaction need not affect both sides. Both changes can happen on **one side only**, for example one asset up and another asset down.
+- **How it differs from science equations:** in accounting, a transaction can
+  - raise one item on the left and one on the right, or
+  - raise one item and lower another **on the same side**.
+  
+  Either way, the equation still holds.
 
-**Key terms**
-- **Capital:** money the owner or promoter gives to the business. The business is a separate legal entity, so capital is "a concept/notion": what the business owes the owner. In exchange, the business receives a real asset, usually cash.
-- **Asset:** a resource the business owns or controls. Examples: cash, machinery, receivables, prepaid expenses.
-- **Liability:** an amount the business owes to outsiders. Examples: loans, outstanding bills, advances received.
-- **Expense:** a cost consumed in earning revenue in the current period.
-- **Income:** revenue earned, for example sales.
+### 2.2 Transaction-by-transaction mechanics
 
----
+The instructor followed the logical sequence of a business's life.
 
-### 2.2 How a business's transactions move the equation
+1. **Introduction of capital.** This is the first transaction.
+   - *Capital* is "a notion / a concept": the owner's money given to the business, which is a separate legal entity.
+   - In return, the business receives cash. So capital goes up (right side) and cash, an asset, goes up (left side).
 
-The instructor walked through the life of a business in logical order. No specific amounts were used for transactions 1–7.
+2. **Purchase of fixed assets** (land, building, plant, machinery, furniture).
+   - Cash goes down and fixed assets go up.
+   - Both changes are on the **same side** (assets).
 
-#### Transaction 1: Introduction of capital (owner invests cash)
+3. **Purchase of raw material.**
+   - Cash goes down and an **expense (Purchases)** goes up.
+   - **Inventory does NOT go up.** Inventory is recognised only on the **last day of the accounting period**: goods in the warehouse are physically counted and valued, and that value is "inventory". During the year, inventory is not touched. (This is a periodic inventory system.)
 
-| Item | Side | Effect |
+4. **Other expenses** (salary/payroll, rent, electricity/utility, transportation, advertising, machine maintenance, miscellaneous, tax).
+   - Cash goes down and the relevant expense goes up.
+   - Each expense gets its own line item named after it: "salary", "rent", "utility", "maintenance", and so on.
+   - Compare the expense lines in the Waltham case (payroll, utility, miscellaneous, etc.).
+   - During discussion a student suggested "capital goes down". In the expanded equation the effect is shown as **expense goes up**. Expenses reduce capital only indirectly, through profit.
+
+5. **Borrowing money.**
+   - Scenario: after about 3 months the initial capital is used up on fixed assets and expenses, so a bank loan is taken.
+   - Liability (loan) goes up and cash goes up.
+
+6. **Cash sale of goods.**
+   - Cash goes up and income (Sales) goes up.
+
+7. **Credit sale.**
+   - Accounts receivable (an asset) goes up and income (Sales) goes up.
+   - Students suggested "inventory decreases" and "liability decreases". The instructor rejected both: inventory is not adjusted during the year.
+   - Credit sales are part of sales (recall that QED Electronics and Waltham included credit sales in income).
+
+8. **Collection from a credit customer** (for example, one month later).
+   - Cash goes up and accounts receivable goes down, by the same amount.
+   - Once paid, the customer is "removed from your books".
+   - A student first suggested "income increases". This is wrong, because the income was already recorded at the time of the credit sale.
+
+> "Business management is all about common sense. How does the business work?" (instructor)
+
+**Table 1 – Effect of each transaction on the expanded accounting equation**
+
+| # | Transaction | Assets | Expenses / Losses | Liabilities | Capital | Income / Gains | Balanced? |
+|---|---|---|---|---|---|---|---|
+| 1 | Introduction of capital | Cash + | — | — | Capital + | — | Yes (both sides +) |
+| 2 | Purchase of fixed assets for cash | Fixed assets +, Cash − | — | — | — | — | Yes (same side, net 0) |
+| 3 | Purchase of raw material for cash | Cash − | Purchases + | — | — | — | Yes (same side, net 0) |
+| 4 | Payment of other expenses (salary, rent, utility…) | Cash − | Named expense + | — | — | — | Yes (same side, net 0) |
+| 5 | Borrowing from bank | Cash + | — | Loan + | — | — | Yes (both sides +) |
+| 6 | Cash sale | Cash + | — | — | — | Sales + | Yes (both sides +) |
+| 7 | Credit sale | Accounts receivable + | — | — | — | Sales + | Yes (both sides +) |
+| 8 | Cash collected from credit customer | Cash +, Accounts receivable − | — | — | — | — | Yes (same side, net 0) |
+| 9 | Electricity bill partly unpaid (see 2.3) | Cash − | Electricity expense + | Outstanding expense + | — | — | Yes |
+| 10 | AMC paid in advance for 3 years (see 2.3) | Cash −, Prepaid expense + | AMC expense + | — | — | — | Yes |
+| 11 | Advance received from customer (see 2.3) | Cash + | — | Advance from customer (income received in advance) + | — | — | Yes |
+
+> **Journal entries:** none were written in debit/credit form in this session. All transactions were analysed only through their effect on the accounting equation, as above.
+
+### 2.3 Accrual-basis examples revisited (with numbers)
+
+**Accrual basis of accounting (definition):** income and expenses are recorded in the period to which they relate, whether or not cash has been received or paid. "Whatever money is supposed to be paid for this period, we have to write it down."
+
+#### (a) Outstanding electricity bill
+
+- Monthly electricity bill = Rs. 100. The bill for 4 months was not paid.
+- The annual expense for the period is $`12 \times 100 = \text{Rs. } 1{,}200`$.
+- Cash actually paid (8 months) is $`8 \times 100 = \text{Rs. } 800`$. A student gave this figure and the instructor accepted it.
+- Outstanding (4 months) is $`4 \times 100 = \text{Rs. } 400`$.
+
+| Item | Side of equation | Change (Rs.) |
 |---|---|---|
-| Cash | Asset (LHS) | Increase |
-| Capital | Capital (RHS) | Increase |
+| Electricity expense | Left (Expenses) | + 1,200 |
+| Cash | Left (Assets) | − 800 |
+| **Net change, left side** | | **+ 400** |
+| Outstanding electricity bill (liability) | Right (Liabilities) | + 400 |
+| **Net change, right side** | | **+ 400** |
 
-Capital starts at zero and rises by the amount introduced. Cash enters the business's cash box. The equation balances.
+This adds up: both sides rise by Rs. 400. The liability "outstanding electricity bill" is what makes the equation balance.
 
-#### Transaction 2: Purchase of fixed assets for cash (land, building, plant, machinery, furniture)
+#### (b) Credit sale near year-end
 
-| Item | Side | Effect |
+- Accounting period: 1 January to 31 December.
+- A credit sale is made on 28 December. Cash will be collected on 28 February of the next year.
+- Under accrual accounting, the sale is recorded in **year 1**: Sales (income) goes up and Accounts receivable (asset) goes up.
+
+#### (c) Annual Maintenance Contract (AMC) paid for three years
+
+- AMC charge = Rs. 800 per year, for 3 years (this year and the next two).
+- Total paid now: Rs. 2,400.
+- A student first said the expense rises by Rs. 1,600. The instructor corrected this to **Rs. 800**, because only this year's share is an expense.
+- The transcript reads "Prepared \$1,600". This is a speech-recognition error for "**prepaid** Rs. 1,600". The currency throughout is rupees.
+
+| Item | Side of equation | Change (Rs.) |
 |---|---|---|
-| Fixed asset (e.g. machinery) | Asset (LHS) | Increase |
-| Cash | Asset (LHS) | Decrease |
+| Cash | Left (Assets) | − 2,400 |
+| AMC expense (current year) | Left (Expenses) | + 800 |
+| Prepaid AMC expense (asset) | Left (Assets) | + 1,600 |
+| **Net change, left side** | | **0** |
+| **Net change, right side** | | **0** |
 
-Both changes are on the **same side**. Total assets are unchanged.
+This adds up: $`-2{,}400 + 800 + 1{,}600 = 0`$.
 
-#### Transaction 3: Purchase of raw materials for cash
+**Prepaid expense (definition):** an expense paid in advance for future periods. It is shown as an asset until the period it relates to.
 
-| Item | Side | Effect |
+#### (d) Advance received from customer
+
+- Cash is received now, but goods will be delivered (the sale happens) in the **next** accounting period.
+- Cash (asset) goes up, and a liability called "advance received / income received in advance" goes up. The instructor called it "pre-received".
+- "It is not your money. It is next period's money. You are holding it."
+
+### 2.4 Balance sheet items vs profit and loss items
+
+| Nature | Examples | Where it goes |
 |---|---|---|
-| Purchases (an expense) | Expense (LHS) | Increase |
-| Cash | Asset (LHS) | Decrease |
+| **One-time** events | Introduction of capital; purchase of land, building, plant, machinery; borrowing | **Balance sheet** |
+| **Recurring** events | Purchase of raw material; other expenses (salary, rent, electricity, etc.); sales | **Profit and loss (income statement)** |
 
-> **Important point (periodic inventory approach):** Inventory is **not** updated during the year. It is recognised only on the **last day of the accounting period**, by physically counting and valuing the stock in the warehouse. A purchase during the year is therefore recorded as an **expense ("Purchases")**, not as an increase in inventory.
-
-#### Transaction 4: Other operating expenses paid in cash
-
-Examples include salary, rent, electricity, transportation, advertising and machine maintenance.
-
-| Item | Side | Effect |
-|---|---|---|
-| Specific expense (salary / rent / utilities / etc.) | Expense (LHS) | Increase |
-| Cash | Asset (LHS) | Decrease |
-
-- A separate line item is created for each named expense.
-- The Waltham case's P&L showed these as utilities, payroll, miscellaneous, tax, and so on.
-- A student suggested "capital goes down". In the extended equation, the effect is shown as **expenses going up**, not as capital falling directly.
-
-#### Transaction 5: Borrowing (a bank loan when cash runs short)
-
-The scenario: after about 3 months, the initial capital has been used up on fixed assets and expenses, so the business borrows.
-
-| Item | Side | Effect |
-|---|---|---|
-| Cash | Asset (LHS) | Increase |
-| Loan | Liability (RHS) | Increase |
-
-#### Transaction 6: Cash sale of goods
-
-| Item | Side | Effect |
-|---|---|---|
-| Cash | Asset (LHS) | Increase |
-| Sales | Income (RHS) | Increase |
-
-A student first suggested that a liability falls. The instructor corrected this: **cash goes up and income goes up**.
-
-#### Transaction 7: Credit sale of goods
-
-| Item | Side | Effect |
-|---|---|---|
-| Accounts receivable | Asset (LHS) | Increase |
-| Sales | Income (RHS) | Increase |
-
-- A student proposed "receivable up, inventory down". The instructor rejected this. Inventory is **not touched** during the year.
-- Under accrual accounting, credit sales are part of sales. See the QED Electronics income statement, where credit sales were included.
-
-#### Transaction 8: Collection from the credit customer (one month later)
-
-| Item | Side | Effect |
-|---|---|---|
-| Cash | Asset (LHS) | Increase |
-| Accounts receivable | Asset (LHS) | Decrease |
-
-- Income does **not** rise again. It was already recognised at the time of the credit sale.
-- Once the customer pays, they are removed from the receivables.
-
-> The instructor stressed that "business management is all about common sense". Think through what actually happens in the business.
-
----
-
-### 2.3 Accrual-basis examples through the equation (revisited from an earlier class)
-
-#### (a) Unpaid electricity bill → *Outstanding expense*
-
-**Data:** Monthly electricity bill = ₹100. Four months' bills are unpaid.
-
-**⚠ inferred:** The audio did not clearly state that the period is 12 months, with 8 months paid. However, the figures given (₹1,200 expense, ₹800 paid, ₹400 outstanding) are consistent only with this reading.
-
-Working:
-
-```math
-\text{Expense for the year} = 12 \times ₹100 = ₹1{,}200
-```
-
-```math
-\text{Cash paid} = 8 \times ₹100 = ₹800
-```
-
-```math
-\text{Outstanding} = 4 \times ₹100 = ₹400
-```
-
-| Item | Side | Effect | Amount |
-|---|---|---|---|
-| Electricity expense | Expense (LHS) | Increase | ₹1,200 |
-| Cash | Asset (LHS) | Decrease | ₹800 |
-| Outstanding electricity bill | Liability (RHS) | Increase | ₹400 |
-
-**Check:**
-
-- Change in the left-hand side: $`+1{,}200 - 800 = +400`$
-- Change in the right-hand side: $`+400`$
-- The equation balances.
-
-**Outstanding expense:** an expense that belongs to the current period but has not yet been paid. It is shown as a liability.
-
-#### (b) Credit sale near year-end → *Accounts receivable*
-
-- Accounting period: 1 Jan – 31 Dec.
-- A credit sale is made on 28 Dec. Cash is collected on 28 Feb of the next year.
-- The sale is recognised as **income in year 1**, and a **receivable (asset)** is created. The equation effects are the same as Transaction 7.
-
-#### (c) AMC (annual maintenance contract) paid for 3 years → *Prepaid expense*
-
-**Data:** AMC = ₹800 per year. ₹2,400 is paid upfront covering 3 years.
-
-The transcript shows "\$1,600". The context is rupees.
-
-```math
-\text{Current-year expense} = ₹800
-```
-
-```math
-\text{Prepaid (for the next 2 years)} = ₹2{,}400 - ₹800 = ₹1{,}600
-```
-
-| Item | Side | Effect | Amount |
-|---|---|---|---|
-| Cash | Asset (LHS) | Decrease | ₹2,400 |
-| AMC expense | Expense (LHS) | Increase | ₹800 |
-| Prepaid expense | Asset (LHS) | Increase | ₹1,600 |
-
-**Check:**
-
-- Change in the left-hand side: $`-2{,}400 + 800 + 1{,}600 = 0`$
-- No change on the right-hand side.
-- The equation balances.
-
-A student first suggested an expense of ₹1,600. This was corrected: only the **current year's** ₹800 is an expense.
-
-**Prepaid expense:** an expense paid in advance for future periods. It is shown as an asset.
-
-#### (d) Advance received from a customer → *Income received in advance* ("pre-received" liability)
-
-The goods will be delivered, and the sale will happen, in the next accounting period.
-
-| Item | Side | Effect |
-|---|---|---|
-| Cash | Asset (LHS) | Increase |
-| Advance from customer (income received in advance) | Liability (RHS) | Increase |
-
-"It is not your money; it is next period's money. You are holding it."
-
----
-
-### 2.4 Classifying transactions: balance sheet vs. profit and loss
-
-| One-time / infrequent → **Balance sheet items** | Recurring / regular → **Profit & loss items** |
-|---|---|
-| Introduction of capital | Purchase of raw materials |
-| Purchase of fixed assets (land, building, plant, machinery) | Other expenses (salary, rent, utilities, etc.) |
-| Borrowing money (loans) | Sales of goods |
-
-**Year-end aggregation**
-
-- Every purchase, salary payment, bill and sale is recorded as it occurs.
-- At year-end, each category is **totalled**. Examples: the total of 12 monthly salaries becomes "employee payroll" (as in Waltham), and the total of 12 months' electricity becomes the electricity expense.
-- The totals go to the P&L.
-
-**Why purchases are not shown directly in the P&L.** Showing purchases directly would violate the **matching concept**. The matching concept says expenses should be matched with the revenue of the same period. Purchases are instead converted to **Cost of Goods Sold (COGS)**:
+**How the P&L figures are built up:**
+- Each recurring transaction is recorded as it happens (purchase, purchase, purchase…).
+- At year-end the entries are **totalled**. For example:
+  - 12 monthly salary payments become **employee payroll** in the P&L. In the Waltham case, payroll was for 3 months.
+  - 12 months of electricity bills are totalled in the same way.
+  - All sales of the period are totalled.
+- **Purchases are not written in the income statement directly.** Doing so would violate the **matching concept**: expenses must be matched with the revenue of the same period. Instead, **cost of goods sold (COGS)** is calculated and shown:
 
 ```math
 \text{COGS} = \text{Opening stock} + \text{Purchases} - \text{Closing stock}
 ```
 
-**Student question: Is COGS the same as conversion cost?**
+**Student query: is COGS the same as conversion cost?** No.
+- **Conversion cost** is the cost of converting raw material into finished goods: labour, electricity to run machines, machine depreciation, and so on.
+- **COGS**, as defined in this class, is the pure cost of raw material after adjusting for opening and closing inventory.
 
-- **COGS**, as defined here, is the pure cost of raw material after adjusting for opening and closing inventory.
-- **Conversion cost** is the cost of turning raw material into finished goods. It includes labour, electricity to run machines, and machine depreciation.
-- The two are different concepts.
+**Why this matters:** in earlier sessions the numbers were given directly. This session gives the "background grammar" of the accounting language: how each number arises and how it keeps the equation balanced.
 
-**Framing.** Earlier sessions taught accounting as a "language" by direct use. This session gave the "grammar": how the numbers arise and why they satisfy the equation.
+### 2.5 Accounting policy issues: the manager's perspective
 
----
-
-### 2.5 Accounting policy issues: why managers need them
-
-- Managers do not prepare the books; qualified accountants do. But managers must understand the areas where **judgment or subjectivity** affects reported profit.
-- Profit is the manager's **"report card"**. Sales managers are judged on sales, and top management on profit.
-- This creates an incentive to manipulate numbers within the rules.
+- Managers need not (and usually are not qualified to) prepare the books. Qualified accountants do that.
+- Managers must still understand the **policy issues**. These are areas of judgement that can change reported profit.
+- Profit is the **"report card"** of a manager. Sales managers are judged on sales, and top management is judged on profit. This gives managers an incentive to manage these numbers.
 
 ---
 
-### 2.6 Policy Issue 1: Revenue recognition
+### 2.6 Policy issue 1: Revenue recognition
 
-**Revenue** means sales. There are two key questions:
+**Revenue** here means sales. The two key questions are:
+- **(A) When** should revenue be recognised?
+- **(B) How much** revenue should be recognised?
 
-1. **When** should revenue be recognised?
-2. **How much** revenue should be recognised?
+#### Manipulation example (channel stuffing / sham sale)
 
-#### The manipulation illustration (the instructor's hypothetical)
+1. A manager's profit is below target. On 28 December (year-end is 31 December), he meets a friendly business contact at a restaurant.
+2. They agree that the manager will "sell" goods to the contact on credit the next day, with payment due on 28 February.
+3. On 7 January, the contact returns the goods on the pretext that the specification does not match.
+4. All the paperwork is legal. On 31 December, sales are higher and profit is higher, so the manager's report card looks good.
+5. Nobody else knows about the side understanding.
 
-1. A manager's profit is below target near year-end.
-2. On 28 Dec, the manager meets a friendly long-time business contact over dinner and agrees to make a **credit sale** to them, with payment due 28 Feb.
-3. Under a secret side understanding, the buyer returns the goods around 7 Jan, pretending the specifications do not match.
-4. All the paperwork is legal, so **year-1 sales and profit are inflated**.
-5. Hence the need for rules on *when* and *how much*.
+This is the **revenue recognition problem**.
 
 #### Criteria for recognising revenue (as taught)
 
-1. **Persuasive evidence of an arrangement must exist.**
-   - This means documentation that would stand in court if the buyer refused to pay.
-   - Examples: a letter of credit, voucher, challan (delivery note), written commitment, or a sales order placed by email.
-   - With no paper evidence, there is no revenue.
+1. **Persuasive evidence of an arrangement exists.**
+   - This means documents that would stand in court if the buyer later refused to pay.
+   - Examples: letter of credit, voucher, challan (delivery note), written commitment, sales order placed by email.
+   - With no paperwork, it cannot be treated as revenue. Otherwise manipulation becomes easy.
+
 2. **Collection from the customer is reasonably assured.**
-   - Do not book a sale to a customer who is already insolvent or bankrupt.
-   - **Software example:** a vendor delivers a **beta version** at year-end, knowing it has bugs, just to book revenue. The client will return with complaints, and full payment will come only once the client is satisfied. Booking the full revenue violates this criterion.
-   - **Student question: Is this just manager intuition?** It is partly judgment, but it should be backed by homework on the customer's **financial credibility, solvency and probability of bankruptcy**.
-   - From an auditor's or regulator's viewpoint, it is very hard to prove whether a defect was deliberate or genuinely missed in testing. This leaves room for manipulation.
+   - Selling to a customer who is already insolvent or bankrupt violates this criterion, so the sale should not be treated as revenue.
+   - **Software example:** near year-end, a developer delivers a **beta version** that is not fully functional, in order to book revenue. The developer knows the client will find bugs and errors within one or two months and will withhold full and final payment until satisfied. Booking full revenue violates criterion 2. The client may pay advance or interim amounts, but not the final payment.
+
 3. **Title of the goods is transferred.**
-   - Title means ownership, that is, **all risks and rewards** associated with the goods.
-   - After transfer, the goods are the buyer's responsibility. If they perish in the buyer's warehouse, the loss is the buyer's.
+   - **Title** means ownership, that is, the transfer of all **risks and rewards** associated with the goods.
+   - Example: after title passes, if the goods perish in the buyer's warehouse, it is the **buyer's** responsibility, not the seller's.
 
-> No specific accounting standard was named in the lecture. For background only (not stated in class): these criteria resemble the older risks-and-rewards revenue rules. The current standards are **Ind AS 115 / IFRS 15**, *Revenue from Contracts with Customers*, which use a control-transfer model.
+**Student query: does criterion 2 rest only on the manager's intuition?** Not purely.
+- It also requires homework on the customer's financial credibility, solvency and probability of bankruptcy. A manager should not sell to a company known to be heading for bankruptcy.
+- For outsiders (auditors, regulators), it is very hard to prove whether a defect was deliberate or an honest oversight, such as an undetected bug.
+- This gives managers considerable room to "play with" revenue numbers.
 
-#### When can revenue be recognised? Three timing cases
+#### When can revenue be recognised? Three timing points
 
-| Timing | When it applies | Examples discussed |
-|---|---|---|
-| **(a) Immediately after production** | A buyer and price are already contractually assured | Make-to-order production (suggested by a student); electricity (produced and consumed); **forward contract**; **MSP** (Minimum Support Price), where the government guarantees to buy farmers' food grains at a predetermined price; precious metals and gold (a student's suggestion, which the instructor agreed with) |
-| **(b) At the point of credit sale** | The normal case, provided all criteria hold, especially that collection is reasonably assured and there is no side deal | Ordinary credit sales |
-| **(c) Only after collection of cash** | The seller cannot be sure the sale is final | **Sales through a commission agent** |
+**(i) Immediately after production**, before delivery. This is possible when a buyer and price are already assured:
+- **Make-to-order production** (a student's example): goods are made to a customer's prior order, and the customer is legally bound to take them.
+- **Electricity**: produced and used simultaneously.
+- **Forward contract example:** a wheat producer and a flour mill owner (bread maker) agree today to trade a quantity of wheat in 3 months at a **predetermined price** (the price fixed today). Future market price movements do not matter to either party. Once the wheat is produced and stored, the producer may recognise revenue.
+  - **Forward contract (definition):** an agreement today to buy or sell at a future date at a price fixed today. This example is "a very primitive and simple" forward contract. Futures and forwards may come up later in the programme.
+- **Minimum Support Price (MSP):** the price at which the government assures it will buy food grains from farmers. Because a buyer and price are assured, revenue can be recognised on production.
+- A student suggested gold and precious metals, which have value as soon as they are mined. The instructor agreed.
 
-**Forward contract example**
+**(ii) At the time of (credit) sale.** This is the normal case. It is valid provided collection is reasonably assured and there is no side deal like the restaurant example.
 
-- A wheat producer and a flour-mill owner (bread maker) agree today that in 3 months the mill will buy the wheat at a **predetermined price**, a price fixed today.
-- Both lock in the price, regardless of later market movements.
-- When the wheat is produced and stored, the producer can recognise it as revenue.
-- This is a "very primitive, simple" forward contract. Futures and forwards will come up later in the course.
+**(iii) Only after collection of cash**, for example **sales through a commission agent** (consignment-type sales):
+- The principal hands goods to an agent. The agent finds a customer and sells, keeping a commission of 5% as stated.
+- Unsold goods can be **returned** to the principal at any time.
+- So the principal recognises the sale **only when cash is received from the agent**.
+- **Figures (partly unclear in the recording):**
+  - 10 items handed over, value "one leg", inferred as **Rs. 1 lakh (Rs. 1,00,000)**.
+  - Agent's selling figure heard as "1,000, 5,000", possibly **Rs. 1,05,000**. This is not clear in the recording.
+  - Commission of 5%, stated as **Rs. 5,000**.
+  - Agent remits **Rs. 1 lakh** to the principal.
+  - Note: 5% of Rs. 1,00,000 is Rs. 5,000, whereas 5% of Rs. 1,05,000 would be Rs. 5,250. The exact base is not clear in the recording.
 
-**Commission agent example**
+#### FOB shipping vs FOB destination
 
-⚠ The figures were heavily garbled. The reconstruction below is the most consistent reading.
+**FOB = Free On Board.** The contract term decides when title, and therefore risk and reward, passes from seller to buyer.
 
-1. Goods worth ₹1,00,000 (1 lakh) are given to a commission agent. The instructor mentioned "10 items".
-2. The agent sells them for ₹1,05,000.
-3. The agent's commission is 5% of ₹1,00,000, which is ₹5,000.
-4. The agent keeps ₹5,000 and remits ₹1,00,000 to the seller.
-5. If the agent cannot sell the goods, the agent returns them at any time.
-6. So the seller recognises the sale **only when cash is collected from the agent**, not when goods are handed over.
-
-The transcript at one point says "if I collect the cash… I cannot call it sales". This is almost certainly a mis-transcription of "*until* I collect the cash". The instructor then clearly says sales are recognised only where cash is collected.
-
-#### FOB shipping vs. FOB destination (linked to the transfer of title)
-
-**FOB = Free On Board.**
-
-- **FOB shipping (shipment):** title, risks and rewards pass to the buyer **the moment the goods are shipped**, that is, loaded on the truck and leaving the seller's warehouse. The seller recognises revenue on shipment.
-- **FOB destination:** title passes only when the goods **reach the buyer's warehouse** and the buyer inspects them and confirms they are intact. Any damage in transit is the **seller's** responsibility.
-
-**Worked scenario (import from Chile to India)**
-
-- Year-end: 31 March.
-- Shipment from Chile: end of February.
-- Transit time: about 2 months.
-- Arrival at the buyer's warehouse: around 30 April.
-- Position examined as at 31 March.
-
-| Contract | Who bears transit risk | Buyer's books on 31 Mar | Seller's books on 31 Mar |
+| Term | Title (risk & reward) passes | Seller recognises revenue | Goods damaged in transit: who bears it? |
 |---|---|---|---|
-| **FOB shipping** | Buyer | Goods-in-transit **included in inventory**. They are counted with warehouse stock even though they are on the ship. Not "purchases" as goods in hand. | **Revenue (sales)** recognised on shipment |
-| **FOB destination** | Seller | **Does not appear** in the buyer's books | Still the seller's **inventory (finished goods)**. Not a sale, not a liability. |
+| **FOB shipping** (FOB shipment) | As soon as goods are shipped (loaded and leaving the seller's warehouse) | At shipment | **Buyer** |
+| **FOB destination** | When goods reach the buyer's warehouse and the buyer inspects and confirms they are intact | On arrival and acceptance | **Seller** |
 
-- **Implication:** depending on the contract, the same goods are either **revenue**, which raises profit, or **inventory**, which raises inventory on the balance sheet.
-- **Student question: Can transit risk be split?**
-  - The instructor said the issue is not about "suffering" but about the point at which revenue is recognised.
-  - Risk is mitigated through **in-transit (marine) insurance**.
-  - Only the **holder of title (the owner)** can insure the goods, so ownership must be determined first.
+**Worked example: import from Chile** (Indian buyer, year-end 31 March):
+- The order is placed, and shipment happens, at the end of February.
+- Transit takes about 2 months. The goods reach the buyer's warehouse around 30 April.
 
----
-
-### 2.7 Policy Issue 2: Provision for bad and doubtful debts
-
-**Definition:** a provision created today, out of current profit, for **future losses** from credit customers who may be unable or unwilling to pay. It is based on a percentage of credit sales or receivables that may not be recovered.
-
-#### Where it appears in the P&L
-
-| Profit & loss (schematic) |
-|---|
-| Sales revenue |
-| *Less:* All other expenses, including depreciation and **provision for bad and doubtful debts** |
-| = **Profit** |
-
-The schematic formula is:
-
-```math
-\text{Profit} = \text{Sales revenue} - \text{Total expenses (incl. depreciation and provision for bad and doubtful debts)}
-```
-
-#### How much provision? The accounting rule is "the best estimate of the manager"
-
-Ways to estimate it (from the class discussion):
-
-1. **Past experience and historical data.** For example, if historically 2% of credit sales proved uncollectable, provide 2%. In the QED Electronics case, 5% of credit sales were treated as unrealisable.
-2. **Credit score / credit rating.**
-   - An individual's credit score generally cannot be obtained, because of **data privacy**.
-   - A company's **credit rating** can be used.
-3. **Current experience with the specific customer**, for example a customer's evasive behaviour when asked for payment.
-4. **Customer ageing schedule.**
-   - Track how long each receivable has been overdue against the agreed credit period, for example 1 month.
-   - The longer a debt is overdue (2, 4, 6, 8 months), the higher its probability of default.
-   - **Example:** a debt 8 months overdue might be assigned roughly a **90% probability of default** in calculating the provision.
-   - The instructor illustrated this with a humorous story of a customer pulling out a gun instead of a chequebook.
-
-#### Subjectivity of the rate
-
-- Possible rates: 5%, 2%, or 0.2% of credit sales or of year-end accounts receivable.
-- **Lower provision** means **higher profit**. **Higher provision** means **lower profit**.
-- A manager in a poor-profit year can lower the provision without technically breaking any rule.
-
-#### Student questions
-
-**Doesn't this violate the consistency concept?**
-
-- Yes, partly. An auditor or regulator can raise an audit objection, for example if the rate drops from 5% to 0.5%.
-- The manager may defend it, for example: "We dropped high-risk customers and now deal only with highly rated ones."
-- However, the rate cannot swing wildly year to year. That would be too great a violation, and the auditor will object.
-
-**What if actual defaults exceed the provision?** For example, 0.2% provided but 0.4% actually defaulted.
-
-- Because the business is a **going concern**, the **next year bears the extra loss**.
-- If the estimate is far off, the auditor can question it.
-
-**What if actual defaults are lower, or a written-off customer later pays?** For example, 5% provided but only 0.5% defaulted, or a "bad" customer repays two years later.
-
-- The provision is effectively a **fund set aside from profit**. It is not paid to anyone, unlike salary, rent or tax.
-- Recovered money goes **into the provision fund**, which increases it.
-- **Less provision** then needs to be created in later years.
-
-**Worked example (₹)**
-
-| Item | Amount |
-|---|---|
-| Credit sale (fully recognised as revenue) | ₹1,000 |
-| Cash received | ₹800 |
-| Outstanding for a long time, treated as a probable bad debt | ₹200 |
-| If the customer later pays the ₹200 | Added back to the provision fund, so a smaller provision is needed in the following year(s) |
-
-**Is it the manager's choice whether to take the loss this year or defer it?** Yes. That is exactly the discretion involved, and it is driven by the profit "report card".
-
-#### Related discretionary expenses (comparison)
-
-- **Maintenance, R&D and advertising** are discretionary. Cutting them raises current profit.
-- Salary, rent, electricity, tax and transport are not discretionary.
-- **Student point:** cutting these discretionary expenses changes real activity, whereas a provision is only an estimate of the future.
-- **Instructor's response:** agreed, but both involve subjectivity that affects profit.
-
----
-
-### 2.8 Policy Issue 3: Depreciation (straight-line formula)
-
-```math
-\text{Depreciation per annum} = \frac{\text{Cost (value) of asset} - \text{Estimated salvage value}}{\text{Estimated useful life (years)}}
-```
-
-**Salvage value:** the estimated scrap or residual value at the end of the asset's life. It is also an estimate.
-
-**Classroom poll on the useful life of the campus building.** Students gave estimates from 20 to 25 years up to 50 years (also 30 and 35). There is "no right or wrong answer". It depends on the manager's estimate. The accounting rule simply says to *estimate* the life.
-
-**Worked example** (⚠ inferred: the asset value was inaudible, "staying like"; "one left" is read as ₹1 lakh. These are consistent with an asset of ₹10,00,000.)
-
-- Cost = ₹10,00,000 (⚠ inferred)
-- Salvage value = ₹0
-
-| Assumed life | Calculation | Depreciation per annum |
+| Position on 31 March (goods on the ship) | Buyer's books | Seller's books |
 |---|---|---|
-| 10 years | $`\dfrac{10{,}00{,}000 - 0}{10}`$ | ₹1,00,000 |
-| 20 years | $`\dfrac{10{,}00{,}000 - 0}{20}`$ | ₹50,000 |
+| **FOB shipping** | Title has passed, so the goods in transit are **included in the buyer's year-end inventory count**. The instructor said "I will not call it a purchase" at that stage, because the goods are not yet in hand. | Recorded as **sales (revenue)** at shipment |
+| **FOB destination** | **Not recorded** in the buyer's books | Still **inventory (finished goods)** of the seller, not a sale |
 
-- Depreciation is an **expense**. Changing the life assumption changes depreciation, and so **changes profit**.
-- The impact is largest in **asset-heavy industries**. Sectors mentioned: real estate, manufacturing, automobiles, rockets/aerospace, industrial machinery, petroleum and oil extraction, mining, aviation, shipping, cement, and iron and steel.
-- For an asset base of \$10 billion, a small change in the life assumption causes a very large P&L impact.
-- **Why it is left to the manager:** the accountant lacks engineering expertise. The user of the asset knows how it is used and maintained, and so how long it will last.
+**Key points:**
+- Depending on the contract, the goods are either **revenue** (which increases profit) or **inventory** (which sits on the balance sheet), in the seller's hands.
+- **Student query: can transit risk be shared?** The point is not who "suffers" but when revenue is recognised. Risk can be mitigated through **in-transit (marine) insurance**. Only the **title holder (owner)** can insure the goods, so ownership must be determined first.
 
 ---
 
-## 3. Exam and Assignment Pointers
+### 2.7 Policy issue 2: Provision for bad and doubtful debts
 
-No explicit exam or assignment announcement was made. The instructor emphasised the following points, and they are likely to be examinable:
+**Definition:** an amount charged against current profit for **expected future losses** on credit sales that may not be recovered. These are customers who become unable or unwilling to pay, called **bad debts**.
 
-- Be able to show the **effect of any transaction on the extended accounting equation**, and show that it balances. This includes cases where only one side changes.
-- Under the approach taught, **inventory is recognised only at year-end** (physical count). Purchases during the year are an expense, and COGS is:
+**Profit and loss format as drawn in class** (format only; no figures were given):
+
+| Line item | Amount |
+|---|---|
+| Sales revenue | — |
+| Less: All other expenses (including depreciation and provision for bad and doubtful debts) | — |
+| **Total expenses** | — |
+| **Profit** (Sales revenue − Total expenses) | — |
+
+No balance sheet, cash account or cash flow statement was drawn or worked in this session. The instructor said only that this session explains the mechanics behind them.
+
+**How much to provide?** The accounting rule says it is the **manager's best estimate**. Ways to estimate:
+1. **Past experience:** for example, 2% of credit sales have historically been uncollectable. In QED Electronics, 5% of credit sales were unrealised.
+2. **Credit rating** of the customer (company). An individual's credit score generally cannot be obtained from the bank, because that would breach **data privacy**.
+3. **Current experience with the customer** (a student's suggestion): signs observed in current dealings that the customer may not pay.
+4. **Customer ageing schedule**
+   - **Definition:** a classification of receivables by how long they have been overdue. The older the debt, the higher the probability of default.
+   - **Example:** payment is due in 1 month but is still unpaid after 8 months despite follow-ups. The manager may attach a **90% probability** of default to that amount. The instructor illustrated this with a humorous story of a customer who produces a gun instead of a chequebook.
+
+**Typical basis:**
 
 ```math
-\text{COGS} = \text{Opening stock} + \text{Purchases} - \text{Closing stock}
+\text{Provision} = \text{Estimated default rate} \times \text{Credit sales (or closing accounts receivable)}
 ```
 
-- Know the **outstanding expense (liability)**, **prepaid expense (asset)**, **accounts receivable (asset)** and **advance from customer (liability)** treatments, with the numeric examples above.
-- **Revenue recognition criteria:**
-  - Persuasive evidence exists.
-  - Collection is reasonably assured.
-  - Title (risks and rewards) is transferred.
-- **Three timing cases** for revenue: at production, at credit sale, and only on cash collection.
-- **FOB shipping vs. FOB destination:** who owns goods in transit, and whether they are the seller's revenue or inventory at year-end.
-- **Think-over question posed by the instructor:** can revenue from delivering a not-fully-functional (beta) software package be recognised?
-- The central theme: **revenue recognition, bad-debt provisions and depreciation all involve managerial subjectivity**, which can legitimately inflate or deflate profit. Know the auditor's counter-argument based on the **consistency concept**.
-- **Next class:** Policy Issue 4, **inventory valuation**. Then a new topic.
+Rates mentioned: 5%, 2%, 0.5%, 0.2%.
+
+**Why it matters:**
+- The rate is **subjective**. A higher provision means a higher expense and lower profit; a lower provision means higher profit.
+- In a weak year, a manager can charge a lower provision and call it a "best estimate", without technically breaking any rule.
+
+**Student query: does changing the rate violate the consistency concept?**
+- **Consistency concept (definition):** accounting policies and methods should be applied consistently from period to period.
+- Cutting the rate from 5% to 0.5% can be challenged by the auditor as a violation of consistency.
+- The manager may defend it: "we have stopped dealing with high-risk customers, and we now deal only with highly rated ones."
+- This can be done in one or two years, but you cannot swing the rate back and forth every year. That would be "too much violation" (the instructor also mentioned matching).
+- How the manager defends the estimate to the auditor is part of the game.
+
+**If the actual default differs from the estimate:**
+- **Under-provision** (for example, 0.2% provided but 0.4% actually defaulted): because the business is a **going concern**, the next year bears the extra loss. A large deviation may draw an auditor objection.
+  - **Going concern (definition):** the assumption that the business will continue to operate into the foreseeable future.
+- **Over-provision / recovery** (for example, 5% provided but only 0.5% defaulted, or a "bad" customer later pays up voluntarily):
+  - The provision is essentially a **fund set aside out of profit**. It is not paid to anyone, unlike salary or rent.
+  - Recovered money goes back into the provision fund. Future provisions can therefore be **smaller**.
+  - Numerical illustration: credit sale of Rs. 1,000; Rs. 800 is received and Rs. 200 stays outstanding for a long time and is treated as probable bad debt. The full Rs. 1,000 was already recognised as revenue at the time of sale. If the Rs. 200 is later received, it **goes into the provision fund, not into revenue again**. Next time a smaller provision is needed, because the fund is already larger by Rs. 200.
+- Whether to take the hit this year or defer it is again managerial discretion, driven by the "profit is your report card" motive.
+
+**Other discretionary items** that can shift profit: **maintenance**, **R&D** and **advertising**.
+- Unlike salary, rent, electricity and tax, the manager chooses how much to spend on these each year.
+- A student noted that cutting these involves **real** changes in spending, whereas a provision is an **estimate** of future cost. The instructor agreed, but said subjectivity exists in both.
+
+---
+
+### 2.8 Policy issue 3: Depreciation
+
+**Straight-line depreciation formula:**
+
+```math
+\text{Depreciation per year} = \frac{\text{Value (cost) of asset} - \text{Estimated salvage value}}{\text{Estimated useful life of the asset}}
+```
+
+- **Salvage value (definition):** the estimated scrap or residual value of the asset at the end of its useful life.
+- **Estimated useful life (definition):** the period over which the asset is expected to be used. It is the manager's estimate.
+
+**Class exercise:** students estimated the life of the classroom building they had visited on the IIM Indore campus. Answers: 20, 25, 30, 35 ("maximum") and 50 years. The instructor said there is no right or wrong answer; it depends on the manager's estimate.
+
+**Worked example:**
+- Asset value (heard as "staying like"): not clear in the recording.
+- Salvage value is zero.
+- With a life of 10 years, the depreciation answer given in class was **Rs. 1 lakh per annum** (heard as "one left").
+- With a life of 20 years: the question was asked, but no answer was given in class. The instructor's point was that there is no right or wrong estimate.
+
+**Why it matters:**
+- Depreciation is an expense. Changing the life or salvage assumption changes depreciation and therefore profit.
+- **Salvage value is also an estimate**, which adds further subjectivity.
+- The effect is largest in **asset-heavy** sectors, where assets can be worth billions of dollars (the instructor mentioned a \$10 billion asset base). Sectors named in class: real estate, manufacturing, automobiles, rockets/aerospace, industrial machinery, petroleum (extraction equipment), mining, aviation, shipping, cement, and iron and steel.
+- Why the manager decides: the accountant or chartered accountant lacks engineering expertise. The user of the asset knows how it is used and maintained, and so how long it will last.
+
+---
+
+### 2.9 Coming next
+
+- **Policy issue 4: Inventory valuation** will be covered next class.
+- The course then moves to a new topic.
+
+---
+
+## 3. Points flagged as important
+
+No explicit exam or assignment announcement was made in this session. The instructor repeatedly emphasised the following:
+
+- **The accounting equation must always balance.** Be able to show the effect of any transaction on it, including accrual items (outstanding expense, prepaid expense, advance received).
+- **Inventory is recognised only at year-end** by physical count. Purchases are recorded as an expense and converted to COGS in the P&L, to respect the **matching concept**.
+- **One-time items go to the balance sheet; recurring items go to the P&L.**
+- **Manager's lens:** profit is the manager's "report card". Revenue recognition, the bad-debt provision and depreciation are areas of subjectivity that can inflate or deflate profit without technically breaking rules. The instructor asked students to "think over" the software and revenue-recognition examples.
+- Know the **three revenue recognition criteria**, the **three timing points** (at production, at sale, on collection) and **FOB shipping vs FOB destination**, including how goods in transit appear at year-end for buyer and seller.
+- Know the **depreciation formula** and why estimated life and salvage value matter most in asset-heavy industries.
+
+---
+
+### Notes on the transcript
+- The case named "Waltham" (also transcribed as "Walther" and "welcome") is spelled as heard.
+- "One leg" / "one left" is transcribed as heard and interpreted as **one lakh**.
+- "Prepared \$1,600" is interpreted as **prepaid Rs. 1,600**.
+- "FOV" is interpreted as **FOB**.
+- **Accounting standards:** none were named in this session. The recognition criteria taught follow the traditional (transfer-of-risks-and-rewards) approach.
 
 <!-- nav -->
 ← [Session 5-6 (2026-12-18)](DSM-204-5-6_2026-12-18_Pradip-Banerjee.md) · [All lectures](./) · [Session 9-10 (2026-12-25)](DSM-204-9-10_2026-12-25_Pradip-Banerjee.md) →

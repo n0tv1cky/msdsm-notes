@@ -62,24 +62,22 @@ The two personas from the case were:
 
 | | Owner Ollie | Marketer Mary |
 |---|---|---|
-| Expected lifetime | ≈ 23 months (≈ 23.25) | ≈ 31.2 months (31.25, i.e. churn ≈ 3.2%) |
+| Expected lifetime | ≈ 23 months | ≈ 31 months (31.2) |
 | Monthly profit | \$250 | \$500 |
-| Gross lifetime profit | ≈ \$5,800 | \$15,625 |
-| Acquisition cost | ≈ \$1,000 (inferred from the class figures) | \$5,000 (per the case) |
+| Gross lifetime profit | not clear in the recording | \$15,625 |
+| Acquisition cost | not clear in the recording (check the case exhibit) | \$5,000 (per the case) |
 | **CLV (net)** | **≈ \$4,814 (≈ \$5,000)** | **\$10,625 (≈ \$10,000)** |
 
 The calculations:
 
 ```math
-\text{Mary: } 31.25 \times 500 = 15{,}625; \quad 15{,}625 - 5{,}000 = 10{,}625
+\text{Mary: } \approx 31 \text{ months} \times 500 \rightarrow 15{,}625; \quad 15{,}625 - 5{,}000 = 10{,}625
 ```
 
-```math
-\text{Ollie: } \approx 23.25 \times 250 \approx 5{,}814; \quad 5{,}814 - 1{,}000 \approx 4{,}814
-```
+Ollie: about 23 months at \$250 monthly profit, minus the acquisition cost, gives a net CLV of about \$4,814 (≈ \$5,000).
 
 - **Common mistake:** one group initially forgot to subtract the acquisition cost. The instructor stressed that CAC must always be deducted.
-- The transcript is unclear on some of Ollie's exact inputs. The \$1,000 CAC is reconstructed from the stated result of about \$4,814. Check it against the case exhibit.
+- Ollie's gross lifetime profit and acquisition cost are not clear in the recording. Check them against the case exhibit.
 
 #### Worked example B: B2B vs. B2C
 

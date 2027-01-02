@@ -341,7 +341,7 @@ The question posed: which channel is ideal for distributing Quartz, and why?
 - **All three channels matter.** Figures as quoted:
   - Top plumbers buy from trade shops (about $`40\%`$ of the plumber market).
   - Showrooms display high-end products in a realistic setting; about $`25\%`$ of Aqualisa sales were said to come through showrooms.
-  - DIY outlets are cheaper and easier for retrofits. A competitor's brand was said to be available in about $`70\%`$ of outlets.
+  - DIY outlets are cheaper and easier for retrofits. A brand (name garbled in the recording) was said to be available in about $`70\%`$; what the figure refers to is not clear in the recording.
 - **Live demonstrations and stalls, video marketing and influencers.**
   - Shows digital control and platform integration.
   - Avoids the geographic constraints of fixed showrooms.
